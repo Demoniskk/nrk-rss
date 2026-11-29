@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 24 Dec 2025 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Å du salige førjulstid</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_ca51fc97-8fdd-4db0-85a2-f88673bf1b71</link>
+      <description>Endelig Julestemning igjen! Ronny har vært syk, så nå inviterer Live til frokost med julekalendre fra gamle dager. </description>
+      <guid isPermaLink="false">l_ca51fc97-8fdd-4db0-85a2-f88673bf1b71</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/ca51fc97-8fdd-4db0-85a2-f88673bf1b71_d5033691-cdbd-4b4a-8fef-7d982f937e64_ID192MP3.mp3" type="audio/mpeg" length="43562348"></enclosure>
+      <itunes:title>Å du salige førjulstid</itunes:title>
+      <itunes:summary>Endelig Julestemning igjen! Ronny har vært syk, så nå inviterer Live til frokost med julekalendre fra gamle dager. </itunes:summary>
+      <itunes:duration>1815</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Juleinstrumenter i harmoni</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_781f24f1-c3aa-4cb9-9f24-f1c3aa7cb96a</link>

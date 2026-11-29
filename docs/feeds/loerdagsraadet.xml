@@ -6,7 +6,7 @@
     <description>Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 15:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:15:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lørdagsrådet</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet</link>
     </image>
+    <item>
+      <title>Torbjørn Røe Isaksen / Andrea Berntzen / Jon Ranes</title>
+      <link>https://radio.nrk.no/podkast/loerdagsraadet/l_2be9b7ba-4f34-4da1-ae92-bdc35d957b4e</link>
+      <description>TILBAKEMELDING: Hvordan har det gått med svigermor og Trine? PROBLMER: Har verdens beste kjæreste, men stalker fortsatt eksen / Snekkeren som aldri kom ut av do / Familien Mellom barken og veden / Hva er Herrenes Tale i 2026? / Kan det bli koslig å være arbeidsledig? / Kurrere ubalansen i vennskapet / Tanker om tvangstanker / Nostalgisk hamster trenger mere plass!</description>
+      <guid isPermaLink="false">l_2be9b7ba-4f34-4da1-ae92-bdc35d957b4e</guid>
+      <pubDate>Sat, 28 Nov 2026 13:15:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/2be9b7ba-4f34-4da1-ae92-bdc35d957b4e_73a6fb56-ca46-48a5-9452-2e8d7059ac2f_ID192MP3.mp3" type="audio/mpeg" length="208641068"></enclosure>
+      <itunes:title>Torbjørn Røe Isaksen / Andrea Berntzen / Jon Ranes</itunes:title>
+      <itunes:summary>TILBAKEMELDING: Hvordan har det gått med svigermor og Trine? PROBLMER: Har verdens beste kjæreste, men stalker fortsatt eksen / Snekkeren som aldri kom ut av do / Familien Mellom barken og veden / Hva er Herrenes Tale i 2026? / Kan det bli koslig å være arbeidsledig? / Kurrere ubalansen i vennskapet / Tanker om tvangstanker / Nostalgisk hamster trenger mere plass!</itunes:summary>
+      <itunes:duration>8693</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/q98tIm-AVbfEdgKS6D7qYADz-ZTI50YPdGBf6mkp_fNw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Dro Karoline på julebord eller jobb?</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet/l_820a02b6-90d3-4f67-8b34-b599a6667755</link>

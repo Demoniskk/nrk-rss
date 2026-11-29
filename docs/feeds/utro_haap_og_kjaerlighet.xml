@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Panelet: Datingkonsept og robotkjæreste</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_1126b1ba-ae54-4f6c-bd84-4e1b3da923ac</link>
+      <description>Panelet diskuterer utroskap i GTA 6 og frykten for å bli lurt i et forhold. Hva synes vikar Linn Skåber om dating?</description>
+      <guid isPermaLink="false">l_1126b1ba-ae54-4f6c-bd84-4e1b3da923ac</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/1126b1ba-ae54-4f6c-bd84-4e1b3da923ac_1403136b-0000-4dfd-ad66-1b266343d97e_ID192MP3.mp3" type="audio/mpeg" length="67541228"></enclosure>
+      <itunes:title>Panelet: Datingkonsept og robotkjæreste</itunes:title>
+      <itunes:summary>Panelet diskuterer utroskap i GTA 6 og frykten for å bli lurt i et forhold. Hva synes vikar Linn Skåber om dating?</itunes:summary>
+      <itunes:duration>2814</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/yJWGnGgnz8jzvPiGxbqKuQ_PjVBl4VqtDjjmQwLlbNQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Cecilie Fjellhøy: Kjærlighetssvindel</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_b6bf906c-1d1a-4af9-b1fe-23a07fe9a692</link>

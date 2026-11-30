@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Frps “umulige budsjettkutt”</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_20c67aae-f980-4f36-bc96-510d64b1c951</link>
+      <description>Frps budsjett er fullt av umulige kutt, sier Ap. Som selv har funnet det umulig å skaffe et flertall for statsbudsjettet sitt.</description>
+      <guid isPermaLink="false">l_20c67aae-f980-4f36-bc96-510d64b1c951</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/20c67aae-f980-4f36-bc96-510d64b1c951_79b7ab48-ac94-432b-a7dc-ca00a68fb72f_ID192MP3.mp3" type="audio/mpeg" length="21889772"></enclosure>
+      <itunes:title>Frps “umulige budsjettkutt”</itunes:title>
+      <itunes:summary>Frps budsjett er fullt av umulige kutt, sier Ap. Som selv har funnet det umulig å skaffe et flertall for statsbudsjettet sitt.</itunes:summary>
+      <itunes:duration>912</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/DSB-Q4V8xnEbTv-gMha4tw29phZI0An18PiGe5-cBZuw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Eit grønt nei og eit grønt ja</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_ff01d147-f31c-4664-bc30-27f9f2014d70</link>

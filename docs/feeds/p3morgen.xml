@@ -6,7 +6,7 @@
     <description>Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>P3morgen for B-mennesker</title>
       <link>https://radio.nrk.no/podkast/p3morgen</link>
     </image>
+    <item>
+      <title>Velkommen til «Secret santa»</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_70160cee-2e3b-4b84-8bea-7f132074ecd7</link>
+      <description>Vår hemmelige nissekonkurranse er tilbake! Skjønner du hvem som skjuler seg bak hintene, kan du vinne en P3morgen-kopp fylt med julegodt. Bli med på gjettingen!</description>
+      <guid isPermaLink="false">l_70160cee-2e3b-4b84-8bea-7f132074ecd7</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/70160cee-2e3b-4b84-8bea-7f132074ecd7_2663cdad-9edf-419d-a011-4e0f695dd9d2_ID192MP3.mp3" type="audio/mpeg" length="55168172"></enclosure>
+      <itunes:title>Velkommen til «Secret santa»</itunes:title>
+      <itunes:summary>Vår hemmelige nissekonkurranse er tilbake! Skjønner du hvem som skjuler seg bak hintene, kan du vinne en P3morgen-kopp fylt med julegodt. Bli med på gjettingen!</itunes:summary>
+      <itunes:duration>2298</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/2WrndQIO84Z1mA51ggTEMgpaubod5t1-Nw00IsBur5lA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Arin har aldri skjønt juletreprosessen</title>
       <link>https://radio.nrk.no/podkast/p3morgen/l_ecf46e19-17fe-48e8-833e-1297a39806e3</link>

@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Ytre høyre kan komme i regjering i Spania</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_38405aef-6aea-4b2c-84bf-96bebebb0885</link>
+      <description>Og statsbudsjettet har fortsatt ikke flertall.</description>
+      <guid isPermaLink="false">l_38405aef-6aea-4b2c-84bf-96bebebb0885</guid>
+      <pubDate>Mon, 30 Nov 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/38405aef-6aea-4b2c-84bf-96bebebb0885_1ee1d7f5-8ec8-4458-980c-449310fce4be_ID192MP3.mp3" type="audio/mpeg" length="8253548"></enclosure>
+      <itunes:title>Ytre høyre kan komme i regjering i Spania</itunes:title>
+      <itunes:summary>Og statsbudsjettet har fortsatt ikke flertall.</itunes:summary>
+      <itunes:duration>343</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/LCnpKHzm77GG4-WvZqDCRwcUhsOhjBdRouSNAhfk8bPw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Julebordene endrer seg</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_a022cc46-e938-4d88-85e9-4cfa7495e3c2</link>

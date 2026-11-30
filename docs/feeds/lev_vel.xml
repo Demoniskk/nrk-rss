@@ -6,7 +6,7 @@
     <description>Hva kan du gjøre for å leve litt smartere? Linnéa Myhre guider deg gjennom jungelen av helse- og livsstilsråd, med kunnskapsrike gjester.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/lev_vel.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lev vel</title>
       <link>https://radio.nrk.no/podkast/lev_vel</link>
     </image>
+    <item>
+      <title>På hjertet: Smågodtsmell</title>
+      <link>https://radio.nrk.no/podkast/lev_vel/l_033bb3aa-3f37-4402-b70a-3a531d3180d4</link>
+      <description>Lytterne har sendt inn merkelige snacks-forslag, og Linnéa har fått en ny «obsession».</description>
+      <guid isPermaLink="false">l_033bb3aa-3f37-4402-b70a-3a531d3180d4</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/033bb3aa-3f37-4402-b70a-3a531d3180d4_5b533065-a8e3-40e0-9869-9cc020a9e2a0_ID192MP3.mp3" type="audio/mpeg" length="38545388"></enclosure>
+      <itunes:title>På hjertet: Smågodtsmell</itunes:title>
+      <itunes:summary>Lytterne har sendt inn merkelige snacks-forslag, og Linnéa har fått en ny «obsession».</itunes:summary>
+      <itunes:duration>1606</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/RPyy1A2Jk0-GzpcdlrScEgd0MiLbJJHJXlmglZ5KjM1g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>På hjertet: Matfokuset i julen</title>
       <link>https://radio.nrk.no/podkast/lev_vel/l_e9bc0727-e68d-44b8-8f59-baa843bc09a4</link>

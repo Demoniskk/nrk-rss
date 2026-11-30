@@ -6,7 +6,7 @@
     <description>Forum for funfacts, hard forskning og bedrevitenskap </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Abels tårn</title>
       <link>https://radio.nrk.no/podkast/abels_taarn</link>
     </image>
+    <item>
+      <title>Hjernen lurer deg syk</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_dbcbe988-e3ae-4c42-a6b8-77732071fd36</link>
+      <description>Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit</description>
+      <guid isPermaLink="false">l_dbcbe988-e3ae-4c42-a6b8-77732071fd36</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3" type="audio/mpeg" length="40588460"></enclosure>
+      <itunes:title>Hjernen lurer deg syk</itunes:title>
+      <itunes:summary>Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit</itunes:summary>
+      <itunes:duration>1691</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Kan vin lukte kun drue?</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_1e29cc05-9628-4d75-9fbd-1726fd455975</link>

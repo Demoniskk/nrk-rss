@@ -6,7 +6,7 @@
     <description>Hverdagen er full av ting å bli glad av, det gjelder bare å legge merke til dem. Hver mandag i 52 uker presenterer vi en ny kilde til begeistring.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 23 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kilder_til_begeistring.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kilder til begeistring</title>
       <link>https://radio.nrk.no/podkast/kilder_til_begeistring</link>
     </image>
+    <item>
+      <title>Vedstabler</title>
+      <link>https://radio.nrk.no/podkast/kilder_til_begeistring/l_4344b68a-aed5-4d39-a2b4-5f8d03b61bf2</link>
+      <description>En vedstabel er en tidsmaskin.</description>
+      <guid isPermaLink="false">l_4344b68a-aed5-4d39-a2b4-5f8d03b61bf2</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kilder_til_begeistring/4344b68a-aed5-4d39-a2b4-5f8d03b61bf2_03475e50-a369-4bb9-a1af-8d62313b7a27_ID192MP3.mp3" type="audio/mpeg" length="2047148"></enclosure>
+      <itunes:title>Vedstabler</itunes:title>
+      <itunes:summary>En vedstabel er en tidsmaskin.</itunes:summary>
+      <itunes:duration>85</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Eizss9TojoUi7BM8TJEizwJbL2vW2JmRRaVCLZbj_d3A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Pastilleske</title>
       <link>https://radio.nrk.no/podkast/kilder_til_begeistring/l_59e6126c-b2af-49e4-80ca-96101a897f8a</link>

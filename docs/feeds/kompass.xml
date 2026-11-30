@@ -6,7 +6,7 @@
     <description>Pål Plassen utforskar trua, livssynet og verdiane vi navigerer etter i samfunnet.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 06 Oct 2026 04:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:04:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kompass.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kompass</title>
       <link>https://radio.nrk.no/podkast/kompass</link>
     </image>
+    <item>
+      <title>Over 2000 år gammelt mønster på moten - igjen</title>
+      <link>https://radio.nrk.no/podkast/kompass/l_1c7ea1d4-b94b-43c1-96aa-54bdc7bf7273</link>
+      <description>Med røtter fra zoroastrismen i det gamle Iran, har Paisley-mønsteret vært på reise gjennom hele verden. Elsket av cowboyer, hippier, homofile - og dronning Sonja.</description>
+      <guid isPermaLink="false">l_1c7ea1d4-b94b-43c1-96aa-54bdc7bf7273</guid>
+      <pubDate>Mon, 30 Nov 2026 06:04:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/1c7ea1d4-b94b-43c1-96aa-54bdc7bf7273_cf9fab48-3aa0-4072-93bd-35df9d1f4a8d_ID192MP3.mp3" type="audio/mpeg" length="20320172"></enclosure>
+      <itunes:title>Over 2000 år gammelt mønster på moten - igjen</itunes:title>
+      <itunes:summary>Med røtter fra zoroastrismen i det gamle Iran, har Paisley-mønsteret vært på reise gjennom hele verden. Elsket av cowboyer, hippier, homofile - og dronning Sonja.</itunes:summary>
+      <itunes:duration>846</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/iCYi34tHaiH_DnzN4d7VzQqs-7nrFv811OW8FocObcdQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Åndelighet på Granka</title>
       <link>https://radio.nrk.no/podkast/kompass/l_68918bba-20d7-4272-918b-ba20d722728f</link>

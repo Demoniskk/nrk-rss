@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Elon Musks Starlink: Går Norge i en felle?</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_5a771957-58c2-42f1-840b-9e50630d7db5</link>
+      <description>På papiret er de amerikanske satellittene en gavepakke for norsk forsvar. Nå roper flere varsko.  &#xA;</description>
+      <guid isPermaLink="false">l_5a771957-58c2-42f1-840b-9e50630d7db5</guid>
+      <pubDate>Mon, 30 Nov 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/5a771957-58c2-42f1-840b-9e50630d7db5_1b1f194a-4168-4a8f-b260-5787694b3274_ID192MP3.mp3" type="audio/mpeg" length="27763244"></enclosure>
+      <itunes:title>Elon Musks Starlink: Går Norge i en felle?</itunes:title>
+      <itunes:summary>På papiret er de amerikanske satellittene en gavepakke for norsk forsvar. Nå roper flere varsko.  &#xA;</itunes:summary>
+      <itunes:duration>1156</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/genl_NHpB0nGvDx4nhnrLAJBKvmcoc3kKHpB4KkNLwrg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Historiens største bankran: Står atommakt bak?</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_6f7412e0-8084-4af8-9b36-805ebeaf8974</link>

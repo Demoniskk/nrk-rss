@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>KI blir mattegeni</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_3d5a34f5-31fc-4751-ba0b-2915afc266ec</link>
+      <description>Nå kan kunstig intelligens regne i så rasende fart at professorer ikke skjønner bæra. Blir mattefaget overflødig snart?</description>
+      <guid isPermaLink="false">l_3d5a34f5-31fc-4751-ba0b-2915afc266ec</guid>
+      <pubDate>Mon, 30 Nov 2026 13:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/3d5a34f5-31fc-4751-ba0b-2915afc266ec_68b0238f-b228-44be-9ab5-27d7c58506b1_ID192MP3.mp3" type="audio/mpeg" length="35862956"></enclosure>
+      <itunes:title>KI blir mattegeni</itunes:title>
+      <itunes:summary>Nå kan kunstig intelligens regne i så rasende fart at professorer ikke skjønner bæra. Blir mattefaget overflødig snart?</itunes:summary>
+      <itunes:duration>1494</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/P92w4GW1cKQGYrJ-VnCzmw_WthdRo5TyD4IUt8dFicPQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Trumps USA: Venner &amp; fiender</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_7d16fd2e-cf0f-407c-81bb-a70d65069f3b</link>

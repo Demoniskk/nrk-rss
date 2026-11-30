@@ -6,7 +6,7 @@
     <description>Thomas Seltzer med gjester gir deg kvalifisert synsing og ren kvasi-idioti som gjør deg opplyst og forvirret.  &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 23 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/trygdekontoret.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Trygdekontoret</title>
       <link>https://radio.nrk.no/podkast/trygdekontoret</link>
     </image>
+    <item>
+      <title>Surfing</title>
+      <link>https://radio.nrk.no/podkast/trygdekontoret/l_70999158-3ef6-4813-9db8-124d5cf680b6</link>
+      <description>Hvordan ble en gammel hawaiisk tradisjon til global popkultur? Surfepioner og forfatter Elling Balhald om dopsmugling, tigerhaier og den evige jakten på den perfekte bølgen. </description>
+      <guid isPermaLink="false">l_70999158-3ef6-4813-9db8-124d5cf680b6</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/70999158-3ef6-4813-9db8-124d5cf680b6_08c47e97-88cc-4fbe-866d-e8f790447ef2_ID192MP3.mp3" type="audio/mpeg" length="79731116"></enclosure>
+      <itunes:title>Surfing</itunes:title>
+      <itunes:summary>Hvordan ble en gammel hawaiisk tradisjon til global popkultur? Surfepioner og forfatter Elling Balhald om dopsmugling, tigerhaier og den evige jakten på den perfekte bølgen. </itunes:summary>
+      <itunes:duration>3322</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Q4N5MyljdeD75WEYSvl7SwVE0wBFQRivTUQHHguIFbgg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Kunsten å leve i villmarka</title>
       <link>https://radio.nrk.no/podkast/trygdekontoret/l_2bab8fbd-a8fe-4df0-a78d-06dea3677951</link>

@@ -6,7 +6,7 @@
     <description>Hva er det som gjør enkelte så proppfulle av visjoner, giv og lidenskap? Vegard Larsen leter etter svar blant mennesker med unik drivkraft. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:15:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/drivkraft.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Drivkraft</title>
       <link>https://radio.nrk.no/podkast/drivkraft</link>
     </image>
+    <item>
+      <title>Jenny Jenssen</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_bb1699e8-ccb5-46f1-a9ca-d1d74da42072</link>
+      <description>– Det gikk opp for meg at jeg ikke var udødelig, sier artisten som ble zumbainstruktør i en alder av 60 år. </description>
+      <guid isPermaLink="false">l_bb1699e8-ccb5-46f1-a9ca-d1d74da42072</guid>
+      <pubDate>Mon, 30 Nov 2026 13:15:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/bb1699e8-ccb5-46f1-a9ca-d1d74da42072_b272a9ca-fd73-4393-9613-b473b2768b3b_ID192MP3.mp3" type="audio/mpeg" length="82457900"></enclosure>
+      <itunes:title>Jenny Jenssen</itunes:title>
+      <itunes:summary>– Det gikk opp for meg at jeg ikke var udødelig, sier artisten som ble zumbainstruktør i en alder av 60 år. </itunes:summary>
+      <itunes:duration>3435</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Cz5HODQ64RaCXNr2Wf9a9Qg74plgwAdURYlKNj7nRt4w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Tore Renberg</title>
       <link>https://radio.nrk.no/podkast/drivkraft/l_59d30e66-f36e-474b-98ab-50faa70a3dfe</link>

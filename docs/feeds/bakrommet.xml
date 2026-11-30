@@ -6,7 +6,7 @@
     <description>VM er over, men det er mye å glede seg til fremover. Vi følger landslagsfotballen og norske spillere ute i Europa.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 18 Nov 2026 02:38:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:48:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/bakrommet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Bakrommet</title>
       <link>https://radio.nrk.no/podkast/bakrommet</link>
     </image>
+    <item>
+      <title>Fordel å tape mot England?</title>
+      <link>https://radio.nrk.no/podkast/bakrommet/l_c13b3f85-82ce-4821-9a1b-68a6df3b86dc</link>
+      <description>Blir Norges vei mot EM lettere med tap mot England i Nasjonsligaen? &#xA;Er VAR snart dødt, tar kvinnene seg til VM. Og har en lytter klart å bevise vaier-saken?</description>
+      <guid isPermaLink="false">l_c13b3f85-82ce-4821-9a1b-68a6df3b86dc</guid>
+      <pubDate>Mon, 30 Nov 2026 12:48:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/bakrommet/c13b3f85-82ce-4821-9a1b-68a6df3b86dc_57ee8421-b049-4ce7-8e58-6f4f2f0f6e08_ID192MP3.mp3" type="audio/mpeg" length="49283180"></enclosure>
+      <itunes:title>Fordel å tape mot England?</itunes:title>
+      <itunes:summary>Blir Norges vei mot EM lettere med tap mot England i Nasjonsligaen? &#xA;Er VAR snart dødt, tar kvinnene seg til VM. Og har en lytter klart å bevise vaier-saken?</itunes:summary>
+      <itunes:duration>2053</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qv4rsAQ2_3U2fxnPCkH--gw7p-hjAvMGGav-I4R0j25A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Norge til kvartfinalen i Nasjonsligaen</title>
       <link>https://radio.nrk.no/podkast/bakrommet/l_16e61c13-7aa9-414f-860f-9b740044edd2</link>

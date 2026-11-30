@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Lives helsereise</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_2bdefae2-df15-4426-bd61-cf06f31c0647</link>
+      <description>I dag er det Live som har helsenytt. Mens Ronny kommer med en musikalsk utfordring som vil prege hele førjulstiden til Live.</description>
+      <guid isPermaLink="false">l_2bdefae2-df15-4426-bd61-cf06f31c0647</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/2bdefae2-df15-4426-bd61-cf06f31c0647_18b61f47-eeec-4eba-9a1d-786278a847b7_ID192MP3.mp3" type="audio/mpeg" length="42416684"></enclosure>
+      <itunes:title>Lives helsereise</itunes:title>
+      <itunes:summary>I dag er det Live som har helsenytt. Mens Ronny kommer med en musikalsk utfordring som vil prege hele førjulstiden til Live.</itunes:summary>
+      <itunes:duration>1767</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Å du salige førjulstid</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_ca51fc97-8fdd-4db0-85a2-f88673bf1b71</link>

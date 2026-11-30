@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Stigespel - Helene Langeland</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_af87c164-0272-4d06-a516-0c4b08f582c7</link>
+      <description>Livet leves forlengs, men erfares baklengs. Det gjør det vanskelig å bestandig klare å gjøre gode valg.</description>
+      <guid isPermaLink="false">l_af87c164-0272-4d06-a516-0c4b08f582c7</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/af87c164-0272-4d06-a516-0c4b08f582c7_6375e073-823a-4e25-8f11-6b52ecc38319_ID192MP3.mp3" type="audio/mpeg" length="5593004"></enclosure>
+      <itunes:title>Stigespel - Helene Langeland</itunes:title>
+      <itunes:summary>Livet leves forlengs, men erfares baklengs. Det gjør det vanskelig å bestandig klare å gjøre gode valg.</itunes:summary>
+      <itunes:duration>232</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/QmQZ1zV-heNIeID1TvUDhg4onSucFrQ32IeBPA8ut7bw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Evigheten - Stig Lægdene</title>
       <link>https://radio.nrk.no/podkast/andakten/l_39898285-a809-432d-9148-a06e5ee7e1ef</link>

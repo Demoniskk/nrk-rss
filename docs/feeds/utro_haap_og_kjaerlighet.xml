@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Kurt Nilsen: Sammen igjen</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_85e45a0c-f3a0-42e0-b323-71bdff62c790</link>
+      <description>Om møtet med kona på Idol, brudd, kjærlighetssorg og hvordan de fant tilbake til hverandre.</description>
+      <guid isPermaLink="false">l_85e45a0c-f3a0-42e0-b323-71bdff62c790</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/85e45a0c-f3a0-42e0-b323-71bdff62c790_fd6f701e-f96d-4618-a7ea-c420afb2fcec_ID192MP3.mp3" type="audio/mpeg" length="69770348"></enclosure>
+      <itunes:title>Kurt Nilsen: Sammen igjen</itunes:title>
+      <itunes:summary>Om møtet med kona på Idol, brudd, kjærlighetssorg og hvordan de fant tilbake til hverandre.</itunes:summary>
+      <itunes:duration>2907</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/86w_C3O9GENuXvHoZBpjDAJ6SuWxRVWm7zrn-phF8fiQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Panelet: Datingkonsept og robotkjæreste</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_1126b1ba-ae54-4f6c-bd84-4e1b3da923ac</link>

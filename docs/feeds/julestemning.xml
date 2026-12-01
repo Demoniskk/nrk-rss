@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Slaget om slaget</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_34278c7f-d088-4e3e-b3b1-755fd3db4e53</link>
+      <description>Nissen har pyntet huset til Ronny over natta, vi skal kåre det beste julekakeslaget, og det er litt skilsmissestemning i pipa.</description>
+      <guid isPermaLink="false">l_34278c7f-d088-4e3e-b3b1-755fd3db4e53</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/34278c7f-d088-4e3e-b3b1-755fd3db4e53_8055c7c8-4637-496e-85f6-00632e7f9635_ID192MP3.mp3" type="audio/mpeg" length="42235820"></enclosure>
+      <itunes:title>Slaget om slaget</itunes:title>
+      <itunes:summary>Nissen har pyntet huset til Ronny over natta, vi skal kåre det beste julekakeslaget, og det er litt skilsmissestemning i pipa.</itunes:summary>
+      <itunes:duration>1759</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YPQFWGpTNByEqIY_PyQ3Yg0nODAIPUQAFEs23zhXUS0w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Lives helsereise</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_2bdefae2-df15-4426-bd61-cf06f31c0647</link>

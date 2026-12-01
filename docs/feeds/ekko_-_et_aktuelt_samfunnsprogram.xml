@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Kvardagsliv til lyden av bomber</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_ac05673b-4a53-449b-9d41-e47be6b27560</link>
+      <description>Kva gjer det med oss å leve i krig? Forfattar Erika Fatland har samla historiane til ukrainarane ramma av krigen der.</description>
+      <guid isPermaLink="false">l_ac05673b-4a53-449b-9d41-e47be6b27560</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/ac05673b-4a53-449b-9d41-e47be6b27560_beb5cad6-c27a-4e5b-85fa-9e27b6b021f0_ID192MP3.mp3" type="audio/mpeg" length="53042156"></enclosure>
+      <itunes:title>Kvardagsliv til lyden av bomber</itunes:title>
+      <itunes:summary>Kva gjer det med oss å leve i krig? Forfattar Erika Fatland har samla historiane til ukrainarane ramma av krigen der.</itunes:summary>
+      <itunes:duration>2210</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/DBq9MaGVNsOG6PHKSq3BvQd-z_wrwEehSh4I9gEgB7sQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>KI blir mattegeni</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_3d5a34f5-31fc-4751-ba0b-2915afc266ec</link>

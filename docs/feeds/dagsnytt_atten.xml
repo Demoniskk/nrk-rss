@@ -6,7 +6,7 @@
     <description>Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Dagsnytt 18</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten</link>
     </image>
+    <item>
+      <title>Nobel-strid i Arbeiderpartiet</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_295bd1ee-e292-40ec-aa56-18c350c923ce</link>
+      <description>Lederen av Den Norske Nobelkomité, Jørgen Watne Frydnes, kan bli vraket.</description>
+      <guid isPermaLink="false">l_295bd1ee-e292-40ec-aa56-18c350c923ce</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/295bd1ee-e292-40ec-aa56-18c350c923ce_2344d6e5-3dea-47ee-9612-574c127388e0_ID192MP3.mp3" type="audio/mpeg" length="85017068"></enclosure>
+      <itunes:title>Nobel-strid i Arbeiderpartiet</itunes:title>
+      <itunes:summary>Lederen av Den Norske Nobelkomité, Jørgen Watne Frydnes, kan bli vraket.</itunes:summary>
+      <itunes:duration>3542</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/en0MQzk1D7DaTqkF12a8HAGO7IYe9BqB6WRHbP40GHDg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Budsjett-nei fra MDG</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_48a3eefa-108b-4539-96cb-7192c005455e</link>
+      <description>Regjeringa får ikke flertall for statsbudsjettet etter at MDG i dag sa nei.</description>
+      <guid isPermaLink="false">l_48a3eefa-108b-4539-96cb-7192c005455e</guid>
+      <pubDate>Mon, 30 Nov 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/48a3eefa-108b-4539-96cb-7192c005455e_3d5b0450-d626-479e-a6d3-d1396dcf209f_ID192MP3.mp3" type="audio/mpeg" length="85023404"></enclosure>
+      <itunes:title>Budsjett-nei fra MDG</itunes:title>
+      <itunes:summary>Regjeringa får ikke flertall for statsbudsjettet etter at MDG i dag sa nei.</itunes:summary>
+      <itunes:duration>3542</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/66upti5LBR92yC4B-j8HbQFq1fNlLlHQxJ3VgUitFySA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="November 2026">202611</podcast:season>
+    </item>
     <item>
       <title>Frps alternative budsjett</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_766f4932-c6f4-4dee-9a04-2ea45857e851</link>

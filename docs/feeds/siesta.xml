@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>Finn Gledes julekalender</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_917af1f6-59c7-4804-b2ea-d90ea9a21c3f</link>
+      <description>Vi åpner første luke i Finn Gledes julekalender, Daniel har intervjua en i Japan om julefinger og Anna er kokforbanna på nostalgi.</description>
+      <guid isPermaLink="false">l_917af1f6-59c7-4804-b2ea-d90ea9a21c3f</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/917af1f6-59c7-4804-b2ea-d90ea9a21c3f_bb1e5a54-5ca5-448a-9ac2-0c8aca26ca24_ID192MP3.mp3" type="audio/mpeg" length="59260652"></enclosure>
+      <itunes:title>Finn Gledes julekalender</itunes:title>
+      <itunes:summary>Vi åpner første luke i Finn Gledes julekalender, Daniel har intervjua en i Japan om julefinger og Anna er kokforbanna på nostalgi.</itunes:summary>
+      <itunes:duration>2469</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Anna er pick me </title>
       <link>https://radio.nrk.no/podkast/siesta/l_08cef8c4-3f0b-48ab-9c36-ef37d7b149e4</link>

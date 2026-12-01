@@ -6,7 +6,7 @@
     <description>Du husker ikke dager, men øyeblikk – gode og vonde. Og noen øyeblikk forandrer livet for alltid.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 24 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/yeblikket.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Øyeblikket</title>
       <link>https://radio.nrk.no/podkast/yeblikket</link>
     </image>
+    <item>
+      <title>Steingal</title>
+      <link>https://radio.nrk.no/podkast/yeblikket/l_c5e5991d-6ed3-4068-bba6-b9e4f13597e1</link>
+      <description>Då faren blir sjuk, må 17 år gamle Stein Sturla redde gruva hans. Seksti år etter risikerer han heile milliardformuen – for å redde verda.</description>
+      <guid isPermaLink="false">l_c5e5991d-6ed3-4068-bba6-b9e4f13597e1</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/yeblikket/c5e5991d-6ed3-4068-bba6-b9e4f13597e1_075f5e04-5b01-49bb-b714-78fc9b02353c_ID192MP3.mp3" type="audio/mpeg" length="44025452"></enclosure>
+      <itunes:title>Steingal</itunes:title>
+      <itunes:summary>Då faren blir sjuk, må 17 år gamle Stein Sturla redde gruva hans. Seksti år etter risikerer han heile milliardformuen – for å redde verda.</itunes:summary>
+      <itunes:duration>1834</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/dkdxQge_6o_u1beTNC1SoQ0T5vBHbYDEZA85fmGXy4rA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Skipet i hagen</title>
       <link>https://radio.nrk.no/podkast/yeblikket/l_ce5f11d2-6a4e-4196-a9b0-29733289058f</link>

@@ -6,7 +6,7 @@
     <description>De store sakene fra nyhetsbildet forklart av NRKs kommentatorer. Programleder er Eivind Waage.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 15:56:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:20:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kommentert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kommentert</title>
       <link>https://radio.nrk.no/podkast/kommentert</link>
     </image>
+    <item>
+      <title>Budsjettkaos: Kan tvinge Støre til å gå</title>
+      <link>https://radio.nrk.no/podkast/kommentert/l_3f0f07f0-4de6-46d9-82c9-cb00415e7107</link>
+      <description>Har MDG fått nok av det de mener er manglende klimasatsing hos regjeringen? Og kan dette ende med at de feller Jonas Gahr Støre, og Sylvi Listhaug blir statsminister?</description>
+      <guid isPermaLink="false">l_3f0f07f0-4de6-46d9-82c9-cb00415e7107</guid>
+      <pubDate>Tue, 01 Dec 2026 16:20:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kommentert/3f0f07f0-4de6-46d9-82c9-cb00415e7107_e8ab457b-b3d1-44d4-ae28-f229b593106a_ID192MP3.mp3" type="audio/mpeg" length="37857644"></enclosure>
+      <itunes:title>Budsjettkaos: Kan tvinge Støre til å gå</itunes:title>
+      <itunes:summary>Har MDG fått nok av det de mener er manglende klimasatsing hos regjeringen? Og kan dette ende med at de feller Jonas Gahr Støre, og Sylvi Listhaug blir statsminister?</itunes:summary>
+      <itunes:duration>1577</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/6SpJB1uoI2F1vvqI3kGazAxAC8-AeF518zYmDzZ5OTKQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Vold og våpen i skolen: Hvordan får vi kontroll?</title>
       <link>https://radio.nrk.no/podkast/kommentert/l_2429daa7-137c-4772-8117-c72b1bd81554</link>

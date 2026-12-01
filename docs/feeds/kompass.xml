@@ -6,7 +6,7 @@
     <description>Pål Plassen utforskar trua, livssynet og verdiane vi navigerer etter i samfunnet.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 05:04:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:05:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kompass.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kompass</title>
       <link>https://radio.nrk.no/podkast/kompass</link>
     </image>
+    <item>
+      <title>Mitt spesielle 2026: Sigbjørn Skåden</title>
+      <link>https://radio.nrk.no/podkast/kompass/l_c7e67d5b-d19c-45b2-af30-54b408bec07a</link>
+      <description>Han vant Nordisk Råds litteraturpris for &#34;Planterhaug&#34;. Da ble boka revet ut av butikkhyllene. Hvordan har det vært å oppleve slik suksess? Og hvordan har det samiske miljøet reagert på boka som mange har kalt &#34;samisk Twin Peaks&#34;?&#xA;</description>
+      <guid isPermaLink="false">l_c7e67d5b-d19c-45b2-af30-54b408bec07a</guid>
+      <pubDate>Mon, 30 Nov 2026 06:05:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/c7e67d5b-d19c-45b2-af30-54b408bec07a_2fa01a84-2c0f-4b99-81fa-3665a9ce189f_ID192MP3.mp3" type="audio/mpeg" length="43643564"></enclosure>
+      <itunes:title>Mitt spesielle 2026: Sigbjørn Skåden</itunes:title>
+      <itunes:summary>Han vant Nordisk Råds litteraturpris for &#34;Planterhaug&#34;. Da ble boka revet ut av butikkhyllene. Hvordan har det vært å oppleve slik suksess? Og hvordan har det samiske miljøet reagert på boka som mange har kalt &#34;samisk Twin Peaks&#34;?&#xA;</itunes:summary>
+      <itunes:duration>1818</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WLyzXCYThAj05HLncuXDIQEPH6iKBeOd_f7kW1pvnH0w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Over 2000 år gammelt mønster på moten - igjen</title>
       <link>https://radio.nrk.no/podkast/kompass/l_1c7ea1d4-b94b-43c1-96aa-54bdc7bf7273</link>

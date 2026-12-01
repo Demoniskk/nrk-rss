@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Bekymret for unges paracetbruk</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_3e8e0b0a-95f0-4f57-a187-687dbb0fc316</link>
+      <description>Og Tarantino vil lage gammelmannsfilmer.</description>
+      <guid isPermaLink="false">l_3e8e0b0a-95f0-4f57-a187-687dbb0fc316</guid>
+      <pubDate>Tue, 01 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/3e8e0b0a-95f0-4f57-a187-687dbb0fc316_c2c33812-7b78-4eaf-84b4-f7070927bccb_ID192MP3.mp3" type="audio/mpeg" length="9827756"></enclosure>
+      <itunes:title>Bekymret for unges paracetbruk</itunes:title>
+      <itunes:summary>Og Tarantino vil lage gammelmannsfilmer.</itunes:summary>
+      <itunes:duration>409</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Un9LMAUYig2zODruspVizAw0JxJbYG85XeQGEFW4OUpg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Ytre høyre kan komme i regjering i Spania</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_38405aef-6aea-4b2c-84bf-96bebebb0885</link>

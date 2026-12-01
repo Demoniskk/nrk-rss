@@ -6,7 +6,7 @@
     <description>Hva er det som gjør enkelte så proppfulle av visjoner, giv og lidenskap? Vegard Larsen leter etter svar blant mennesker med unik drivkraft. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 12:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:11:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/drivkraft.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Drivkraft</title>
       <link>https://radio.nrk.no/podkast/drivkraft</link>
     </image>
+    <item>
+      <title>Jens Harald Eliassen</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_23b887e0-7e9e-44bf-b0fa-7d9767272f67</link>
+      <description>– At HIV-positive med riktig behandling kan IKKE smitte, er det viktigste jeg har å si, forteller designeren som har levd med HIV siden 1980-tallet. </description>
+      <guid isPermaLink="false">l_23b887e0-7e9e-44bf-b0fa-7d9767272f67</guid>
+      <pubDate>Tue, 01 Dec 2026 13:11:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/23b887e0-7e9e-44bf-b0fa-7d9767272f67_7d3cad74-586f-4f15-8fd6-1bad82363a2f_ID192MP3.mp3" type="audio/mpeg" length="82585196"></enclosure>
+      <itunes:title>Jens Harald Eliassen</itunes:title>
+      <itunes:summary>– At HIV-positive med riktig behandling kan IKKE smitte, er det viktigste jeg har å si, forteller designeren som har levd med HIV siden 1980-tallet. </itunes:summary>
+      <itunes:duration>3441</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/tjNuCWniPka2IzNEx0aOpAGubjai5q7fnpFbfbgDtIGQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Jenny Jenssen</title>
       <link>https://radio.nrk.no/podkast/drivkraft/l_bb1699e8-ccb5-46f1-a9ca-d1d74da42072</link>

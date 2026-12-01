@@ -6,7 +6,7 @@
     <description>Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Baksnakk</title>
       <link>https://radio.nrk.no/podkast/baksnakk</link>
     </image>
+    <item>
+      <title>GTA 6, blånisser og en forferdelig trener</title>
+      <link>https://radio.nrk.no/podkast/baksnakk/l_19cbfef2-a308-4d30-9455-36f369f46a51</link>
+      <description>Kan gutter med kjæreste spille Grand Theft Auto? &#xA;God 1. desember!&#xA;&#xA;Send oss spørsmål i appen NRK Radio! :)</description>
+      <guid isPermaLink="false">l_19cbfef2-a308-4d30-9455-36f369f46a51</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/19cbfef2-a308-4d30-9455-36f369f46a51_b18c2015-2b17-46ce-b171-13eb96b64cd3_ID192MP3.mp3" type="audio/mpeg" length="81123884"></enclosure>
+      <itunes:title>GTA 6, blånisser og en forferdelig trener</itunes:title>
+      <itunes:summary>Kan gutter med kjæreste spille Grand Theft Auto? &#xA;God 1. desember!&#xA;&#xA;Send oss spørsmål i appen NRK Radio! :)</itunes:summary>
+      <itunes:duration>3380</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Baksnakk live fra Demokratifestivalen</title>
       <link>https://radio.nrk.no/podkast/baksnakk/l_7f2bd98b-13dc-4e4c-9a7d-53fdcba48e04</link>

@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Gambling på nett: Jakten på kasinokongen</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_d143c7d8-912c-4bad-9f89-729ce0e63a2f</link>
+      <description>Nordmenn spiller bort store summer på ulovlige nettkasinoer. Bak ett av dem står en norsk mangemillionær - hvem er han?</description>
+      <guid isPermaLink="false">l_d143c7d8-912c-4bad-9f89-729ce0e63a2f</guid>
+      <pubDate>Tue, 01 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/d143c7d8-912c-4bad-9f89-729ce0e63a2f_9315f8ed-6d2e-4545-a613-d0f817eacc58_ID192MP3.mp3" type="audio/mpeg" length="18729260"></enclosure>
+      <itunes:title>Gambling på nett: Jakten på kasinokongen</itunes:title>
+      <itunes:summary>Nordmenn spiller bort store summer på ulovlige nettkasinoer. Bak ett av dem står en norsk mangemillionær - hvem er han?</itunes:summary>
+      <itunes:duration>780</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/LPHvA5XdI7H4pYRfZh4IGghifxWEJvMhFIy1eImPZZSw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Elon Musks Starlink: Går Norge i en felle?</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_5a771957-58c2-42f1-840b-9e50630d7db5</link>

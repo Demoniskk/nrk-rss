@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Ei brødskive- Helene Langeland</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_cd584c27-6a84-430d-b0c8-de9b9ccfeb30</link>
+      <description>Dagens andakt er en fortelling om det store i det små. Om omsorgen i ei brødskive.</description>
+      <guid isPermaLink="false">l_cd584c27-6a84-430d-b0c8-de9b9ccfeb30</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/cd584c27-6a84-430d-b0c8-de9b9ccfeb30_c6a68845-f6f8-4ed7-92eb-09d906a4dba2_ID192MP3.mp3" type="audio/mpeg" length="5396588"></enclosure>
+      <itunes:title>Ei brødskive- Helene Langeland</itunes:title>
+      <itunes:summary>Dagens andakt er en fortelling om det store i det små. Om omsorgen i ei brødskive.</itunes:summary>
+      <itunes:duration>224</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/QmQZ1zV-heNIeID1TvUDhg4onSucFrQ32IeBPA8ut7bw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Gode valg - Helene Langeland</title>
       <link>https://radio.nrk.no/podkast/andakten/l_c8830747-30d9-4cf5-9544-53ddb265cce8</link>

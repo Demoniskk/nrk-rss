@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Julesyndrom- med Ann Helen Kolås Ingebrigtsen</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_415f5d90-1aac-4204-9b46-9387d1f76e2e</link>
+      <description>Kva med oss som ikkje er så hekta på jul, undrar forfattaren Ann Helen Kolås Ingebrigtsen. </description>
+      <guid isPermaLink="false">l_415f5d90-1aac-4204-9b46-9387d1f76e2e</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/415f5d90-1aac-4204-9b46-9387d1f76e2e_fed62df2-9897-4037-8115-bac530bb4a92_ID192MP3.mp3" type="audio/mpeg" length="3707756"></enclosure>
+      <itunes:title>Julesyndrom- med Ann Helen Kolås Ingebrigtsen</itunes:title>
+      <itunes:summary>Kva med oss som ikkje er så hekta på jul, undrar forfattaren Ann Helen Kolås Ingebrigtsen. </itunes:summary>
+      <itunes:duration>154</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/X2COIk2Hv6DH_Z7r5ijDmQN69LbCSFtAo-oo48HGwXvw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Goro - med Gunn Marit Nisja</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_d49bb398-709c-4eb4-904f-393a7e95dd1c</link>

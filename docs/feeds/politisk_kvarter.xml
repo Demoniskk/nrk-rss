@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Bråk om Nobels fredspris</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_45707b68-7cf3-41d9-bfc4-9517f36f0ae6</link>
+      <description>Arbeiderpartiet vurderer å kaste lederen av Nobelkomiteen.  Det vil skade komiteens anseelse, advarer tidligere medlem. </description>
+      <guid isPermaLink="false">l_45707b68-7cf3-41d9-bfc4-9517f36f0ae6</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/45707b68-7cf3-41d9-bfc4-9517f36f0ae6_1106ce32-ee5d-4ffe-90bb-15b6448b3850_ID192MP3.mp3" type="audio/mpeg" length="21756140"></enclosure>
+      <itunes:title>Bråk om Nobels fredspris</itunes:title>
+      <itunes:summary>Arbeiderpartiet vurderer å kaste lederen av Nobelkomiteen.  Det vil skade komiteens anseelse, advarer tidligere medlem. </itunes:summary>
+      <itunes:duration>906</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/GUZLWyEdZCp_Ki0M1NPQmAbumNqxdcGypZY1j9251kIg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Regjeringen stanser ikke gruvesalg</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_96587708-89dd-4419-bd9e-35c5b55b8279</link>

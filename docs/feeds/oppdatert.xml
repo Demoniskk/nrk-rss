@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Fra fredshåp til folkemord: Dette er Myanmar-saken</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_eaee05fb-844c-4bb9-827c-28784365b942</link>
+      <description>En fredsprisvinner var ansikt utad for landet. Men i kulissene skjedde det grusomme ting.</description>
+      <guid isPermaLink="false">l_eaee05fb-844c-4bb9-827c-28784365b942</guid>
+      <pubDate>Wed, 02 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/eaee05fb-844c-4bb9-827c-28784365b942_a21c19a5-6790-45d9-b6af-b7c903ce048f_ID192MP3.mp3" type="audio/mpeg" length="26083628"></enclosure>
+      <itunes:title>Fra fredshåp til folkemord: Dette er Myanmar-saken</itunes:title>
+      <itunes:summary>En fredsprisvinner var ansikt utad for landet. Men i kulissene skjedde det grusomme ting.</itunes:summary>
+      <itunes:duration>1086</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/uCg5K4uY81zpDei_sk3hOQqerBkKTs9qXNYOB8RIREZQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Gambling på nett: Jakten på kasinokongen</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_d143c7d8-912c-4bad-9f89-729ce0e63a2f</link>

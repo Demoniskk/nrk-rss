@@ -6,7 +6,7 @@
     <description>Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>P3morgen for B-mennesker</title>
       <link>https://radio.nrk.no/podkast/p3morgen</link>
     </image>
+    <item>
+      <title>Vi skal arrangere verdens beste luciatog</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_133fe9a7-7a47-4e62-8e2d-d41151849d80</link>
+      <description>I dag kommer vi med store nyheter! Vi skal nemlig arrangere et spesielt luciatog, og vi vil ha deg med på reisen!</description>
+      <guid isPermaLink="false">l_133fe9a7-7a47-4e62-8e2d-d41151849d80</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/133fe9a7-7a47-4e62-8e2d-d41151849d80_cc80c622-65b8-4de5-96e5-0cad80f5d214_ID192MP3.mp3" type="audio/mpeg" length="59144876"></enclosure>
+      <itunes:title>Vi skal arrangere verdens beste luciatog</itunes:title>
+      <itunes:summary>I dag kommer vi med store nyheter! Vi skal nemlig arrangere et spesielt luciatog, og vi vil ha deg med på reisen!</itunes:summary>
+      <itunes:duration>2464</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/MRcbSK51DxPaTqJSS2BU4gFYsyGGYSggQ1-w-3NOY2lA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Velkommen til «Secret santa»</title>
       <link>https://radio.nrk.no/podkast/p3morgen/l_70160cee-2e3b-4b84-8bea-7f132074ecd7</link>

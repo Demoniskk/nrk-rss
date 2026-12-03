@@ -6,7 +6,7 @@
     <description>Forum for funfacts, hard forskning og bedrevitenskap </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Abels tårn</title>
       <link>https://radio.nrk.no/podkast/abels_taarn</link>
     </image>
+    <item>
+      <title>Tryna på isen?</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_adfaee91-56b4-4d41-97d5-df75fdbf9080</link>
+      <description>Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel</description>
+      <guid isPermaLink="false">l_adfaee91-56b4-4d41-97d5-df75fdbf9080</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3" type="audio/mpeg" length="43384364"></enclosure>
+      <itunes:title>Tryna på isen?</itunes:title>
+      <itunes:summary>Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel</itunes:summary>
+      <itunes:duration>1807</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Hjernen lurer deg syk</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_dbcbe988-e3ae-4c42-a6b8-77732071fd36</link>

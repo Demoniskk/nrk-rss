@@ -6,7 +6,7 @@
     <description>Hvordan kan noen få ord gi trøst, håp og et lite løft i hverdagen? Hans Olav Brenner og gjester deler sine favorittdikt.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/brenner_deler_dikt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Brenner deler dikt</title>
       <link>https://radio.nrk.no/podkast/brenner_deler_dikt</link>
     </image>
+    <item>
+      <title>Christian Mikkelsen: Dødsangst</title>
+      <link>https://radio.nrk.no/podkast/brenner_deler_dikt/l_6cd5b4de-1051-4506-b045-5e75d8e754a2</link>
+      <description>Komikeren sa han hadde dødsangst. Men har han egentlig det?</description>
+      <guid isPermaLink="false">l_6cd5b4de-1051-4506-b045-5e75d8e754a2</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/brenner_deler_dikt/6cd5b4de-1051-4506-b045-5e75d8e754a2_9c7d0aca-43f0-4908-8a97-a45900ae73fc_ID192MP3.mp3" type="audio/mpeg" length="23299820"></enclosure>
+      <itunes:title>Christian Mikkelsen: Dødsangst</itunes:title>
+      <itunes:summary>Komikeren sa han hadde dødsangst. Men har han egentlig det?</itunes:summary>
+      <itunes:duration>970</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/P5IAxFqEvAPL33Bu0RSvCQuq73Jz9ogU4DQOCXuyqPew"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Tore Renberg: Besatt av barokken</title>
       <link>https://radio.nrk.no/podkast/brenner_deler_dikt/l_a6bee126-f6e0-40c9-96a3-985979190f9b</link>

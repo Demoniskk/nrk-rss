@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>Vi kom oss ikke til Svalbard</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_ca28608b-7a9f-4f11-90cf-b5598ff13cb4</link>
+      <description>Anna er sjuk, men regjeringa er med. Vi lukter på Daniels finger, Finn Gledes julekalender ruller videre og Sofie skal finne en kjendis i Wikipedia. </description>
+      <guid isPermaLink="false">l_ca28608b-7a9f-4f11-90cf-b5598ff13cb4</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/ca28608b-7a9f-4f11-90cf-b5598ff13cb4_92a311df-faa5-480d-808a-77a84f312c21_ID192MP3.mp3" type="audio/mpeg" length="65874284"></enclosure>
+      <itunes:title>Vi kom oss ikke til Svalbard</itunes:title>
+      <itunes:summary>Anna er sjuk, men regjeringa er med. Vi lukter på Daniels finger, Finn Gledes julekalender ruller videre og Sofie skal finne en kjendis i Wikipedia. </itunes:summary>
+      <itunes:duration>2744</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Finn Gledes julekalender</title>
       <link>https://radio.nrk.no/podkast/siesta/l_917af1f6-59c7-4804-b2ea-d90ea9a21c3f</link>

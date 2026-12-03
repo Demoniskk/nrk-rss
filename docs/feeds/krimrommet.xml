@@ -6,7 +6,7 @@
     <description>Bak overskriftene skjuler det seg detaljer vi vanligvis ikke får vite. Dennis og Valentina gjør et dypdykk i aktuelle krimsaker.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/krimrommet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Krimrommet</title>
       <link>https://radio.nrk.no/podkast/krimrommet</link>
     </image>
+    <item>
+      <title>Babyfabrikken (2): Skrekkens hus</title>
+      <link>https://radio.nrk.no/podkast/krimrommet/l_7a678312-f07d-4fd7-8b19-607423a9fb4e</link>
+      <description>I mai 2025 rykker politiet ut til en overdådig familiebolig i utkanten av Los Angeles. Der gjør de et sjokkerende funn. </description>
+      <guid isPermaLink="false">l_7a678312-f07d-4fd7-8b19-607423a9fb4e</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/krimrommet/7a678312-f07d-4fd7-8b19-607423a9fb4e_5dc7122e-b0c8-4750-9cc5-c074a59b0e27_ID192MP3.mp3" type="audio/mpeg" length="38150828"></enclosure>
+      <itunes:title>Babyfabrikken (2): Skrekkens hus</itunes:title>
+      <itunes:summary>I mai 2025 rykker politiet ut til en overdådig familiebolig i utkanten av Los Angeles. Der gjør de et sjokkerende funn. </itunes:summary>
+      <itunes:duration>1589</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/g0MuSvOAkCc43fiNMrRUhQO0GzE8h2V-SPsAgnPfRvAA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Babyfabrikken (1): Hemmeligheten</title>
       <link>https://radio.nrk.no/podkast/krimrommet/l_cb5b165d-6461-4d74-9aa0-7db11005faa7</link>

@@ -6,7 +6,7 @@
     <description>Hva er det som gjør enkelte så proppfulle av visjoner, giv og lidenskap? Vegard Larsen leter etter svar blant mennesker med unik drivkraft. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 12:11:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:15:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/drivkraft.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Drivkraft</title>
       <link>https://radio.nrk.no/podkast/drivkraft</link>
     </image>
+    <item>
+      <title>Herbjørg Wassmo</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_1001c609-ce96-45cc-8346-ecbdd6154525</link>
+      <description>– Virkeligheten dasker meg rundt ørene av og til, forteller den bestselgende forfatteren.&#xA;</description>
+      <guid isPermaLink="false">l_1001c609-ce96-45cc-8346-ecbdd6154525</guid>
+      <pubDate>Wed, 02 Dec 2026 12:15:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/1001c609-ce96-45cc-8346-ecbdd6154525_bfe46f9e-478c-4d51-a7e3-72f335670653_ID192MP3.mp3" type="audio/mpeg" length="82093292"></enclosure>
+      <itunes:title>Herbjørg Wassmo</itunes:title>
+      <itunes:summary>– Virkeligheten dasker meg rundt ørene av og til, forteller den bestselgende forfatteren.&#xA;</itunes:summary>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Wdu5VEaZl2AeDmE4GASKCQwYuecMeqLN-4XgFZSxeO4g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Jens Harald Eliassen</title>
       <link>https://radio.nrk.no/podkast/drivkraft/l_23b887e0-7e9e-44bf-b0fa-7d9767272f67</link>

@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Nytt håp for bukspyttkjertelkreft</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_47fa306d-d0f9-4796-8b59-947641dafdac</link>
+      <description>Hundrevis av kreftleger reiste seg og klappet da de ble presentert for nye behandlingsmetoder mot bukspyttkjertelkreft. Piller og vaksine gir håp for en pasientgruppe med svært alvorlig sykdom.</description>
+      <guid isPermaLink="false">l_47fa306d-d0f9-4796-8b59-947641dafdac</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/47fa306d-d0f9-4796-8b59-947641dafdac_e463936a-96b1-4082-bd16-cfb80a4bbddb_ID192MP3.mp3" type="audio/mpeg" length="37957868"></enclosure>
+      <itunes:title>Nytt håp for bukspyttkjertelkreft</itunes:title>
+      <itunes:summary>Hundrevis av kreftleger reiste seg og klappet da de ble presentert for nye behandlingsmetoder mot bukspyttkjertelkreft. Piller og vaksine gir håp for en pasientgruppe med svært alvorlig sykdom.</itunes:summary>
+      <itunes:duration>1581</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ZiiZOOuOSfmMeIQFHmymkQwUCqlozIqObhZ6z52LImRQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Kvardagsliv til lyden av bomber</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_ac05673b-4a53-449b-9d41-e47be6b27560</link>

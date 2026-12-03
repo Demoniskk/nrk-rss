@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Orgelstjerne på besøk</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_1728ac77-8313-4743-81a9-45ad2b41eb5a</link>
+      <description>Den første bomba går av i Ronnys badebombekalender, og Lives orgelmentor Victoria Ulriksen kommer innom kottet.</description>
+      <guid isPermaLink="false">l_1728ac77-8313-4743-81a9-45ad2b41eb5a</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/1728ac77-8313-4743-81a9-45ad2b41eb5a_172ebac8-adfd-4ea2-97d6-769972076198_ID192MP3.mp3" type="audio/mpeg" length="45914156"></enclosure>
+      <itunes:title>Orgelstjerne på besøk</itunes:title>
+      <itunes:summary>Den første bomba går av i Ronnys badebombekalender, og Lives orgelmentor Victoria Ulriksen kommer innom kottet.</itunes:summary>
+      <itunes:duration>1913</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/QgUo7tQY1C5xby1MKBu7eQXAMTlhQQVm81qZU_CerOGg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Slaget om slaget</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_34278c7f-d088-4e3e-b3b1-755fd3db4e53</link>

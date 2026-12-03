@@ -6,7 +6,7 @@
     <description>En gjeng komikere gir deg det morsomste fra sportens verden akkurat nå.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/sportsdesken_brenner.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Sportsdesken brenner</title>
       <link>https://radio.nrk.no/podkast/sportsdesken_brenner</link>
     </image>
+    <item>
+      <title>Unghingster med morrabrød</title>
+      <link>https://radio.nrk.no/podkast/sportsdesken_brenner/l_9584617c-f427-48f4-a455-9852d8a09c91</link>
+      <description>Klæbo kaller sine rivaler «to unghingster med morrabrød». Mia og Espen ryker i tottene på hverandre. Igjen. </description>
+      <guid isPermaLink="false">l_9584617c-f427-48f4-a455-9852d8a09c91</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/sportsdesken_brenner/9584617c-f427-48f4-a455-9852d8a09c91_24534b4f-9b37-4b49-82ac-04ebc091a8b6_ID192MP3.mp3" type="audio/mpeg" length="64832876"></enclosure>
+      <itunes:title>Unghingster med morrabrød</itunes:title>
+      <itunes:summary>Klæbo kaller sine rivaler «to unghingster med morrabrød». Mia og Espen ryker i tottene på hverandre. Igjen. </itunes:summary>
+      <itunes:duration>2701</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/aAsmlAkvcoY2RTYmfdd4hw7kX_jBjXf6NZcY-lrmV2kw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>God sportsånd er for tapere</title>
       <link>https://radio.nrk.no/podkast/sportsdesken_brenner/l_e88f7fac-5c15-4e3b-acc1-ef62017f5499</link>

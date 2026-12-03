@@ -6,7 +6,7 @@
     <description>Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Dagsnytt 18</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten</link>
     </image>
+    <item>
+      <title>AP vraker Nobelkomiteens leder</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_6a7c348a-ea1c-4dd3-8ed2-dcbc94981d08</link>
+      <description>Nobelkomiteens nåværende leder Jørgen Watne Frydnes er vraket etter intern strid i Ap. Det er første gang en leder av Nobelkomiteen er vraket på denne måten.</description>
+      <guid isPermaLink="false">l_6a7c348a-ea1c-4dd3-8ed2-dcbc94981d08</guid>
+      <pubDate>Wed, 02 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/6a7c348a-ea1c-4dd3-8ed2-dcbc94981d08_b9a012b8-4591-418f-b1d7-c69d7d332ec4_ID192MP3.mp3" type="audio/mpeg" length="85027436"></enclosure>
+      <itunes:title>AP vraker Nobelkomiteens leder</itunes:title>
+      <itunes:summary>Nobelkomiteens nåværende leder Jørgen Watne Frydnes er vraket etter intern strid i Ap. Det er første gang en leder av Nobelkomiteen er vraket på denne måten.</itunes:summary>
+      <itunes:duration>3542</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/518CFJLmc2LlOtDbfZMJJwI4w9xT3iJ-dobPguYL58Gw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Nobel-strid i Arbeiderpartiet</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_295bd1ee-e292-40ec-aa56-18c350c923ce</link>

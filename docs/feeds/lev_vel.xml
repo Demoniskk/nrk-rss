@@ -6,7 +6,7 @@
     <description>Hva kan du gjøre for å leve litt smartere? Linnéa Myhre guider deg gjennom jungelen av helse- og livsstilsråd, med kunnskapsrike gjester.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/lev_vel.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lev vel</title>
       <link>https://radio.nrk.no/podkast/lev_vel</link>
     </image>
+    <item>
+      <title>Når bør du slå opp med en venn? </title>
+      <link>https://radio.nrk.no/podkast/lev_vel/l_3d394d18-8559-45b3-a3e4-7c59fdf29f65</link>
+      <description>Dårlige vennskap og hvordan avslutte det? Psykolog Frode Thuen gir sine råd. </description>
+      <guid isPermaLink="false">l_3d394d18-8559-45b3-a3e4-7c59fdf29f65</guid>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/3d394d18-8559-45b3-a3e4-7c59fdf29f65_ad6f8fdd-7fd0-43dc-9d0c-096c2bbee54c_ID192MP3.mp3" type="audio/mpeg" length="65161196"></enclosure>
+      <itunes:title>Når bør du slå opp med en venn? </itunes:title>
+      <itunes:summary>Dårlige vennskap og hvordan avslutte det? Psykolog Frode Thuen gir sine råd. </itunes:summary>
+      <itunes:duration>2714</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>På hjertet: Smågodtsmell</title>
       <link>https://radio.nrk.no/podkast/lev_vel/l_033bb3aa-3f37-4402-b70a-3a531d3180d4</link>

@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Flørter Mette Frederiksen med høyreekstreme konspirasjonsteorier?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_31e2f6b0-7d9a-4eb6-9573-70f8e40033b3</link>
+      <description>Den danske statsminister sa hun ikke ønsket seg &#34;befolkningsutskiftning&#34;. Nå anklages hun for å spre rasistisk retorikk. </description>
+      <guid isPermaLink="false">l_31e2f6b0-7d9a-4eb6-9573-70f8e40033b3</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/31e2f6b0-7d9a-4eb6-9573-70f8e40033b3_d6646fd3-a7b2-47ed-ada5-22c073f08243_ID192MP3.mp3" type="audio/mpeg" length="21741740"></enclosure>
+      <itunes:title>Flørter Mette Frederiksen med høyreekstreme konspirasjonsteorier?</itunes:title>
+      <itunes:summary>Den danske statsminister sa hun ikke ønsket seg &#34;befolkningsutskiftning&#34;. Nå anklages hun for å spre rasistisk retorikk. </itunes:summary>
+      <itunes:duration>905</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/5bX1Hud7EHVDmYcC_QghuQ-PettiR09iSHgiJ6wk3xUg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Bråk om Nobels fredspris</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_45707b68-7cf3-41d9-bfc4-9517f36f0ae6</link>

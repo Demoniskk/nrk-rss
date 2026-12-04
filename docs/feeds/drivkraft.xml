@@ -6,7 +6,7 @@
     <description>Hva er det som gjør enkelte så proppfulle av visjoner, giv og lidenskap? Vegard Larsen leter etter svar blant mennesker med unik drivkraft. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 11:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/drivkraft.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Drivkraft</title>
       <link>https://radio.nrk.no/podkast/drivkraft</link>
     </image>
+    <item>
+      <title>Trond Moi</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_19693471-3705-49cf-a2e1-b77cd2db2945</link>
+      <description>– Jeg datt rett ned i Halleluja-gryten, forteller kokken om  den kristne oppveksten i Kvinesdal&#xA;</description>
+      <guid isPermaLink="false">l_19693471-3705-49cf-a2e1-b77cd2db2945</guid>
+      <pubDate>Thu, 03 Dec 2026 13:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/19693471-3705-49cf-a2e1-b77cd2db2945_69077c29-42b5-4a58-aad4-16e6b2bc4202_ID192MP3.mp3" type="audio/mpeg" length="82270124"></enclosure>
+      <itunes:title>Trond Moi</itunes:title>
+      <itunes:summary>– Jeg datt rett ned i Halleluja-gryten, forteller kokken om  den kristne oppveksten i Kvinesdal&#xA;</itunes:summary>
+      <itunes:duration>3427</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/OWficJhHD8B6WQMXl0MS6wECMzCVgU3vdIPDbydw2Gug"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Herbjørg Wassmo</title>
       <link>https://radio.nrk.no/podkast/drivkraft/l_1001c609-ce96-45cc-8346-ecbdd6154525</link>

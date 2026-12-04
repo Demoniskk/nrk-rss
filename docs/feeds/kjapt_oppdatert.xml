@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:06:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Hvem blir leder av Nobelkomiteen?</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_33688a11-b984-4c56-9294-8cc4adbad79b</link>
+      <description>Og 183 000 ubesvarte anrop til krisetelefonene.</description>
+      <guid isPermaLink="false">l_33688a11-b984-4c56-9294-8cc4adbad79b</guid>
+      <pubDate>Thu, 03 Dec 2026 06:06:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/33688a11-b984-4c56-9294-8cc4adbad79b_20066d3d-e6c9-42a4-9cd2-ca5eb9f756bf_ID192MP3.mp3" type="audio/mpeg" length="10160684"></enclosure>
+      <itunes:title>Hvem blir leder av Nobelkomiteen?</itunes:title>
+      <itunes:summary>Og 183 000 ubesvarte anrop til krisetelefonene.</itunes:summary>
+      <itunes:duration>423</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/drtb86LAMN1-MCsXE1lZHwxTny_FMz86_yBZEQmfTQYA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Dette er de rikeste i landet</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_7f5b6379-4257-4781-b520-d1cdc46c0fb8</link>

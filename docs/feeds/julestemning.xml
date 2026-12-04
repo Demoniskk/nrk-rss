@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Bestemors fingre lukter gammelt fett</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_50e6aeed-8c92-4e0a-a29a-335b050600c1</link>
+      <description>Live og Ronny annonserer første vinner i Slaget om slaget, og parrer Alf Prøysen og Tom Jones.</description>
+      <guid isPermaLink="false">l_50e6aeed-8c92-4e0a-a29a-335b050600c1</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/50e6aeed-8c92-4e0a-a29a-335b050600c1_39c2b220-a8ce-429a-977a-84a4ef9d377d_ID192MP3.mp3" type="audio/mpeg" length="44343404"></enclosure>
+      <itunes:title>Bestemors fingre lukter gammelt fett</itunes:title>
+      <itunes:summary>Live og Ronny annonserer første vinner i Slaget om slaget, og parrer Alf Prøysen og Tom Jones.</itunes:summary>
+      <itunes:duration>1847</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/QDcQjjefTz_Z-yDnqTZN7wZymEepZvFc5gm_YZge80Vw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Orgelstjerne på besøk</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_1728ac77-8313-4743-81a9-45ad2b41eb5a</link>

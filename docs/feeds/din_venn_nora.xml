@@ -6,7 +6,7 @@
     <description>Nok en hektisk uke for komiker Nora Svenningsen. Her er hennes verbale dagbok, hvor du er med på å fargelegge sidene. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/din_venn_nora.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Din venn, Nora</title>
       <link>https://radio.nrk.no/podkast/din_venn_nora</link>
     </image>
+    <item>
+      <title>Er jeg rasist og homofob?</title>
+      <link>https://radio.nrk.no/podkast/din_venn_nora/l_aa2b99f8-2e63-438b-86ab-da9f6d87e2dc</link>
+      <description>Jeg er endelig på Wikipedia! Men har jeg blitt for varm i trøya på scenen? Og er vi for dårlige på å stille opp for hverandre? </description>
+      <guid isPermaLink="false">l_aa2b99f8-2e63-438b-86ab-da9f6d87e2dc</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/din_venn_nora/aa2b99f8-2e63-438b-86ab-da9f6d87e2dc_8cd113d3-6307-4e5d-bcaf-694fff72043f_ID192MP3.mp3" type="audio/mpeg" length="34903340"></enclosure>
+      <itunes:title>Er jeg rasist og homofob?</itunes:title>
+      <itunes:summary>Jeg er endelig på Wikipedia! Men har jeg blitt for varm i trøya på scenen? Og er vi for dårlige på å stille opp for hverandre? </itunes:summary>
+      <itunes:duration>1454</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/pyX1oUzeH28IvnZUTKdlKgaZVzatv10HVkgezzhLtCvw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Drømmen om gallamiddag</title>
       <link>https://radio.nrk.no/podkast/din_venn_nora/l_f449e776-a6eb-4f52-a628-f63b39a08610</link>

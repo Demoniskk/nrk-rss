@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Trumps USA: Hei hå, nå er det pynt igjen!</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_7091d5a9-8ecc-4148-ae31-a2fc761b66dc</link>
+      <description>Å pynte til jul i Det Hvite Hus er førstedamas jobb. Uansett hvor fint det blir, er det kjeft å få.</description>
+      <guid isPermaLink="false">l_7091d5a9-8ecc-4148-ae31-a2fc761b66dc</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7091d5a9-8ecc-4148-ae31-a2fc761b66dc_202ac85d-5b1e-4dfd-b4ec-be7c84672e30_ID192MP3.mp3" type="audio/mpeg" length="79297964"></enclosure>
+      <itunes:title>Trumps USA: Hei hå, nå er det pynt igjen!</itunes:title>
+      <itunes:summary>Å pynte til jul i Det Hvite Hus er førstedamas jobb. Uansett hvor fint det blir, er det kjeft å få.</itunes:summary>
+      <itunes:duration>3304</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WZ4PR5XKf8eANcYImiWieQ24Q5OF8AYUd9bnBEYUEgGQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Nytt håp for bukspyttkjertelkreft</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_47fa306d-d0f9-4796-8b59-947641dafdac</link>

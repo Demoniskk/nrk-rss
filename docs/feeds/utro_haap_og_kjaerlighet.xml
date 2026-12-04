@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Agnete Husebye: Frivillig barnløs</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_207dd5cd-56e1-45b8-82bf-5822f834e25a</link>
+      <description>Om hvorfor hun ikke ønsker seg barn, reaksjonene hun møter når hun forteller det, og tankene hennes om fremtiden.</description>
+      <guid isPermaLink="false">l_207dd5cd-56e1-45b8-82bf-5822f834e25a</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/207dd5cd-56e1-45b8-82bf-5822f834e25a_8d2eca16-ae79-49ed-8fad-114a1945b2c6_ID192MP3.mp3" type="audio/mpeg" length="70714988"></enclosure>
+      <itunes:title>Agnete Husebye: Frivillig barnløs</itunes:title>
+      <itunes:summary>Om hvorfor hun ikke ønsker seg barn, reaksjonene hun møter når hun forteller det, og tankene hennes om fremtiden.</itunes:summary>
+      <itunes:duration>2946</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/dyWrHlOmU9EHLr72IfMI4wWJFWiQOP2OTgzi28vNnxwA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Kurt Nilsen: Sammen igjen</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_85e45a0c-f3a0-42e0-b323-71bdff62c790</link>

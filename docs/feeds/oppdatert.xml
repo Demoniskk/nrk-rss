@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Fra billigklær til drap: Arbeidernes blodige opprør</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_0cb3c681-7ae4-40fb-acb7-febdd969e357</link>
+      <description>I Bangladesh har det vært gjentatte opprør blant arbeidere på klesfabrikkene i landet og i høst blusset det opp igjen.</description>
+      <guid isPermaLink="false">l_0cb3c681-7ae4-40fb-acb7-febdd969e357</guid>
+      <pubDate>Thu, 03 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/0cb3c681-7ae4-40fb-acb7-febdd969e357_68ad2212-44f0-40f5-9021-c17f26a15267_ID192MP3.mp3" type="audio/mpeg" length="22980140"></enclosure>
+      <itunes:title>Fra billigklær til drap: Arbeidernes blodige opprør</itunes:title>
+      <itunes:summary>I Bangladesh har det vært gjentatte opprør blant arbeidere på klesfabrikkene i landet og i høst blusset det opp igjen.</itunes:summary>
+      <itunes:duration>957</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/FpIVKuAqhgGUVSST_cVo0Q_GNEMhIk20VelBNYLlG7hw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Fra fredshåp til folkemord: Dette er Myanmar-saken</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_eaee05fb-844c-4bb9-827c-28784365b942</link>

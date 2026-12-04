@@ -6,7 +6,7 @@
     <description>De store sakene fra nyhetsbildet forklart av NRKs kommentatorer. Programleder er Eivind Waage.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 15:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:38:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kommentert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kommentert</title>
       <link>https://radio.nrk.no/podkast/kommentert</link>
     </image>
+    <item>
+      <title>Nobelkaoset: – Klønete og uprofesjonelt </title>
+      <link>https://radio.nrk.no/podkast/kommentert/l_031fd948-a512-4ac0-bc54-3286cd88e33d</link>
+      <description>Fullt kaos og sterke reaksjoner etter at Arbeiderpartiet vraket Nobelkomiteens leder. Hva skyldes dette bråket? Og hva betyr det for fredsprisens omdømme? </description>
+      <guid isPermaLink="false">l_031fd948-a512-4ac0-bc54-3286cd88e33d</guid>
+      <pubDate>Thu, 03 Dec 2026 15:38:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kommentert/031fd948-a512-4ac0-bc54-3286cd88e33d_36b0b78f-344f-4037-879d-550a69af67ef_ID192MP3.mp3" type="audio/mpeg" length="46782764"></enclosure>
+      <itunes:title>Nobelkaoset: – Klønete og uprofesjonelt </itunes:title>
+      <itunes:summary>Fullt kaos og sterke reaksjoner etter at Arbeiderpartiet vraket Nobelkomiteens leder. Hva skyldes dette bråket? Og hva betyr det for fredsprisens omdømme? </itunes:summary>
+      <itunes:duration>1949</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/X7K2RDLxu3nrqsZvmPdajAhYJ08d-XL3vgYExw8qz_Xg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Budsjettkaos: Kan tvinge Støre til å gå</title>
       <link>https://radio.nrk.no/podkast/kommentert/l_3f0f07f0-4de6-46d9-82c9-cb00415e7107</link>

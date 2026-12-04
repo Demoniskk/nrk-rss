@@ -6,7 +6,7 @@
     <description>Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>P3morgen for B-mennesker</title>
       <link>https://radio.nrk.no/podkast/p3morgen</link>
     </image>
+    <item>
+      <title>Vi må snakke om julekalendere</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_b08ae3fc-1ba8-4749-89bd-7187d1231a03</link>
+      <description>Hva er Norges beste julekalender på TV? I dag skal vi avgjøre det, og vi trenger din stemme!</description>
+      <guid isPermaLink="false">l_b08ae3fc-1ba8-4749-89bd-7187d1231a03</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/b08ae3fc-1ba8-4749-89bd-7187d1231a03_60f60424-c657-43cc-aa85-97e516459b04_ID192MP3.mp3" type="audio/mpeg" length="63292076"></enclosure>
+      <itunes:title>Vi må snakke om julekalendere</itunes:title>
+      <itunes:summary>Hva er Norges beste julekalender på TV? I dag skal vi avgjøre det, og vi trenger din stemme!</itunes:summary>
+      <itunes:duration>2637</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/GXtB1gJ_vpIssbLIsccNZww9DwrQ3aoHB5jnqJ5wSFCQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Vi skal arrangere verdens beste luciatog</title>
       <link>https://radio.nrk.no/podkast/p3morgen/l_133fe9a7-7a47-4e62-8e2d-d41151849d80</link>

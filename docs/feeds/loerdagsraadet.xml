@@ -6,7 +6,7 @@
     <description>Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 12:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lørdagsrådet</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet</link>
     </image>
+    <item>
+      <title>Thomas Numme / Javad El Bakali / Anna Nor Sørensen</title>
+      <link>https://radio.nrk.no/podkast/loerdagsraadet/l_4057025d-3ec7-42e8-b70a-b076b98a46f5</link>
+      <description>TILBAKEMELDING: Hvordan går det med svigerfar? PROBLEMER: Hyttetur med en elefant i rommet / Nyansatte med aldersforskjell / Parterapeut for sine egne foreldre / Hockey-romance fantasien / Hvor er alle følelsene? / Frontallappen er blitt en fiende / Sosiale regler for bruk av BH?</description>
+      <guid isPermaLink="false">l_4057025d-3ec7-42e8-b70a-b076b98a46f5</guid>
+      <pubDate>Sat, 05 Dec 2026 13:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/4057025d-3ec7-42e8-b70a-b076b98a46f5_4d01042d-3203-40dd-afd2-0e98fb499cfb_ID192MP3.mp3" type="audio/mpeg" length="160978220"></enclosure>
+      <itunes:title>Thomas Numme / Javad El Bakali / Anna Nor Sørensen</itunes:title>
+      <itunes:summary>TILBAKEMELDING: Hvordan går det med svigerfar? PROBLEMER: Hyttetur med en elefant i rommet / Nyansatte med aldersforskjell / Parterapeut for sine egne foreldre / Hockey-romance fantasien / Hvor er alle følelsene? / Frontallappen er blitt en fiende / Sosiale regler for bruk av BH?</itunes:summary>
+      <itunes:duration>6707</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/6bF0QTGStwrPxYKLkulkJgvqv1zZmIQ2RdBZv2aHfbJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Torbjørn Røe Isaksen / Andrea Berntzen / Jon Ranes</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet/l_2be9b7ba-4f34-4da1-ae92-bdc35d957b4e</link>

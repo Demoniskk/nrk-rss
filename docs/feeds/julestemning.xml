@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>«Frohe Weihnachten»</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_396f7594-67c0-4d13-a038-f4ad2fbb8b52</link>
+      <description>Vi inviterer til tysk jul i kottet. Live imponerer Ronny med jodling, men ikke med språkkunnskaper.</description>
+      <guid isPermaLink="false">l_396f7594-67c0-4d13-a038-f4ad2fbb8b52</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/396f7594-67c0-4d13-a038-f4ad2fbb8b52_9c841a3c-787a-4bd0-976c-58d5531e66af_ID192MP3.mp3" type="audio/mpeg" length="43533548"></enclosure>
+      <itunes:title>«Frohe Weihnachten»</itunes:title>
+      <itunes:summary>Vi inviterer til tysk jul i kottet. Live imponerer Ronny med jodling, men ikke med språkkunnskaper.</itunes:summary>
+      <itunes:duration>1813</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/pOAuSuJA0QgOw7PMGoeVAwCJL0ZHslW0Y7TNDq7_5IVw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
+    <item>
+      <title>Ronnys julecocktail</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_4bbdfc40-45d6-4013-bf2f-3d230c6e781a</link>
+      <description>Ronny har bada og stekt brød på grillen. Live smaker Ronnys julecocktail, og kan Fergie gi julestemning?</description>
+      <guid isPermaLink="false">l_4bbdfc40-45d6-4013-bf2f-3d230c6e781a</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/4bbdfc40-45d6-4013-bf2f-3d230c6e781a_9370a374-32b3-4195-8f3e-cbe4fe7c09b0_ID192MP3.mp3" type="audio/mpeg" length="42052652"></enclosure>
+      <itunes:title>Ronnys julecocktail</itunes:title>
+      <itunes:summary>Ronny har bada og stekt brød på grillen. Live smaker Ronnys julecocktail, og kan Fergie gi julestemning?</itunes:summary>
+      <itunes:duration>1752</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/6KDR_8cH6uV5P1V1wiuY0gxciq534q33qnP9JfvthJxA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Bestemors fingre lukter gammelt fett</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_50e6aeed-8c92-4e0a-a29a-335b050600c1</link>

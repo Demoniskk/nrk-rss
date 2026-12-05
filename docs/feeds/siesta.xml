@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>Vi lager forferdelig julesang</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_f47da21a-9311-43e5-a2ea-3d127fb82e00</link>
+      <description>Hva betyr fallabang, hvem lager best julelåt i Quizmasvang og hva synes vikar Ingrid Waaler om Vazelinas hjulkalender? </description>
+      <guid isPermaLink="false">l_f47da21a-9311-43e5-a2ea-3d127fb82e00</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/f47da21a-9311-43e5-a2ea-3d127fb82e00_de861493-7ab3-497f-843e-01b7b0c3e830_ID192MP3.mp3" type="audio/mpeg" length="59319404"></enclosure>
+      <itunes:title>Vi lager forferdelig julesang</itunes:title>
+      <itunes:summary>Hva betyr fallabang, hvem lager best julelåt i Quizmasvang og hva synes vikar Ingrid Waaler om Vazelinas hjulkalender? </itunes:summary>
+      <itunes:duration>2471</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Hvem er mest dra-til-tryne?</title>
       <link>https://radio.nrk.no/podkast/siesta/l_64d8f324-3929-4d7f-94eb-45edce087c3d</link>

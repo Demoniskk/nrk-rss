@@ -6,7 +6,7 @@
     <description>Galskap, korrupsjon og andre lættis temaer får du av MAR-gjengen. Abu, Anders, Galvan, Sandeep og Tara blikker verden og diskuterer helt usensurert.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/med_all_respekt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Med all respekt</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt</link>
     </image>
+    <item>
+      <title>Fuck gentle parenting!</title>
+      <link>https://radio.nrk.no/podkast/med_all_respekt/l_d6b68186-beb1-4f7a-bde9-232b5a8642e9</link>
+      <description>Vi må lukte på Tara sine sko, hvor ille kan det være? Kan det bli for ye klemming av andre mennesker? Abu forteller om da han mistet øret!</description>
+      <guid isPermaLink="false">l_d6b68186-beb1-4f7a-bde9-232b5a8642e9</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/d6b68186-beb1-4f7a-bde9-232b5a8642e9_2840f883-78b7-40c9-9727-b9e66915d219_ID192MP3.mp3" type="audio/mpeg" length="44464940"></enclosure>
+      <itunes:title>Fuck gentle parenting!</itunes:title>
+      <itunes:summary>Vi må lukte på Tara sine sko, hvor ille kan det være? Kan det bli for ye klemming av andre mennesker? Abu forteller om da han mistet øret!</itunes:summary>
+      <itunes:duration>1852</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Hvem spanderer neste runde?</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt/l_b3ccebcb-e374-4ef5-bfca-a8e6dcb5a96e</link>

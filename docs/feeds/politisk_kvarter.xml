@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Blir MDG urettferdig behandlet?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_91e0cc88-401e-433e-852a-cd6f9dcd9818</link>
+      <description>&#34;En helt annen logikk kreves av MDG, enn av noen andre partier&#34;, mener Snorre Valen. Vi går inn i en dramatisk budsjett-helg.</description>
+      <guid isPermaLink="false">l_91e0cc88-401e-433e-852a-cd6f9dcd9818</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/91e0cc88-401e-433e-852a-cd6f9dcd9818_9b341899-0f49-46cd-a57e-3c8c797f3fd3_ID192MP3.mp3" type="audio/mpeg" length="21677804"></enclosure>
+      <itunes:title>Blir MDG urettferdig behandlet?</itunes:title>
+      <itunes:summary>&#34;En helt annen logikk kreves av MDG, enn av noen andre partier&#34;, mener Snorre Valen. Vi går inn i en dramatisk budsjett-helg.</itunes:summary>
+      <itunes:duration>903</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/TBtRkzCMxz1oliiOyRVIWwjB7QIq2EAxjRn1wSUd0_4A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Flørter Mette Frederiksen med høyreekstreme konspirasjonsteorier?</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_31e2f6b0-7d9a-4eb6-9573-70f8e40033b3</link>

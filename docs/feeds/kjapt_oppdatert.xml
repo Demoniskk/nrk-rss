@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 05:06:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:02:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Vil ha slutt på KI-kundeservice</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_7deae343-a7ad-45df-9bfd-b25f97fba784</link>
+      <description>Og i kveld starter håndball-EM for Norge.</description>
+      <guid isPermaLink="false">l_7deae343-a7ad-45df-9bfd-b25f97fba784</guid>
+      <pubDate>Fri, 04 Dec 2026 06:02:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/7deae343-a7ad-45df-9bfd-b25f97fba784_faa74f38-fb1c-49a2-a771-413237f10ac9_ID192MP3.mp3" type="audio/mpeg" length="10943468"></enclosure>
+      <itunes:title>Vil ha slutt på KI-kundeservice</itunes:title>
+      <itunes:summary>Og i kveld starter håndball-EM for Norge.</itunes:summary>
+      <itunes:duration>455</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/QrHHWLDPm70HK-xT89BWgAbNj8qAohkkUcAZFPPDeO5Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Hvem blir leder av Nobelkomiteen?</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_33688a11-b984-4c56-9294-8cc4adbad79b</link>

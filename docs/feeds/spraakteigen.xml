@@ -6,7 +6,7 @@
     <description>Absolutt alt du kan undre deg over om språk! Jesper Nondal spør, ekspertene svarer. Send dine spørsmål og tilbakemeldinger i appen eller til snakk@nrk.no.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/spraakteigen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Språksnakk</title>
       <link>https://radio.nrk.no/podkast/spraakteigen</link>
     </image>
+    <item>
+      <title>Nåtida i fortida er framtida</title>
+      <link>https://radio.nrk.no/podkast/spraakteigen/l_5f8f6a11-6531-4f26-a304-7b1976466cff</link>
+      <description>Hva menes det med at noe er tidenes et eller annet? Hvordan brukes årsak og orsak, og disse ulike tisse-ordene. Hvor er de fra?</description>
+      <guid isPermaLink="false">l_5f8f6a11-6531-4f26-a304-7b1976466cff</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/spraakteigen/5f8f6a11-6531-4f26-a304-7b1976466cff_75e86b42-079f-48aa-a8e1-67d396e8bb28_ID192MP3.mp3" type="audio/mpeg" length="79754156"></enclosure>
+      <itunes:title>Nåtida i fortida er framtida</itunes:title>
+      <itunes:summary>Hva menes det med at noe er tidenes et eller annet? Hvordan brukes årsak og orsak, og disse ulike tisse-ordene. Hvor er de fra?</itunes:summary>
+      <itunes:duration>3323</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/2TvOfsrDcr5auT3M1LgFigvBNIkGwBHcYHL4J_JYW50Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>En kveld på MONS</title>
       <link>https://radio.nrk.no/podkast/spraakteigen/l_1729ed24-b5dc-4829-bb4b-55f133491701</link>

@@ -6,7 +6,7 @@
     <description>Alt kan skje og ingen er trygge når fire komikere oppsummerer uka!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/desken_brenner.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Desken brenner</title>
       <link>https://radio.nrk.no/podkast/desken_brenner</link>
     </image>
+    <item>
+      <title>Kopi-konsulentene</title>
+      <link>https://radio.nrk.no/podkast/desken_brenner/l_46030caa-f794-433e-8983-a118e134f2f7</link>
+      <description>La den konsulenten som aldri har kopiert en kommunal rapport kaste den første sten. Marius går gjennom flatlegginger for november. En reiselivsgründer har klikka.</description>
+      <guid isPermaLink="false">l_46030caa-f794-433e-8983-a118e134f2f7</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/desken_brenner/46030caa-f794-433e-8983-a118e134f2f7_ed85b4c0-d536-4109-99ee-df1d8d0619bb_ID192MP3.mp3" type="audio/mpeg" length="57680684"></enclosure>
+      <itunes:title>Kopi-konsulentene</itunes:title>
+      <itunes:summary>La den konsulenten som aldri har kopiert en kommunal rapport kaste den første sten. Marius går gjennom flatlegginger for november. En reiselivsgründer har klikka.</itunes:summary>
+      <itunes:duration>2403</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ePgojhPhmuymvlmaevKlsQAodV-L_n5VDpyCjSU-Th2Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Vi må snakke om Epstein (unntatt Mette-Marit)</title>
       <link>https://radio.nrk.no/podkast/desken_brenner/l_aadc70ca-65f1-4012-8fca-47c41224cdf1</link>

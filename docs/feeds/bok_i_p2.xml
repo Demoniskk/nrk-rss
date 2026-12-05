@@ -6,7 +6,7 @@
     <description>Møt aktuelle forfattere, hør dem fortelle om den nye boken sin, forfatterskapet og hvordan bøkene blir til. Ny episode hver fredag!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/bok_i_p2.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Åpen bok</title>
       <link>https://radio.nrk.no/podkast/bok_i_p2</link>
     </image>
+    <item>
+      <title>Pedro Carmona-Alvarez- Den siste valsen</title>
+      <link>https://radio.nrk.no/podkast/bok_i_p2/l_f596f6b5-06ac-4339-8b94-4e29c965a795</link>
+      <description>Forfatter, poet og musiker Pedro Carmona-Alvarez er aktuell med &#34;Den siste valsen&#34; -tredje og siste bok i serien om trekløveret Marita, Johannes og Andreas. I denne boken er moral et tema. Og skyld, frihet og forpliktelse.</description>
+      <guid isPermaLink="false">l_f596f6b5-06ac-4339-8b94-4e29c965a795</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/bok_i_p2/f596f6b5-06ac-4339-8b94-4e29c965a795_eabc9c25-e389-42b3-9a46-55a9bd8716d0_ID192MP3.mp3" type="audio/mpeg" length="82238444"></enclosure>
+      <itunes:title>Pedro Carmona-Alvarez- Den siste valsen</itunes:title>
+      <itunes:summary>Forfatter, poet og musiker Pedro Carmona-Alvarez er aktuell med &#34;Den siste valsen&#34; -tredje og siste bok i serien om trekløveret Marita, Johannes og Andreas. I denne boken er moral et tema. Og skyld, frihet og forpliktelse.</itunes:summary>
+      <itunes:duration>3426</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/hq2k9c1tPsu_uJIbxyCVkQDNsg-Szhdr59CIxxo_vIIw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Karl Ove Knausgård - Livet kan være uforsonlig</title>
       <link>https://radio.nrk.no/podkast/bok_i_p2/l_e0bc3b0c-3388-4372-8b70-67b344bdfabc</link>

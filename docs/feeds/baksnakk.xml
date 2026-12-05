@@ -6,7 +6,7 @@
     <description>Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Baksnakk</title>
       <link>https://radio.nrk.no/podkast/baksnakk</link>
     </image>
+    <item>
+      <title>Jule-starterpack, squishies og gave til crushet</title>
+      <link>https://radio.nrk.no/podkast/baksnakk/l_08062e46-089c-43bb-9bde-bf26cfbb0c6e</link>
+      <description>Sofie ringer julen inn med en jule-starterpack. &#xA;&#xA;Send oss spørsmål i NRK Radio :)</description>
+      <guid isPermaLink="false">l_08062e46-089c-43bb-9bde-bf26cfbb0c6e</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/08062e46-089c-43bb-9bde-bf26cfbb0c6e_ccd1dfdb-b509-458f-be2f-235a4f792624_ID192MP3.mp3" type="audio/mpeg" length="72250028"></enclosure>
+      <itunes:title>Jule-starterpack, squishies og gave til crushet</itunes:title>
+      <itunes:summary>Sofie ringer julen inn med en jule-starterpack. &#xA;&#xA;Send oss spørsmål i NRK Radio :)</itunes:summary>
+      <itunes:duration>3010</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>GTA 6, blånisser og en forferdelig trener</title>
       <link>https://radio.nrk.no/podkast/baksnakk/l_19cbfef2-a308-4d30-9455-36f369f46a51</link>

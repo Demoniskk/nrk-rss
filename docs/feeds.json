@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T04:23:35Z",
-  "latest_episode": "2026-12-03T18:00:00Z",
+  "generated_at": "2026-12-05T12:03:14Z",
+  "latest_episode": "2026-12-05T12:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 236,
-  "episode_count": 60536,
+  "episode_count": 60555,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -33,10 +33,10 @@
       "description": "Forum for funfacts, hard forskning og bedrevitenskap ",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw",
-      "episode_count": 849,
+      "episode_count": 850,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml",
       "nrk_url": "https://radio.nrk.no/podkast/abels_taarn",
-      "latest_episode": "2026-12-02T05:00:00Z"
+      "latest_episode": "2026-12-04T05:00:00Z"
     },
     {
       "id": "andakten",
@@ -99,10 +99,10 @@
       "description": "Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg",
-      "episode_count": 377,
+      "episode_count": 378,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml",
       "nrk_url": "https://radio.nrk.no/podkast/baksnakk",
-      "latest_episode": "2026-12-01T05:00:00Z"
+      "latest_episode": "2026-12-04T11:00:00Z"
     },
     {
       "id": "berrum_beyer_snakker_om_greier",
@@ -264,10 +264,10 @@
       "description": "Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw",
-      "episode_count": 3706,
+      "episode_count": 3707,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml",
       "nrk_url": "https://radio.nrk.no/podkast/dagsnytt_atten",
-      "latest_episode": "2026-12-03T18:00:00Z"
+      "latest_episode": "2026-12-04T18:00:00Z"
     },
     {
       "id": "p060ms2h",
@@ -308,10 +308,10 @@
       "description": "Alt kan skje og ingen er trygge når fire komikere oppsummerer uka!",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/ePgojhPhmuymvlmaevKlsQAodV-L_n5VDpyCjSU-Th2Q",
-      "episode_count": 137,
+      "episode_count": 138,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/desken_brenner.xml",
       "nrk_url": "https://radio.nrk.no/podkast/desken_brenner",
-      "latest_episode": "2026-11-27T05:00:00Z"
+      "latest_episode": "2026-12-04T05:00:00Z"
     },
     {
       "id": "dilemmaklemma",
@@ -550,10 +550,10 @@
       "description": "Vi oppsummerer kulturuka hver fredag, med faste, friske og freidige paneldeltakere.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg",
-      "episode_count": 528,
+      "episode_count": 529,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/fredagspanelet.xml",
       "nrk_url": "https://radio.nrk.no/podkast/fredagspanelet",
-      "latest_episode": "2026-11-27T07:00:00Z"
+      "latest_episode": "2026-12-04T08:00:00Z"
     },
     {
       "id": "friminutt_med_herman_og_mikkel",
@@ -880,10 +880,10 @@
       "description": "Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w",
-      "episode_count": 138,
+      "episode_count": 140,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml",
       "nrk_url": "https://radio.nrk.no/podkast/julestemning",
-      "latest_episode": "2026-12-03T05:00:00Z"
+      "latest_episode": "2026-12-05T05:00:00Z"
     },
     {
       "id": "juntafil",
@@ -957,10 +957,10 @@
       "description": "Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA",
-      "episode_count": 442,
+      "episode_count": 443,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml",
       "nrk_url": "https://radio.nrk.no/podkast/kjapt_oppdatert",
-      "latest_episode": "2026-12-03T05:06:00Z"
+      "latest_episode": "2026-12-04T05:02:00Z"
     },
     {
       "id": "kjente_boeker_paa_4_minutter",
@@ -1287,10 +1287,10 @@
       "description": "Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/sMxLsuFaNFBBmKJXuT2L6g6EwwmgKMvBujBOVc4N01pw",
-      "episode_count": 977,
+      "episode_count": 978,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml",
       "nrk_url": "https://radio.nrk.no/podkast/loerdagsraadet",
-      "latest_episode": "2026-11-28T12:15:00Z"
+      "latest_episode": "2026-12-05T12:00:00Z"
     },
     {
       "id": "manin_ja_danin",
@@ -1342,10 +1342,10 @@
       "description": "Galskap, korrupsjon og andre lættis temaer får du av MAR-gjengen. Abu, Anders, Galvan, Sandeep og Tara blikker verden og diskuterer helt usensurert.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA",
-      "episode_count": 1321,
+      "episode_count": 1322,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/med_all_respekt.xml",
       "nrk_url": "https://radio.nrk.no/podkast/med_all_respekt",
-      "latest_episode": "2026-12-03T05:00:00Z"
+      "latest_episode": "2026-12-04T05:00:00Z"
     },
     {
       "id": "meininga_med_livet",
@@ -1595,10 +1595,10 @@
       "description": "Svensken Åsa Linderborg, dansken Hassan Preisler og norsken Hilde Sandvik gir deg pan-skandinavisk familieterapi hver lørdag.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ",
-      "episode_count": 298,
+      "episode_count": 299,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/norsken_svensken_og_dansken.xml",
       "nrk_url": "https://radio.nrk.no/podkast/norsken_svensken_og_dansken",
-      "latest_episode": "2026-11-28T05:00:00Z"
+      "latest_episode": "2026-12-05T05:00:00Z"
     },
     {
       "id": "nrkscenen",
@@ -1672,10 +1672,10 @@
       "description": "Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw",
-      "episode_count": 1394,
+      "episode_count": 1395,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml",
       "nrk_url": "https://radio.nrk.no/podkast/oppdatert",
-      "latest_episode": "2026-12-03T04:59:00Z"
+      "latest_episode": "2026-12-04T04:59:00Z"
     },
     {
       "id": "odaspodda",
@@ -1705,10 +1705,10 @@
       "description": "Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA",
-      "episode_count": 3695,
+      "episode_count": 3696,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml",
       "nrk_url": "https://radio.nrk.no/podkast/p3morgen",
-      "latest_episode": "2026-12-03T09:00:00Z"
+      "latest_episode": "2026-12-04T09:00:00Z"
     },
     {
       "id": "politisk_kvarter",
@@ -1716,10 +1716,10 @@
       "description": "Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. \n",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg",
-      "episode_count": 3571,
+      "episode_count": 3572,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml",
       "nrk_url": "https://radio.nrk.no/podkast/politisk_kvarter",
-      "latest_episode": "2026-12-03T07:00:00Z"
+      "latest_episode": "2026-12-04T07:00:00Z"
     },
     {
       "id": "popaganda",
@@ -1969,10 +1969,10 @@
       "description": "Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA",
-      "episode_count": 395,
+      "episode_count": 396,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml",
       "nrk_url": "https://radio.nrk.no/podkast/siesta",
-      "latest_episode": "2026-12-03T05:00:00Z"
+      "latest_episode": "2026-12-04T05:00:00Z"
     },
     {
       "id": "sjakksnakk",
@@ -2101,10 +2101,10 @@
       "description": "Absolutt alt du kan undre deg over om språk! Jesper Nondal spør, ekspertene svarer. Send dine spørsmål og tilbakemeldinger i appen eller til snakk@nrk.no.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/NQ4-0nzQwU3eDOBQjkKs7AUjzL5cIoZddjdh9czabkeg",
-      "episode_count": 669,
+      "episode_count": 670,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/spraakteigen.xml",
       "nrk_url": "https://radio.nrk.no/podkast/spraakteigen",
-      "latest_episode": "2026-11-27T05:00:00Z"
+      "latest_episode": "2026-12-04T05:00:00Z"
     },
     {
       "id": "spoer_for_en_venn",
@@ -2384,7 +2384,7 @@
     {
       "id": "tyrann",
       "title": "Tyrann",
-      "description": "Noen mennesker har rett og slett gjort verden til et dårligere sted. Morderiske, korrupte og maktsyke ledere med helt vanvittige historier. Nye Tyranner blir publisert ukentlig.\n\nTyrann er en versjonering av den danske podkasten med samme navn.  ",
+      "description": "Noen mennesker har rett og slett gjort verden til et dårligere sted. Morderiske, korrupte og maktsyke ledere med helt vanvittige historier. \n\nTyrann er en versjonering av den danske podkasten med samme navn.  \nNye episoder publiseres ukentlig.\n",
       "category": "Dokumentar",
       "image_url": "https://gfx.nrk.no/mEsD2gjWKWyF0ObWYunN7Aoe3owpZh5t5Nnxik0lcmkg",
       "episode_count": 92,
@@ -2442,10 +2442,10 @@
       "description": "Bli med ut i verden. Hør historiene og få forklaringene fra Norges største utenriksredaksjon.\n",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/VrUfyeq5_4iucMYKTPh1Sw37Ex-urgKCmFtXXCmBuwag",
-      "episode_count": 941,
+      "episode_count": 942,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/verden_paa_loerdag.xml",
       "nrk_url": "https://radio.nrk.no/podkast/verden_paa_loerdag",
-      "latest_episode": "2026-11-27T05:00:00Z"
+      "latest_episode": "2026-12-04T05:00:00Z"
     },
     {
       "id": "utakt",
@@ -2519,10 +2519,10 @@
       "description": "For folk  som liker å vite litt mer",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw",
-      "episode_count": 1983,
+      "episode_count": 1984,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/verdiboersen.xml",
       "nrk_url": "https://radio.nrk.no/podkast/verdiboersen",
-      "latest_episode": "2026-11-27T11:00:00Z"
+      "latest_episode": "2026-12-04T11:00:00Z"
     },
     {
       "id": "vg3",
@@ -2585,10 +2585,10 @@
       "description": "Møt aktuelle forfattere, hør dem fortelle om den nye boken sin, forfatterskapet og hvordan bøkene blir til. Ny episode hver fredag!",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/ckFgkDLqhnHPTmU5He4TYw5ALOdFd9G8MoU2ADJ-kDUg",
-      "episode_count": 2429,
+      "episode_count": 2430,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/bok_i_p2.xml",
       "nrk_url": "https://radio.nrk.no/podkast/bok_i_p2",
-      "latest_episode": "2026-11-27T05:00:00Z"
+      "latest_episode": "2026-12-04T05:00:00Z"
     },
     {
       "id": "yeblikket",

@@ -6,7 +6,7 @@
     <description>Vi oppsummerer kulturuka hver fredag, med faste, friske og freidige paneldeltakere.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/fredagspanelet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Fredagspanelet</title>
       <link>https://radio.nrk.no/podkast/fredagspanelet</link>
     </image>
+    <item>
+      <title>Nobel-komitéen,  strømmetall og årets nyord</title>
+      <link>https://radio.nrk.no/podkast/fredagspanelet/l_f94f307b-1bd0-4338-b60f-f30d8af2ecd3</link>
+      <description>Har Arbeiderpartiets valg ødelagt for fredsprisen? &#xA;Gir &#34;Spotify wrapped&#34; et godt bilde av hvem du er? &#xA;Er &#34;slopaganda&#34; et godt valg til årets nyord?</description>
+      <guid isPermaLink="false">l_f94f307b-1bd0-4338-b60f-f30d8af2ecd3</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/fredagspanelet/f94f307b-1bd0-4338-b60f-f30d8af2ecd3_386d362b-53c1-47ae-b938-3da4ee2f05e8_ID192MP3.mp3" type="audio/mpeg" length="20447468"></enclosure>
+      <itunes:title>Nobel-komitéen,  strømmetall og årets nyord</itunes:title>
+      <itunes:summary>Har Arbeiderpartiets valg ødelagt for fredsprisen? &#xA;Gir &#34;Spotify wrapped&#34; et godt bilde av hvem du er? &#xA;Er &#34;slopaganda&#34; et godt valg til årets nyord?</itunes:summary>
+      <itunes:duration>851</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Vikingtidsmuseet, julefeiring og arkitekturopprør</title>
       <link>https://radio.nrk.no/podkast/fredagspanelet/l_72c99f29-61f4-4a0a-bca9-eef7b805af4a</link>

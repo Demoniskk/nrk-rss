@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Søndag hos Nelvik</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_f647c2ad-d717-4648-bf0a-ff71b09c37c7</link>
+      <description>På andre søndag i advent har Ronny tatt med gaver hjem til Live. Og Live har laget musikalske gaver med SKAAR og Kristoffer Lo.</description>
+      <guid isPermaLink="false">l_f647c2ad-d717-4648-bf0a-ff71b09c37c7</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/f647c2ad-d717-4648-bf0a-ff71b09c37c7_7070615d-c3ea-4993-a81f-e9f7880ee98d_ID192MP3.mp3" type="audio/mpeg" length="47837420"></enclosure>
+      <itunes:title>Søndag hos Nelvik</itunes:title>
+      <itunes:summary>På andre søndag i advent har Ronny tatt med gaver hjem til Live. Og Live har laget musikalske gaver med SKAAR og Kristoffer Lo.</itunes:summary>
+      <itunes:duration>1993</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ZUXnDeXrZuE-ZFYxKF0GiAfbx8IEcSmNUf1IjhSbCCDQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>«Frohe Weihnachten»</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_396f7594-67c0-4d13-a038-f4ad2fbb8b52</link>

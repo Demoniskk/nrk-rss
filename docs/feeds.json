@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T12:03:14Z",
-  "latest_episode": "2026-12-05T12:00:00Z",
+  "generated_at": "2026-12-06T12:00:46Z",
+  "latest_episode": "2026-12-06T05:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 236,
-  "episode_count": 60555,
+  "episode_count": 60559,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -33,10 +33,10 @@
       "description": "Forum for funfacts, hard forskning og bedrevitenskap ",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw",
-      "episode_count": 850,
+      "episode_count": 851,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml",
       "nrk_url": "https://radio.nrk.no/podkast/abels_taarn",
-      "latest_episode": "2026-12-04T05:00:00Z"
+      "latest_episode": "2026-12-05T05:00:00Z"
     },
     {
       "id": "andakten",
@@ -880,10 +880,10 @@
       "description": "Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w",
-      "episode_count": 140,
+      "episode_count": 141,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml",
       "nrk_url": "https://radio.nrk.no/podkast/julestemning",
-      "latest_episode": "2026-12-05T05:00:00Z"
+      "latest_episode": "2026-12-06T05:00:00Z"
     },
     {
       "id": "juntafil",
@@ -2409,10 +2409,10 @@
       "description": "Ukeslutt er nyhetsavdelingens lørdagsmagasin. Her får du et skråblikk på nyhetsuka, med friske reportasjer og aktuelle gjester.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/fbHyXQ8TzLXZCa9Ja-wCrwd8DGCnk4s5k2j_s6Ky-VoQ",
-      "episode_count": 763,
+      "episode_count": 764,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/ukeslutt.xml",
       "nrk_url": "https://radio.nrk.no/podkast/ukeslutt",
-      "latest_episode": "2026-11-28T14:00:00Z"
+      "latest_episode": "2026-12-05T13:00:00Z"
     },
     {
       "id": "ukjent",
@@ -2464,10 +2464,10 @@
       "description": "Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/i6WpRMdSUR8U5mKLWBcDAAGgUEsgdUJWSTNFpFaD-XUg",
-      "episode_count": 124,
+      "episode_count": 125,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml",
       "nrk_url": "https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet",
-      "latest_episode": "2026-12-03T05:00:00Z"
+      "latest_episode": "2026-12-06T05:00:00Z"
     },
     {
       "id": "valg",

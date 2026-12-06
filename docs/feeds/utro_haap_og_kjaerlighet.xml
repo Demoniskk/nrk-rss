@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Panelet: Datingbrems og rottesafari</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_1892cf3a-7207-4a25-a72e-461ce8f2c940</link>
+      <description>Hva gjør man når kjæresten har et mindre sosialt behov enn en selv, og bør man varsle om en kollega som er utro?</description>
+      <guid isPermaLink="false">l_1892cf3a-7207-4a25-a72e-461ce8f2c940</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/1892cf3a-7207-4a25-a72e-461ce8f2c940_a8cc4173-e457-4397-8ed0-69fea8a558e7_ID192MP3.mp3" type="audio/mpeg" length="57021164"></enclosure>
+      <itunes:title>Panelet: Datingbrems og rottesafari</itunes:title>
+      <itunes:summary>Hva gjør man når kjæresten har et mindre sosialt behov enn en selv, og bør man varsle om en kollega som er utro?</itunes:summary>
+      <itunes:duration>2375</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/yJWGnGgnz8jzvPiGxbqKuQ_PjVBl4VqtDjjmQwLlbNQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Agnete Husebye: Frivillig barnløs</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_207dd5cd-56e1-45b8-82bf-5822f834e25a</link>

@@ -6,7 +6,7 @@
     <description>Ukeslutt er nyhetsavdelingens lørdagsmagasin. Her får du et skråblikk på nyhetsuka, med friske reportasjer og aktuelle gjester.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ukeslutt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ukeslutt</title>
       <link>https://radio.nrk.no/podkast/ukeslutt</link>
     </image>
+    <item>
+      <title>Hedda Foss Fives offentlige oppgjør</title>
+      <link>https://radio.nrk.no/podkast/ukeslutt/l_06fb84c5-1382-4292-bfd9-5983341f6796</link>
+      <description>Facebook-teksten til eks-ordføreren har fått massiv oppmerksomhet denne uken.</description>
+      <guid isPermaLink="false">l_06fb84c5-1382-4292-bfd9-5983341f6796</guid>
+      <pubDate>Sat, 05 Dec 2026 14:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ukeslutt/06fb84c5-1382-4292-bfd9-5983341f6796_791df944-5455-4c1f-b8d4-62799b8b514a_ID192MP3.mp3" type="audio/mpeg" length="98695916"></enclosure>
+      <itunes:title>Hedda Foss Fives offentlige oppgjør</itunes:title>
+      <itunes:summary>Facebook-teksten til eks-ordføreren har fått massiv oppmerksomhet denne uken.</itunes:summary>
+      <itunes:duration>4112</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/7Jm5To87IFRWZA-LsIC2Gg-3EKkKWYZAFvh48K-odcvQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Ei varm jakke før jul</title>
       <link>https://radio.nrk.no/podkast/ukeslutt/l_d901ddca-fd8e-4388-8cf2-fa3e12f1384b</link>

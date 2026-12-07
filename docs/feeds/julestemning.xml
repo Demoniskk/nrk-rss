@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Isbading av julesang</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_f65602b5-e67a-4483-be64-697a8c78ad16</link>
+      <description>Vi kickstarter mandagen med “Drei Haselnüsse”, Live har isbadet en julesang og Juleretten settes for første gang i år.&#xA;</description>
+      <guid isPermaLink="false">l_f65602b5-e67a-4483-be64-697a8c78ad16</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/f65602b5-e67a-4483-be64-697a8c78ad16_6b1aaa2b-44ff-4974-af70-22268ea66514_ID192MP3.mp3" type="audio/mpeg" length="46180844"></enclosure>
+      <itunes:title>Isbading av julesang</itunes:title>
+      <itunes:summary>Vi kickstarter mandagen med “Drei Haselnüsse”, Live har isbadet en julesang og Juleretten settes for første gang i år.&#xA;</itunes:summary>
+      <itunes:duration>1924</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/lxvF3ilWu1iSFzUjQ0TQpQIFtb8BGHt3uPGgl-nnEIDg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Søndag hos Nelvik</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_f647c2ad-d717-4648-bf0a-ff71b09c37c7</link>

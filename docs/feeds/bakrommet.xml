@@ -6,7 +6,7 @@
     <description>VM er over, men det er mye å glede seg til fremover. Vi følger landslagsfotballen og norske spillere ute i Europa.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 11:48:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:49:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/bakrommet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Bakrommet</title>
       <link>https://radio.nrk.no/podkast/bakrommet</link>
     </image>
+    <item>
+      <title>- Dette bør gi EM-plass!</title>
+      <link>https://radio.nrk.no/podkast/bakrommet/l_97ef7070-8e95-40d2-9b63-0948a3ef9f2d</link>
+      <description>Trekningen av EM-gruppene tilsier at Norge bør komme til EM, mener ekspertene. Men kan gruppeoppsettet bli en liten felle?&#xA;Og vi feirer selvfølgelig at Norge har kvalifiserte seg til VM i Brasil!</description>
+      <guid isPermaLink="false">l_97ef7070-8e95-40d2-9b63-0948a3ef9f2d</guid>
+      <pubDate>Sun, 06 Dec 2026 23:49:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/bakrommet/97ef7070-8e95-40d2-9b63-0948a3ef9f2d_288354ba-df55-43f8-ae29-86971c3c4ea6_ID192MP3.mp3" type="audio/mpeg" length="50599340"></enclosure>
+      <itunes:title>- Dette bør gi EM-plass!</itunes:title>
+      <itunes:summary>Trekningen av EM-gruppene tilsier at Norge bør komme til EM, mener ekspertene. Men kan gruppeoppsettet bli en liten felle?&#xA;Og vi feirer selvfølgelig at Norge har kvalifiserte seg til VM i Brasil!</itunes:summary>
+      <itunes:duration>2108</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qv4rsAQ2_3U2fxnPCkH--gw7p-hjAvMGGav-I4R0j25A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Fordel å tape mot England?</title>
       <link>https://radio.nrk.no/podkast/bakrommet/l_c13b3f85-82ce-4821-9a1b-68a6df3b86dc</link>

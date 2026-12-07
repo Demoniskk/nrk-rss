@@ -6,7 +6,7 @@
     <description>Hva er det som gjør enkelte så proppfulle av visjoner, giv og lidenskap? Vegard Larsen leter etter svar blant mennesker med unik drivkraft. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 12:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/drivkraft.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Drivkraft</title>
       <link>https://radio.nrk.no/podkast/drivkraft</link>
     </image>
+    <item>
+      <title>Levi Henriksen</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_ddb7e67b-af00-428b-ba9f-0ce6ac8bf251</link>
+      <description>– Å få barna sine hjem til jul er noe av det fineste som finnes, sier forfatteren som omtaler seg selv som en ufrivillig julegladgutt. &#xA;</description>
+      <guid isPermaLink="false">l_ddb7e67b-af00-428b-ba9f-0ce6ac8bf251</guid>
+      <pubDate>Mon, 07 Dec 2026 13:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/ddb7e67b-af00-428b-ba9f-0ce6ac8bf251_5085058d-036a-4a31-bbe3-6f91c1f68bea_ID192MP3.mp3" type="audio/mpeg" length="82491308"></enclosure>
+      <itunes:title>Levi Henriksen</itunes:title>
+      <itunes:summary>– Å få barna sine hjem til jul er noe av det fineste som finnes, sier forfatteren som omtaler seg selv som en ufrivillig julegladgutt. &#xA;</itunes:summary>
+      <itunes:duration>3437</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/C5vU96XToAD9g7TSCg5wGwEfrlKC0yRcHYFyK7jWDe5w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Trond Moi</title>
       <link>https://radio.nrk.no/podkast/drivkraft/l_19693471-3705-49cf-a2e1-b77cd2db2945</link>

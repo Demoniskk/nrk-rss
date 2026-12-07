@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Avslørt: Skjønnhetsbransjens farlige skyggeside</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_6eac8a86-3195-4715-a7e5-efb23285b5d5</link>
+      <description>Journalistene brukte skjult kamera for å vise frem ulovlige forhold i Norge.</description>
+      <guid isPermaLink="false">l_6eac8a86-3195-4715-a7e5-efb23285b5d5</guid>
+      <pubDate>Mon, 07 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/6eac8a86-3195-4715-a7e5-efb23285b5d5_7299dfc9-ccba-4402-9d98-830ee020e25b_ID192MP3.mp3" type="audio/mpeg" length="19495916"></enclosure>
+      <itunes:title>Avslørt: Skjønnhetsbransjens farlige skyggeside</itunes:title>
+      <itunes:summary>Journalistene brukte skjult kamera for å vise frem ulovlige forhold i Norge.</itunes:summary>
+      <itunes:duration>812</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/vFnZ4rxz8hbPnL5ZbeAYYAPhv9IDC20tmik6dhBQlkIw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Villmarksgåten gransket: Ble barna sviktet?</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_b22f6f57-45f2-4678-a114-31637d23b020</link>

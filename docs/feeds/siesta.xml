@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>Markus synger uten ironi</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_ad72668f-58b1-4095-b829-40f084aa887a</link>
+      <description>Markus synger genuint i ubehag, hva er det motsatte av en globus og legenden fra Finnsnes er tilbake. </description>
+      <guid isPermaLink="false">l_ad72668f-58b1-4095-b829-40f084aa887a</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/ad72668f-58b1-4095-b829-40f084aa887a_daba56b5-cee6-4722-b9fe-ec6e7936253e_ID192MP3.mp3" type="audio/mpeg" length="73495340"></enclosure>
+      <itunes:title>Markus synger uten ironi</itunes:title>
+      <itunes:summary>Markus synger genuint i ubehag, hva er det motsatte av en globus og legenden fra Finnsnes er tilbake. </itunes:summary>
+      <itunes:duration>3062</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Vi lager forferdelig julesang</title>
       <link>https://radio.nrk.no/podkast/siesta/l_f47da21a-9311-43e5-a2ea-3d127fb82e00</link>

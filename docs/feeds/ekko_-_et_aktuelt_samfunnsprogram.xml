@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Jeg ser hvor du er, alltid</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_0d414f4d-cf65-4a7e-8901-32c4ec6b4958</link>
+      <description>Vi er mange som til enhver tid vet hvor de vi er glade i befinner seg. Det kan være beroligende og praktisk. Men når bikker det over fra omsorg og ro i sjela til kontroll og overvåking? &#xA;&#xA;</description>
+      <guid isPermaLink="false">l_0d414f4d-cf65-4a7e-8901-32c4ec6b4958</guid>
+      <pubDate>Mon, 07 Dec 2026 13:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/0d414f4d-cf65-4a7e-8901-32c4ec6b4958_afcdb8c5-e547-4368-afb5-9cf4f9432f38_ID192MP3.mp3" type="audio/mpeg" length="31088492"></enclosure>
+      <itunes:title>Jeg ser hvor du er, alltid</itunes:title>
+      <itunes:summary>Vi er mange som til enhver tid vet hvor de vi er glade i befinner seg. Det kan være beroligende og praktisk. Men når bikker det over fra omsorg og ro i sjela til kontroll og overvåking? &#xA;&#xA;</itunes:summary>
+      <itunes:duration>1295</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/k7iTycyvW8YxBwSa0k2_gwwDLPDlM49eaw-P4QSWFK2A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Trumps USA: Hei hå, nå er det pynt igjen!</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_7091d5a9-8ecc-4148-ae31-a2fc761b66dc</link>

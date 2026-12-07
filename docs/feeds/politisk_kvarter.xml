@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Kva gjer MDG no?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_c2c3be53-fe92-40cf-ab8e-58a27806feff</link>
+      <description>Natta har gått. I dag skal Stortinget eigentleg vedta statsbudsjett. Vil MDG sette Støre-regjeringa i spel?</description>
+      <guid isPermaLink="false">l_c2c3be53-fe92-40cf-ab8e-58a27806feff</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/c2c3be53-fe92-40cf-ab8e-58a27806feff_d6658bc1-6150-45d9-83b3-1d3a77b9b097_ID192MP3.mp3" type="audio/mpeg" length="21822956"></enclosure>
+      <itunes:title>Kva gjer MDG no?</itunes:title>
+      <itunes:summary>Natta har gått. I dag skal Stortinget eigentleg vedta statsbudsjett. Vil MDG sette Støre-regjeringa i spel?</itunes:summary>
+      <itunes:duration>909</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ZDf7HZC5jiiv2xGfoLxH-A7_f3c2xLZg-cHZ92brJWJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Blir MDG urettferdig behandlet?</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_91e0cc88-401e-433e-852a-cd6f9dcd9818</link>

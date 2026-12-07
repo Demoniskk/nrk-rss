@@ -6,7 +6,7 @@
     <description>Forum for funfacts, hard forskning og bedrevitenskap </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Abels tårn</title>
       <link>https://radio.nrk.no/podkast/abels_taarn</link>
     </image>
+    <item>
+      <title>Unge har mindre sex</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_909139a8-199b-4055-bd87-eaf29960ba2a</link>
+      <description>Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm &#xA;</description>
+      <guid isPermaLink="false">l_909139a8-199b-4055-bd87-eaf29960ba2a</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3" type="audio/mpeg" length="37994732"></enclosure>
+      <itunes:title>Unge har mindre sex</itunes:title>
+      <itunes:summary>Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm &#xA;</itunes:summary>
+      <itunes:duration>1583</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Er nettbanken din i fare?</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_2660b16e-1daf-4b8c-967a-e5614cc18733</link>

@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 05:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Budsjettkaos på Stortinget: Må Støre gå?</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_6a233b88-61e2-4244-8adb-1d18d9f7dc32</link>
+      <description>Klokka tikker mot fristen, men de rødgrønne partiene er fortsatt ikke enige.</description>
+      <guid isPermaLink="false">l_6a233b88-61e2-4244-8adb-1d18d9f7dc32</guid>
+      <pubDate>Mon, 07 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/6a233b88-61e2-4244-8adb-1d18d9f7dc32_03d40e76-465a-4afb-8514-82586d3b9d86_ID192MP3.mp3" type="audio/mpeg" length="9541484"></enclosure>
+      <itunes:title>Budsjettkaos på Stortinget: Må Støre gå?</itunes:title>
+      <itunes:summary>Klokka tikker mot fristen, men de rødgrønne partiene er fortsatt ikke enige.</itunes:summary>
+      <itunes:duration>397</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ci0xIuJ89pw9MTyqltC5zgK2mdUtQlJ_nhbWp0ALFK8w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Vil ha slutt på KI-kundeservice</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_7deae343-a7ad-45df-9bfd-b25f97fba784</link>

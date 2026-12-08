@@ -6,7 +6,7 @@
     <description>Galskap, korrupsjon og andre lættis temaer får du av MAR-gjengen. Abu, Anders, Galvan, Sandeep og Tara blikker verden og diskuterer helt usensurert.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/med_all_respekt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Med all respekt</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt</link>
     </image>
+    <item>
+      <title>- Man driter ikke på byen</title>
+      <link>https://radio.nrk.no/podkast/med_all_respekt/l_69a9d790-157a-45b4-a572-7927916aec12</link>
+      <description>Gjør fra deg før du går ut! Driver Anders med ragebate, eller mener han at alle storbyer er like? Vi hjelper noen morrapulere.</description>
+      <guid isPermaLink="false">l_69a9d790-157a-45b4-a572-7927916aec12</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/69a9d790-157a-45b4-a572-7927916aec12_0694037b-13f7-442e-8016-e7a636932405_ID192MP3.mp3" type="audio/mpeg" length="43402796"></enclosure>
+      <itunes:title>- Man driter ikke på byen</itunes:title>
+      <itunes:summary>Gjør fra deg før du går ut! Driver Anders med ragebate, eller mener han at alle storbyer er like? Vi hjelper noen morrapulere.</itunes:summary>
+      <itunes:duration>1808</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Fuck gentle parenting!</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt/l_d6b68186-beb1-4f7a-bde9-232b5a8642e9</link>

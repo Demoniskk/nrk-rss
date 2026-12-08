@@ -6,7 +6,7 @@
     <description>Pål Plassen utforskar trua, livssynet og verdiane vi navigerer etter i samfunnet.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 05:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:06:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kompass.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kompass</title>
       <link>https://radio.nrk.no/podkast/kompass</link>
     </image>
+    <item>
+      <title>Mitt indre kompass: Samuel Massie</title>
+      <link>https://radio.nrk.no/podkast/kompass/l_07790206-7c5e-4224-84ee-a42ca157e1df</link>
+      <description>Et år på folkehøgskole vekket eventyreren i &#34;problembarnet&#34; Samuel Massie. Men hvordan hadde det seg at han og bestefar ble bestekompiser?</description>
+      <guid isPermaLink="false">l_07790206-7c5e-4224-84ee-a42ca157e1df</guid>
+      <pubDate>Fri, 04 Dec 2026 06:06:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/07790206-7c5e-4224-84ee-a42ca157e1df_9688daad-5d06-4ca6-a14d-f69659148160_ID192MP3.mp3" type="audio/mpeg" length="45364652"></enclosure>
+      <itunes:title>Mitt indre kompass: Samuel Massie</itunes:title>
+      <itunes:summary>Et år på folkehøgskole vekket eventyreren i &#34;problembarnet&#34; Samuel Massie. Men hvordan hadde det seg at han og bestefar ble bestekompiser?</itunes:summary>
+      <itunes:duration>1890</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/w7LK-XmT-nauMws4ljc10AD2sZIHo0TeAqPaL0edBfeQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Mitt spesielle 2026: Sigbjørn Skåden</title>
       <link>https://radio.nrk.no/podkast/kompass/l_c7e67d5b-d19c-45b2-af30-54b408bec07a</link>

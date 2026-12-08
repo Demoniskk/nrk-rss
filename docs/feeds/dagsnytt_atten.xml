@@ -6,7 +6,7 @@
     <description>Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Dagsnytt 18</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten</link>
     </image>
+    <item>
+      <title>Kraftig kritikk</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_e04b03ca-5ac5-4b57-85da-f666ef887d56</link>
+      <description>Budsjettkaos og det motsatte av trygg styring er dommen fra opposisjonen etter at regjeringen ble reddet i siste liten.</description>
+      <guid isPermaLink="false">l_e04b03ca-5ac5-4b57-85da-f666ef887d56</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/e04b03ca-5ac5-4b57-85da-f666ef887d56_3c29d621-b2d3-4d72-a145-e28c485a19e8_ID192MP3.mp3" type="audio/mpeg" length="85032620"></enclosure>
+      <itunes:title>Kraftig kritikk</itunes:title>
+      <itunes:summary>Budsjettkaos og det motsatte av trygg styring er dommen fra opposisjonen etter at regjeringen ble reddet i siste liten.</itunes:summary>
+      <itunes:duration>3542</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/-ByhA_jQcNWsKc4J28Xwbg8bsAFHzgV0OZTnwjXilx-Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Kan ende i regjeringskrise</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_2116868c-c156-41cf-b328-3d98b060be97</link>

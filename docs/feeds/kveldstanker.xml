@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Jolegåva - med Marie Tveiten</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_398a5c09-a91a-4076-8137-9c33b697d9d9</link>
+      <description>Kor tidleg i forhaldet kan ein kjøpe jolegåve til kvarandre, undrar musikaren og forfatteren Marie Tveiten.</description>
+      <guid isPermaLink="false">l_398a5c09-a91a-4076-8137-9c33b697d9d9</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/398a5c09-a91a-4076-8137-9c33b697d9d9_5f145561-62d4-46d9-bffd-56f13ed5a15b_ID192MP3.mp3" type="audio/mpeg" length="4179500"></enclosure>
+      <itunes:title>Jolegåva - med Marie Tveiten</itunes:title>
+      <itunes:summary>Kor tidleg i forhaldet kan ein kjøpe jolegåve til kvarandre, undrar musikaren og forfatteren Marie Tveiten.</itunes:summary>
+      <itunes:duration>174</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/t_oBRSQPU0b_s9PNphNWhg7Bv8PSti4zW1tjvPNj0pCA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Julesyndrom- med Ann Helen Kolås Ingebrigtsen</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_415f5d90-1aac-4204-9b46-9387d1f76e2e</link>

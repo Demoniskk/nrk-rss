@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Kverker vi dorullnissen nå?</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_83d6b495-7f09-4f47-a4fb-6051d40cee5d</link>
+      <description>Live og Ronny spør en mikrobiolog om å sjekke dorullene deres for bakterier. Og slaget om slaget får sin tetteste duell hittil!</description>
+      <guid isPermaLink="false">l_83d6b495-7f09-4f47-a4fb-6051d40cee5d</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/83d6b495-7f09-4f47-a4fb-6051d40cee5d_dbe65840-9cc7-4b36-a87a-d55c91ca58d4_ID192MP3.mp3" type="audio/mpeg" length="50048684"></enclosure>
+      <itunes:title>Kverker vi dorullnissen nå?</itunes:title>
+      <itunes:summary>Live og Ronny spør en mikrobiolog om å sjekke dorullene deres for bakterier. Og slaget om slaget får sin tetteste duell hittil!</itunes:summary>
+      <itunes:duration>2085</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Nia8ojmD4j1lRMcj59nb_gqOiwavmmxnwaXQ51lZnebg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Isbading av julesang</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_f65602b5-e67a-4483-be64-697a8c78ad16</link>

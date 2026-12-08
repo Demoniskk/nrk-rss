@@ -6,7 +6,7 @@
     <description>Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Baksnakk</title>
       <link>https://radio.nrk.no/podkast/baksnakk</link>
     </image>
+    <item>
+      <title>Lekevenn, deprimert kjæreste og «I år au»-lekene</title>
+      <link>https://radio.nrk.no/podkast/baksnakk/l_1abf2671-02b5-4308-9cf6-70c092f2aa8a</link>
+      <description>En lytter lurer på hvordan hun kan støtte kjæresten som går gjennom en depresjon, og Sade arrangerer «I år au»-lekene.  Send oss spørsmål i appen NRK Radio! :)</description>
+      <guid isPermaLink="false">l_1abf2671-02b5-4308-9cf6-70c092f2aa8a</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/1abf2671-02b5-4308-9cf6-70c092f2aa8a_644d032d-401b-43de-be31-fe2d296061e0_ID192MP3.mp3" type="audio/mpeg" length="74437100"></enclosure>
+      <itunes:title>Lekevenn, deprimert kjæreste og «I år au»-lekene</itunes:title>
+      <itunes:summary>En lytter lurer på hvordan hun kan støtte kjæresten som går gjennom en depresjon, og Sade arrangerer «I år au»-lekene.  Send oss spørsmål i appen NRK Radio! :)</itunes:summary>
+      <itunes:duration>3101</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Jule-starterpack, squishies og gave til crushet</title>
       <link>https://radio.nrk.no/podkast/baksnakk/l_08062e46-089c-43bb-9bde-bf26cfbb0c6e</link>

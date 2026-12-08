@@ -6,7 +6,7 @@
     <description>De store sakene fra nyhetsbildet forklart av NRKs kommentatorer. Programleder er Eivind Waage.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 14:38:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:25:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kommentert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kommentert</title>
       <link>https://radio.nrk.no/podkast/kommentert</link>
     </image>
+    <item>
+      <title>Statsbudsjettet reddet: Var dette verdt kaoset?</title>
+      <link>https://radio.nrk.no/podkast/kommentert/l_a402189b-fa1d-4f0f-94b5-090748c0d57b</link>
+      <description>I siste time greide de rødgrønne partiene å bli enige om en budsjettavtale. Dermed null kabinettspørsmål, ingen statsminister Sylvi Listhaug. Men etter så mye bråk og kaos, var det verdt det? Hva ble de enige om? Og hva betyr dette for det rødgrønne samarbeidet?</description>
+      <guid isPermaLink="false">l_a402189b-fa1d-4f0f-94b5-090748c0d57b</guid>
+      <pubDate>Mon, 07 Dec 2026 15:25:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kommentert/a402189b-fa1d-4f0f-94b5-090748c0d57b_8dc83aba-c8c9-422a-9d9d-869c35cbe1ff_ID192MP3.mp3" type="audio/mpeg" length="28847852"></enclosure>
+      <itunes:title>Statsbudsjettet reddet: Var dette verdt kaoset?</itunes:title>
+      <itunes:summary>I siste time greide de rødgrønne partiene å bli enige om en budsjettavtale. Dermed null kabinettspørsmål, ingen statsminister Sylvi Listhaug. Men etter så mye bråk og kaos, var det verdt det? Hva ble de enige om? Og hva betyr dette for det rødgrønne samarbeidet?</itunes:summary>
+      <itunes:duration>1201</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/BpzV5VPvaXhxbFobU3LGTQKj5YMK2hpO4Re_g94CXrKA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Nobelkaoset: – Klønete og uprofesjonelt </title>
       <link>https://radio.nrk.no/podkast/kommentert/l_031fd948-a512-4ac0-bc54-3286cd88e33d</link>

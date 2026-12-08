@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:03:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>- Ikke si «casa kaos»</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_d749f9f5-8f86-4089-a45d-d2d3bf5a3bcb</link>
+      <description>Markus har konfrontert en i pølsekø, Anna er forbanna på folk som sier «Casa kaos» og vi smalltalker sjokoladen smash. </description>
+      <guid isPermaLink="false">l_d749f9f5-8f86-4089-a45d-d2d3bf5a3bcb</guid>
+      <pubDate>Tue, 08 Dec 2026 14:03:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/d749f9f5-8f86-4089-a45d-d2d3bf5a3bcb_682d5991-e7b6-4c44-96b3-8e2fa06c0a00_ID192MP3.mp3" type="audio/mpeg" length="67687532"></enclosure>
+      <itunes:title>- Ikke si «casa kaos»</itunes:title>
+      <itunes:summary>Markus har konfrontert en i pølsekø, Anna er forbanna på folk som sier «Casa kaos» og vi smalltalker sjokoladen smash. </itunes:summary>
+      <itunes:duration>2820</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Markus synger uten ironi</title>
       <link>https://radio.nrk.no/podkast/siesta/l_ad72668f-58b1-4095-b829-40f084aa887a</link>

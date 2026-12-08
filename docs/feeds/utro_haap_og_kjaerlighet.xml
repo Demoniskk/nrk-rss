@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Sanna Sarromaa: Runde to</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_24914de9-b389-46a6-b7ca-2314a0ca97c8</link>
+      <description>Hun ble skilt, fikk barn alene og fant kjærligheten igjen. Hun forteller om hvordan kjærlighet runde to er annerledes.</description>
+      <guid isPermaLink="false">l_24914de9-b389-46a6-b7ca-2314a0ca97c8</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/24914de9-b389-46a6-b7ca-2314a0ca97c8_da660ab8-b77f-4567-bd57-b7c84ba5c446_ID192MP3.mp3" type="audio/mpeg" length="77865452"></enclosure>
+      <itunes:title>Sanna Sarromaa: Runde to</itunes:title>
+      <itunes:summary>Hun ble skilt, fikk barn alene og fant kjærligheten igjen. Hun forteller om hvordan kjærlighet runde to er annerledes.</itunes:summary>
+      <itunes:duration>3244</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/F98rgoW1YibHVkUxxeFQnAz56BGprYyM8WmY__69IMOw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Panelet: Datingbrems og rottesafari</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_1892cf3a-7207-4a25-a72e-461ce8f2c940</link>

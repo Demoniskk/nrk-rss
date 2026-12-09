@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>En magisk onsdag</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_28f0cd95-f68d-42c4-9858-1b95d2f4559a</link>
+      <description>Lytterne har reagert kraftig på søndagens julekaffe og Ronny har en hånd i badekaret. Eller?</description>
+      <guid isPermaLink="false">l_28f0cd95-f68d-42c4-9858-1b95d2f4559a</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/28f0cd95-f68d-42c4-9858-1b95d2f4559a_473c6be8-b882-4a32-9aee-89409cbd7152_ID192MP3.mp3" type="audio/mpeg" length="43662572"></enclosure>
+      <itunes:title>En magisk onsdag</itunes:title>
+      <itunes:summary>Lytterne har reagert kraftig på søndagens julekaffe og Ronny har en hånd i badekaret. Eller?</itunes:summary>
+      <itunes:duration>1819</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/H8150zWLVRhz3MaOzkVVZAk2kpDz0-TJGKMpmUqMBiIQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Kverker vi dorullnissen nå?</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_83d6b495-7f09-4f47-a4fb-6051d40cee5d</link>

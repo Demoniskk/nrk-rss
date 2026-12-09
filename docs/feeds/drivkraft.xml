@@ -6,7 +6,7 @@
     <description>Hva er det som gjør enkelte så proppfulle av visjoner, giv og lidenskap? Vegard Larsen leter etter svar blant mennesker med unik drivkraft. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 12:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/drivkraft.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Drivkraft</title>
       <link>https://radio.nrk.no/podkast/drivkraft</link>
     </image>
+    <item>
+      <title>Tone Damli</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_cdcf355e-66a8-4966-983e-dfed7a150d0b</link>
+      <description>– Jeg gruer meg til jul, forteller artisten, som går gjennom en tung tid i livet</description>
+      <guid isPermaLink="false">l_cdcf355e-66a8-4966-983e-dfed7a150d0b</guid>
+      <pubDate>Wed, 09 Dec 2026 13:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/cdcf355e-66a8-4966-983e-dfed7a150d0b_96501ae7-632e-442a-bab7-f076546f1efc_ID192MP3.mp3" type="audio/mpeg" length="82156652"></enclosure>
+      <itunes:title>Tone Damli</itunes:title>
+      <itunes:summary>– Jeg gruer meg til jul, forteller artisten, som går gjennom en tung tid i livet</itunes:summary>
+      <itunes:duration>3423</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/9cptjAMQg5ID0pejdewg8wED5coLQxeR8kRLXuQ97Hqw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Trude Drevland</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_b45b91bb-cfcc-4a89-bfd5-6454071763ee</link>
+      <description>–Jeg håper jeg en dag dør brått og deilig, sier den tidligere ordføreren, som nå er nominert til Årets Bergenser 2026</description>
+      <guid isPermaLink="false">l_b45b91bb-cfcc-4a89-bfd5-6454071763ee</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/b45b91bb-cfcc-4a89-bfd5-6454071763ee_5e2bc590-d0df-40c8-9c91-6f9c5eaba44a_ID192MP3.mp3" type="audio/mpeg" length="82394540"></enclosure>
+      <itunes:title>Trude Drevland</itunes:title>
+      <itunes:summary>–Jeg håper jeg en dag dør brått og deilig, sier den tidligere ordføreren, som nå er nominert til Årets Bergenser 2026</itunes:summary>
+      <itunes:duration>3433</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ty8XIzpFCDHAm4KcSZurBg9Pwow2UIj8G4XgZHlkUOtA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Levi Henriksen</title>
       <link>https://radio.nrk.no/podkast/drivkraft/l_ddb7e67b-af00-428b-ba9f-0ce6ac8bf251</link>

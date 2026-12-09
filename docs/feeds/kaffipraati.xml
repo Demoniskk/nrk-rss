@@ -6,7 +6,7 @@
     <description>Kaffe i koppen og kvensk på øret! Lytt til en varm og uhøytidelig prat om livet, hverdagen og alt imellom.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 26 Apr 2025 04:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:02:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kaffipraati.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,48 @@
       <title>Kaffipraatti</title>
       <link>https://radio.nrk.no/podkast/kaffipraati</link>
     </image>
+    <item>
+      <title>Identitet</title>
+      <link>https://radio.nrk.no/podkast/kaffipraati/l_02f46f47-5196-46c4-a25f-db51bb61ff19</link>
+      <description>Kven, nordlending eller noe helt annet? Tomi og Katriina snakker om båssetting, fordommer og friheten til å være seg selv.</description>
+      <guid isPermaLink="false">l_02f46f47-5196-46c4-a25f-db51bb61ff19</guid>
+      <pubDate>Wed, 09 Dec 2026 06:02:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kaffipraati/02f46f47-5196-46c4-a25f-db51bb61ff19_5aabb40a-b3ad-4f13-97e9-56c6081ff2a8_ID192MP3.mp3" type="audio/mpeg" length="25589996"></enclosure>
+      <itunes:title>Identitet</itunes:title>
+      <itunes:summary>Kven, nordlending eller noe helt annet? Tomi og Katriina snakker om båssetting, fordommer og friheten til å være seg selv.</itunes:summary>
+      <itunes:duration>1066</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Rgx_78b6r2Lf5R6djh0tvQIpQ02k0TpF_CfZffpQ3SLw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Hvor er hjemme?</title>
+      <link>https://radio.nrk.no/podkast/kaffipraati/l_515e2242-8bff-4275-99f6-a14101b1b637</link>
+      <description>Er hjemme stedet vi kommer fra, eller stedet vi velger å være? Tomi og Katriina snakker om røtter og tilhørighet.</description>
+      <guid isPermaLink="false">l_515e2242-8bff-4275-99f6-a14101b1b637</guid>
+      <pubDate>Wed, 09 Dec 2026 06:01:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kaffipraati/515e2242-8bff-4275-99f6-a14101b1b637_146d7993-d8b4-42c7-9940-6346e55a880c_ID192MP3.mp3" type="audio/mpeg" length="14644268"></enclosure>
+      <itunes:title>Hvor er hjemme?</itunes:title>
+      <itunes:summary>Er hjemme stedet vi kommer fra, eller stedet vi velger å være? Tomi og Katriina snakker om røtter og tilhørighet.</itunes:summary>
+      <itunes:duration>610</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/JPOOTm6d4nk9GhgMPglgdA5XqVDiLALXFKAe28g_D68g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Nerding</title>
+      <link>https://radio.nrk.no/podkast/kaffipraati/l_6da7627a-638c-4cd0-8931-b25889504dd6</link>
+      <description>Fra fantasikostymer til løpetrikot! Tomi avslører sine villeste nerdeperioder. Men hvor går grensa mellom lidenskap og nerding?</description>
+      <guid isPermaLink="false">l_6da7627a-638c-4cd0-8931-b25889504dd6</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kaffipraati/6da7627a-638c-4cd0-8931-b25889504dd6_9701bf04-c714-4744-8e6a-dc9889383201_ID192MP3.mp3" type="audio/mpeg" length="24845228"></enclosure>
+      <itunes:title>Nerding</itunes:title>
+      <itunes:summary>Fra fantasikostymer til løpetrikot! Tomi avslører sine villeste nerdeperioder. Men hvor går grensa mellom lidenskap og nerding?</itunes:summary>
+      <itunes:duration>1035</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/tz1m-3OE8vV2fy1-KEKGaQNYXKYfwhu6rjJyDtwIYgfg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Den kvenske våren</title>
       <link>https://radio.nrk.no/podkast/kaffipraati/l_ac9510c1-5bfa-4f2f-9510-c15bfa7f2f37</link>

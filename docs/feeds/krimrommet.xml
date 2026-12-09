@@ -6,7 +6,7 @@
     <description>Bak overskriftene skjuler det seg detaljer vi vanligvis ikke får vite. Dennis og Valentina gjør et dypdykk i aktuelle krimsaker.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/krimrommet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Krimrommet</title>
       <link>https://radio.nrk.no/podkast/krimrommet</link>
     </image>
+    <item>
+      <title>Sadistdrapet i Florida</title>
+      <link>https://radio.nrk.no/podkast/krimrommet/l_7766691a-6ebe-4ce0-a59a-3c7606b9f96c</link>
+      <description>Høsten 2025, reiser Sonia Exelby fra England til USA for å møte en fremmed mann. En mann som kaller seg &#34;Alpha Sadist&#34;. </description>
+      <guid isPermaLink="false">l_7766691a-6ebe-4ce0-a59a-3c7606b9f96c</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/krimrommet/7766691a-6ebe-4ce0-a59a-3c7606b9f96c_7c3d38bf-dd50-48c4-be3a-15f066b04022_ID192MP3.mp3" type="audio/mpeg" length="40389740"></enclosure>
+      <itunes:title>Sadistdrapet i Florida</itunes:title>
+      <itunes:summary>Høsten 2025, reiser Sonia Exelby fra England til USA for å møte en fremmed mann. En mann som kaller seg &#34;Alpha Sadist&#34;. </itunes:summary>
+      <itunes:duration>1682</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/1haH_VhYmbp8Rc2X1YIlvQsjTTFo5-B-7hEBOXw0ARiw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Babyfabrikken (2): Skrekkens hus</title>
       <link>https://radio.nrk.no/podkast/krimrommet/l_7a678312-f07d-4fd7-8b19-607423a9fb4e</link>

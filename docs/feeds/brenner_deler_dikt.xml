@@ -6,7 +6,7 @@
     <description>Hvordan kan noen få ord gi trøst, håp og et lite løft i hverdagen? Hans Olav Brenner og gjester deler sine favorittdikt.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/brenner_deler_dikt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Brenner deler dikt</title>
       <link>https://radio.nrk.no/podkast/brenner_deler_dikt</link>
     </image>
+    <item>
+      <title>Pia Tjelta: Mor og datter</title>
+      <link>https://radio.nrk.no/podkast/brenner_deler_dikt/l_6d6d2579-be75-4727-97f2-c35b765ff33f</link>
+      <description>Skuespilleren har et helt unikt forhold til datteren – og kollegaen Sofia Tjelta.</description>
+      <guid isPermaLink="false">l_6d6d2579-be75-4727-97f2-c35b765ff33f</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/brenner_deler_dikt/6d6d2579-be75-4727-97f2-c35b765ff33f_e32b0dc0-b700-44d8-99c7-149bd17ce6bc_ID192MP3.mp3" type="audio/mpeg" length="22805612"></enclosure>
+      <itunes:title>Pia Tjelta: Mor og datter</itunes:title>
+      <itunes:summary>Skuespilleren har et helt unikt forhold til datteren – og kollegaen Sofia Tjelta.</itunes:summary>
+      <itunes:duration>950</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/KJ5ZzAoCJQ4K80IT_tf9LgYL6EBHhhzQuh_wZtcNTEkw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Christian Mikkelsen: Dødsangst</title>
       <link>https://radio.nrk.no/podkast/brenner_deler_dikt/l_6cd5b4de-1051-4506-b045-5e75d8e754a2</link>

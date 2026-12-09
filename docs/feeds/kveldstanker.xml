@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Spor - med Lena Lindahl</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_96baaed7-4bde-4e6e-8b44-4137bca25b63</link>
+      <description>- Jeg tror vi kan føle oss alene fordi vi ikke ser noen spor vi trenger å se, forteller Lena Lindahl.</description>
+      <guid isPermaLink="false">l_96baaed7-4bde-4e6e-8b44-4137bca25b63</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/96baaed7-4bde-4e6e-8b44-4137bca25b63_7ad7dc20-07af-456e-84b9-9ee033c158ce_ID192MP3.mp3" type="audio/mpeg" length="4599980"></enclosure>
+      <itunes:title>Spor - med Lena Lindahl</itunes:title>
+      <itunes:summary>- Jeg tror vi kan føle oss alene fordi vi ikke ser noen spor vi trenger å se, forteller Lena Lindahl.</itunes:summary>
+      <itunes:duration>191</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Jolegåva - med Marie Tveiten</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_398a5c09-a91a-4076-8137-9c33b697d9d9</link>

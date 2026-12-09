@@ -6,7 +6,7 @@
     <description>En gjeng komikere gir deg det morsomste fra sportens verden akkurat nå.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/sportsdesken_brenner.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Sportsdesken brenner</title>
       <link>https://radio.nrk.no/podkast/sportsdesken_brenner</link>
     </image>
+    <item>
+      <title>Who let the dogs out?</title>
+      <link>https://radio.nrk.no/podkast/sportsdesken_brenner/l_c0b86679-67c3-4d36-b41c-ea12bee8eb70</link>
+      <description>Det ble pinlig allsang på Ullevål da fotballjentene feiret VM, og en opprørt løpelegende går hardt ut mot Therese Johaugs maraton.</description>
+      <guid isPermaLink="false">l_c0b86679-67c3-4d36-b41c-ea12bee8eb70</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/sportsdesken_brenner/c0b86679-67c3-4d36-b41c-ea12bee8eb70_e9d340b8-ef17-41ec-86b7-fa51507741c8_ID192MP3.mp3" type="audio/mpeg" length="63576620"></enclosure>
+      <itunes:title>Who let the dogs out?</itunes:title>
+      <itunes:summary>Det ble pinlig allsang på Ullevål da fotballjentene feiret VM, og en opprørt løpelegende går hardt ut mot Therese Johaugs maraton.</itunes:summary>
+      <itunes:duration>2648</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/aAsmlAkvcoY2RTYmfdd4hw7kX_jBjXf6NZcY-lrmV2kw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Unghingster med morrabrød</title>
       <link>https://radio.nrk.no/podkast/sportsdesken_brenner/l_9584617c-f427-48f4-a455-9852d8a09c91</link>

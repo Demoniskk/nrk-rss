@@ -6,7 +6,7 @@
     <description>Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Dagsnytt 18</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten</link>
     </image>
+    <item>
+      <title>Ytre høyre-partiet AfD får regjeringsmakt i Sachsen-Anhalt</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_e667b10b-e30e-4bc5-81c1-33009cdcd095</link>
+      <description>Første gang siden andre verdenskrig at ytre-høyre får regjeringsmakt i en tysk delstat.</description>
+      <guid isPermaLink="false">l_e667b10b-e30e-4bc5-81c1-33009cdcd095</guid>
+      <pubDate>Tue, 08 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/e667b10b-e30e-4bc5-81c1-33009cdcd095_9147da55-6ffe-4171-98d9-2510e226b0d3_ID192MP3.mp3" type="audio/mpeg" length="85032044"></enclosure>
+      <itunes:title>Ytre høyre-partiet AfD får regjeringsmakt i Sachsen-Anhalt</itunes:title>
+      <itunes:summary>Første gang siden andre verdenskrig at ytre-høyre får regjeringsmakt i en tysk delstat.</itunes:summary>
+      <itunes:duration>3542</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/yX_zqG2TF1-_V6p5AZ-1NAJJUqOqBQIZFS6b8cZxZXFw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Kraftig kritikk</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_e04b03ca-5ac5-4b57-85da-f666ef887d56</link>

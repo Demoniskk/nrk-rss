@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Tenn lys - Ole K. Bonden</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_d18fe29a-4bef-4576-b1cd-99cf8b7f2325</link>
+      <description>Biskop Ole Kristian Bonden har et sterkt minne om en fredsprisvinner. Den deles med oss i dag, når året fredspris skal deles ut.</description>
+      <guid isPermaLink="false">l_d18fe29a-4bef-4576-b1cd-99cf8b7f2325</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/d18fe29a-4bef-4576-b1cd-99cf8b7f2325_c722d6f1-e58d-4d7d-ba06-9df7bcb36d2f_ID192MP3.mp3" type="audio/mpeg" length="6746156"></enclosure>
+      <itunes:title>Tenn lys - Ole K. Bonden</itunes:title>
+      <itunes:summary>Biskop Ole Kristian Bonden har et sterkt minne om en fredsprisvinner. Den deles med oss i dag, når året fredspris skal deles ut.</itunes:summary>
+      <itunes:duration>281</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qpY7wouZTY9t-k9nnOJPeg5NINPmvJPm8Omx4XCFfIcw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Julekrybba - Ole K. Bonden</title>
       <link>https://radio.nrk.no/podkast/andakten/l_932ff8bd-f0ca-4b2d-b786-f93f9cdfd54c</link>

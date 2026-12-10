@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Trumps USA: Raknar det no?</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_7fbf317b-531e-4a3c-8d18-088355a206dc</link>
+      <description>Nytt rentehopp i USA får Trump til å rase. Samtidig trugar budsjettkrise med ny nedstenging, og Trump surrar frå talarstolen.</description>
+      <guid isPermaLink="false">l_7fbf317b-531e-4a3c-8d18-088355a206dc</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7fbf317b-531e-4a3c-8d18-088355a206dc_e9522794-c3e3-44b4-a646-ff55305a9a2e_ID192MP3.mp3" type="audio/mpeg" length="78793964"></enclosure>
+      <itunes:title>Trumps USA: Raknar det no?</itunes:title>
+      <itunes:summary>Nytt rentehopp i USA får Trump til å rase. Samtidig trugar budsjettkrise med ny nedstenging, og Trump surrar frå talarstolen.</itunes:summary>
+      <itunes:duration>3283</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/yxtp1It7_8x-iedun5Y4Aw2UtpcIaIa2hJAuYHBNRVgg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Prisvinner på kant med stormaktene</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_c4e47888-1719-47bc-a78f-19362909a84e</link>

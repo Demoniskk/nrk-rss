@@ -6,7 +6,7 @@
     <description>Din ukentlige dose vesentlig vrøvl. Med Anne Lindmo, Halvor Haugen og Rune Norum Engelsøy. Tilbake 10. september.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/lindmo_og_co.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Lindmo og Co</title>
       <link>https://radio.nrk.no/podkast/lindmo_og_co</link>
     </image>
+    <item>
+      <title>Få på pumpet!</title>
+      <link>https://radio.nrk.no/podkast/lindmo_og_co/l_90be4032-8a87-43e4-a8f2-cc0da12ef892</link>
+      <description>Anne har vært rasende på trening, Rune har fått en ekstra bursdag og vi står i en lytterstorm!</description>
+      <guid isPermaLink="false">l_90be4032-8a87-43e4-a8f2-cc0da12ef892</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/90be4032-8a87-43e4-a8f2-cc0da12ef892_3715d4cf-9983-45b0-86c1-01f9d89efae9_ID192MP3.mp3" type="audio/mpeg" length="32434604"></enclosure>
+      <itunes:title>Få på pumpet!</itunes:title>
+      <itunes:summary>Anne har vært rasende på trening, Rune har fått en ekstra bursdag og vi står i en lytterstorm!</itunes:summary>
+      <itunes:duration>1351</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Sotteseng og babystemme</title>
       <link>https://radio.nrk.no/podkast/lindmo_og_co/l_6bb83c35-65f6-4e8b-95e9-436edbb6568b</link>

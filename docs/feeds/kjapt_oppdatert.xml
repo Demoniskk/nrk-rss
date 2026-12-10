@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Kan være over for Benjamin Netanyahu</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_835de0b4-a685-45b2-8fad-1a076eb87370</link>
+      <description>Og i dag deles Nobels fredspris ut i Oslo. </description>
+      <guid isPermaLink="false">l_835de0b4-a685-45b2-8fad-1a076eb87370</guid>
+      <pubDate>Thu, 10 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/835de0b4-a685-45b2-8fad-1a076eb87370_e8f690df-474d-432b-818c-0b84d799fed0_ID192MP3.mp3" type="audio/mpeg" length="9290348"></enclosure>
+      <itunes:title>Kan være over for Benjamin Netanyahu</itunes:title>
+      <itunes:summary>Og i dag deles Nobels fredspris ut i Oslo. </itunes:summary>
+      <itunes:duration>387</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/9rqY_GVfvhDlbxkVo3Z8sg5ZJhW3V5AHRppEpyq9URlQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Får makt i Tyskland for første gang siden andre verdenskrig</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_e01239e6-a2dc-4b55-905c-568155c3ad38</link>

@@ -6,7 +6,7 @@
     <description>De store sakene fra nyhetsbildet forklart av NRKs kommentatorer. Programleder er Eivind Waage.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 14:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:50:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kommentert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kommentert</title>
       <link>https://radio.nrk.no/podkast/kommentert</link>
     </image>
+    <item>
+      <title>Fra miniparti til maktfaktor: Hva er Rødts oppskrift?</title>
+      <link>https://radio.nrk.no/podkast/kommentert/l_bc2abacc-70f5-422c-a8a8-cf582a940ac4</link>
+      <description>Partiet Rødt er landets fjerde største parti, og er nå nesten dobbelt så store som SV. Hvordan skjedde det? Hva ligger bak partiets suksess? Og har de kvitta seg med kommunistene?&#xA;&#xA;I tillegg til det snakker vi om småpartienes store makt.</description>
+      <guid isPermaLink="false">l_bc2abacc-70f5-422c-a8a8-cf582a940ac4</guid>
+      <pubDate>Thu, 10 Dec 2026 15:50:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kommentert/bc2abacc-70f5-422c-a8a8-cf582a940ac4_cb873fca-1294-4029-b69f-e54ff8ff60f2_ID192MP3.mp3" type="audio/mpeg" length="48962348"></enclosure>
+      <itunes:title>Fra miniparti til maktfaktor: Hva er Rødts oppskrift?</itunes:title>
+      <itunes:summary>Partiet Rødt er landets fjerde største parti, og er nå nesten dobbelt så store som SV. Hvordan skjedde det? Hva ligger bak partiets suksess? Og har de kvitta seg med kommunistene?&#xA;&#xA;I tillegg til det snakker vi om småpartienes store makt.</itunes:summary>
+      <itunes:duration>2040</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/_NOyTvPKP2qWSccOA-PTIQ70S7rYUnCiHikZmdPSFg3g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Statsbudsjettet reddet: Var dette verdt kaoset?</title>
       <link>https://radio.nrk.no/podkast/kommentert/l_a402189b-fa1d-4f0f-94b5-090748c0d57b</link>

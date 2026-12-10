@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Sofie Nilsen: Å date som en mann</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_8233baf1-b221-4984-b957-d377a6c8bc00</link>
+      <description>Om å bryte gamle mønstre , slutte å gi for mye og ta to års pause fra menn for å finne seg selv og kjærligheten. &#xA;</description>
+      <guid isPermaLink="false">l_8233baf1-b221-4984-b957-d377a6c8bc00</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/8233baf1-b221-4984-b957-d377a6c8bc00_00e119d1-d29a-4d8b-af26-06c251f4b3f8_ID192MP3.mp3" type="audio/mpeg" length="81810476"></enclosure>
+      <itunes:title>Sofie Nilsen: Å date som en mann</itunes:title>
+      <itunes:summary>Om å bryte gamle mønstre , slutte å gi for mye og ta to års pause fra menn for å finne seg selv og kjærligheten. &#xA;</itunes:summary>
+      <itunes:duration>3408</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/VoXrZVayUT8TqYs8kfuowwE4rVDeBvGLn_5r_PCiewiA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Sanna Sarromaa: Runde to</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_24914de9-b389-46a6-b7ca-2314a0ca97c8</link>

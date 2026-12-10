@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Eventyrerne: Jakten på spektralsteinene</title>
+    <title>Eventyrerne</title>
     <link>https://radio.nrk.no/podkast/eventyrerne</link>
     <description>Tre drevne underholdere kaster seg ut i et eventyr skapt av spillmester Aslak Maurstad. Hvor langt vil fantasi, kløkt og terninger ta dem?</description>
     <language>no</language>
@@ -14,13 +14,13 @@
     <itunes:owner>
       <itunes:name>NRK</itunes:name>
     </itunes:owner>
-    <itunes:image href="https://gfx.nrk.no/dntXhoz10OFz1QlpkmjDHQNaJjPdkGa3Kw743LLOE14Q"></itunes:image>
+    <itunes:image href="https://gfx.nrk.no/WWjbr0X8qW8CAJ6CTJZtlQvi1fhMfObe80Ze3xKksb_g"></itunes:image>
     <itunes:category text="Comedy"></itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <image>
-      <url>https://gfx.nrk.no/dntXhoz10OFz1QlpkmjDHQNaJjPdkGa3Kw743LLOE14Q</url>
-      <title>Eventyrerne: Jakten på spektralsteinene</title>
+      <url>https://gfx.nrk.no/WWjbr0X8qW8CAJ6CTJZtlQvi1fhMfObe80Ze3xKksb_g</url>
+      <title>Eventyrerne</title>
       <link>https://radio.nrk.no/podkast/eventyrerne</link>
     </image>
     <item>

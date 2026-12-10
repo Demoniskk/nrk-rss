@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Gratulerer med dagen, Live!</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_bbfe6a93-3d29-4919-ba6f-e8ffb7fc6a9c</link>
+      <description>Kdepak ty ptáčku hnízdo máš! Live har bursdag og Ronny har skaffet den beste gaven. </description>
+      <guid isPermaLink="false">l_bbfe6a93-3d29-4919-ba6f-e8ffb7fc6a9c</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/bbfe6a93-3d29-4919-ba6f-e8ffb7fc6a9c_e796e7b7-dd5f-43c0-90a3-b5746da0b2b6_ID192MP3.mp3" type="audio/mpeg" length="45749420"></enclosure>
+      <itunes:title>Gratulerer med dagen, Live!</itunes:title>
+      <itunes:summary>Kdepak ty ptáčku hnízdo máš! Live har bursdag og Ronny har skaffet den beste gaven. </itunes:summary>
+      <itunes:duration>1906</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/XX8h7tFWBl-gnn8jypDfgQOREW8uxHwYjMWSe8Novyyg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>En magisk onsdag</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_28f0cd95-f68d-42c4-9858-1b95d2f4559a</link>

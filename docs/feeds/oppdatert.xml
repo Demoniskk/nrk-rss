@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Filmen «Naza»: Eit politisk jordskjelv i Israel</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_fc064aef-9855-4551-b34b-ca056e8a31c5</link>
+      <description>Filmskaparen har blitt truga på livet. Korfor er dokumentaren så omstridd?</description>
+      <guid isPermaLink="false">l_fc064aef-9855-4551-b34b-ca056e8a31c5</guid>
+      <pubDate>Thu, 10 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/fc064aef-9855-4551-b34b-ca056e8a31c5_775a7cb6-b7eb-43a2-a29a-05b68743e501_ID192MP3.mp3" type="audio/mpeg" length="29545964"></enclosure>
+      <itunes:title>Filmen «Naza»: Eit politisk jordskjelv i Israel</itunes:title>
+      <itunes:summary>Filmskaparen har blitt truga på livet. Korfor er dokumentaren så omstridd?</itunes:summary>
+      <itunes:duration>1231</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Rp1iAQoSnRpBuvl1bCjZNQ5opijGFakci4wnL0aG-Vgg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Nytt verdskart: Har vi blitt «lurt» i 500 år?</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_4722d57d-09e9-42c8-aa91-2b94e3ab409e</link>

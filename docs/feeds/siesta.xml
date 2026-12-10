@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>To skitne julenisser </title>
+      <link>https://radio.nrk.no/podkast/siesta/l_c3dca594-947e-4770-8ac7-0f84087c82bf</link>
+      <description>Markus leverer sylskarp stand up om statsbudsjettet,  hvem er best julenisse og hvorfor har vi mandel i grøten?</description>
+      <guid isPermaLink="false">l_c3dca594-947e-4770-8ac7-0f84087c82bf</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/c3dca594-947e-4770-8ac7-0f84087c82bf_63e40569-d9f2-4d9d-92fc-54de952bb618_ID192MP3.mp3" type="audio/mpeg" length="70794476"></enclosure>
+      <itunes:title>To skitne julenisser </itunes:title>
+      <itunes:summary>Markus leverer sylskarp stand up om statsbudsjettet,  hvem er best julenisse og hvorfor har vi mandel i grøten?</itunes:summary>
+      <itunes:duration>2949</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Får åpna gaver</title>
       <link>https://radio.nrk.no/podkast/siesta/l_ef23e80b-b1f8-427c-8854-4cd0ba3bcf4c</link>

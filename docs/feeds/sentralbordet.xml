@@ -6,7 +6,7 @@
     <description>Live, Vegard, Emilie og Ole Henry utgjør NRKs hemmelige sentralbord, hvor de ansatte må tulleringe til inn- og utland.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/sentralbordet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Sentralbordet på NRK</title>
       <link>https://radio.nrk.no/podkast/sentralbordet</link>
     </image>
+    <item>
+      <title>En liten førjulstelefon</title>
+      <link>https://radio.nrk.no/podkast/sentralbordet/l_62755e9d-85f8-4bea-a14d-816804ccc565</link>
+      <description>Vi klarer ikke helt å vente til etter jul, så her kommer en liten julehilsen fra oss i «Sentralbordet på NRK». Vegard klarer ikke å holde fingrene unna pianoet og Ronny Brede Aase prøver å få kjøpt et hotell.&#xA;Vi er tilbake igjen 7. januar 2027.&#xA;</description>
+      <guid isPermaLink="false">l_62755e9d-85f8-4bea-a14d-816804ccc565</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/sentralbordet/62755e9d-85f8-4bea-a14d-816804ccc565_95e30b72-357d-4888-ac2f-d3cfe459b572_ID192MP3.mp3" type="audio/mpeg" length="11850668"></enclosure>
+      <itunes:title>En liten førjulstelefon</itunes:title>
+      <itunes:summary>Vi klarer ikke helt å vente til etter jul, så her kommer en liten julehilsen fra oss i «Sentralbordet på NRK». Vegard klarer ikke å holde fingrene unna pianoet og Ronny Brede Aase prøver å få kjøpt et hotell.&#xA;Vi er tilbake igjen 7. januar 2027.&#xA;</itunes:summary>
+      <itunes:duration>493</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/okFMCOFmR-WFNLAbmqHa5wjBwbvQmcjaQftnJgTlsNRA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Fire venner og en telefon på telttur</title>
       <link>https://radio.nrk.no/podkast/sentralbordet/l_27641633-8d55-4012-bbe8-518d7a193be3</link>

@@ -6,7 +6,7 @@
     <description>Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Baksnakk</title>
       <link>https://radio.nrk.no/podkast/baksnakk</link>
     </image>
+    <item>
+      <title>Filmkveld: Vi ser Love Actually sammen </title>
+      <link>https://radio.nrk.no/podkast/baksnakk/l_39acd6f2-63d9-4734-bdcb-bc790bc55fc4</link>
+      <description>Bli med og se Love Actually sammen med Baksnakk!&#xA;&#xA;Send oss spørsmål i appen NRK Radio! :)</description>
+      <guid isPermaLink="false">l_39acd6f2-63d9-4734-bdcb-bc790bc55fc4</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/39acd6f2-63d9-4734-bdcb-bc790bc55fc4_118dfc93-3a95-4728-8422-5757d3957a53_ID192MP3.mp3" type="audio/mpeg" length="182252780"></enclosure>
+      <itunes:title>Filmkveld: Vi ser Love Actually sammen </itunes:title>
+      <itunes:summary>Bli med og se Love Actually sammen med Baksnakk!&#xA;&#xA;Send oss spørsmål i appen NRK Radio! :)</itunes:summary>
+      <itunes:duration>7593</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Lekevenn, deprimert kjæreste og «I år au»-lekene</title>
       <link>https://radio.nrk.no/podkast/baksnakk/l_1abf2671-02b5-4308-9cf6-70c092f2aa8a</link>

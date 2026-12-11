@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:03:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>Markus intervjuer Nadia Hasnaoui</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_e837b2bc-1cff-475e-9b0f-f1968566bc85</link>
+      <description>Quizmasvang ruller videre </description>
+      <guid isPermaLink="false">l_e837b2bc-1cff-475e-9b0f-f1968566bc85</guid>
+      <pubDate>Fri, 11 Dec 2026 14:03:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/e837b2bc-1cff-475e-9b0f-f1968566bc85_2e832853-dcd7-42ee-b30d-00d35429b1b8_ID192MP3.mp3" type="audio/mpeg" length="74924396"></enclosure>
+      <itunes:title>Markus intervjuer Nadia Hasnaoui</itunes:title>
+      <itunes:summary>Quizmasvang ruller videre </itunes:summary>
+      <itunes:duration>3121</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>To skitne julenisser </title>
       <link>https://radio.nrk.no/podkast/siesta/l_c3dca594-947e-4770-8ac7-0f84087c82bf</link>

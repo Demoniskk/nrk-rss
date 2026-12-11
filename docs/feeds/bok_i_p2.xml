@@ -6,7 +6,7 @@
     <description>Møt aktuelle forfattere, hør dem fortelle om den nye boken sin, forfatterskapet og hvordan bøkene blir til. Ny episode hver fredag!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/bok_i_p2.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Åpen bok</title>
       <link>https://radio.nrk.no/podkast/bok_i_p2</link>
     </image>
+    <item>
+      <title>Sigbjørn Skåden-Planterhaug er hjemme</title>
+      <link>https://radio.nrk.no/podkast/bok_i_p2/l_8b43c1d4-0c07-41a6-8de9-b9b98bf40abc</link>
+      <description>Forfatter Sigbjørn Skåden er aktuell med romanen Láŋtdievvá / Planterhaug som han i høst fikk både Nordisk Råds litteraturpris og Blixprisen for. Sigbjørn forteller om sin egen oppvekst på &#34;Planterhaug&#34;, om hvordan han har brukt samisk mystikk, humor og folklore i boka og hvorfor han valgte å skrive denne boka med moren i tankene.</description>
+      <guid isPermaLink="false">l_8b43c1d4-0c07-41a6-8de9-b9b98bf40abc</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/bok_i_p2/8b43c1d4-0c07-41a6-8de9-b9b98bf40abc_3256366c-f98a-4fa3-bb46-0175073e9422_ID192MP3.mp3" type="audio/mpeg" length="81971756"></enclosure>
+      <itunes:title>Sigbjørn Skåden-Planterhaug er hjemme</itunes:title>
+      <itunes:summary>Forfatter Sigbjørn Skåden er aktuell med romanen Láŋtdievvá / Planterhaug som han i høst fikk både Nordisk Råds litteraturpris og Blixprisen for. Sigbjørn forteller om sin egen oppvekst på &#34;Planterhaug&#34;, om hvordan han har brukt samisk mystikk, humor og folklore i boka og hvorfor han valgte å skrive denne boka med moren i tankene.</itunes:summary>
+      <itunes:duration>3415</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/kytnsrn4N_V4jqUoYtAalAkZOmof-iQ58jVLFrUDDi2w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Pedro Carmona-Alvarez- Den siste valsen</title>
       <link>https://radio.nrk.no/podkast/bok_i_p2/l_f596f6b5-06ac-4339-8b94-4e29c965a795</link>

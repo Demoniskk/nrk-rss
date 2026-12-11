@@ -6,7 +6,7 @@
     <description>Pål Plassen utforskar trua, livssynet og verdiane vi navigerer etter i samfunnet.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 05:06:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:07:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kompass.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Kompass</title>
       <link>https://radio.nrk.no/podkast/kompass</link>
     </image>
+    <item>
+      <title>Mitt spesielle 2026: Brede Hangeland</title>
+      <link>https://radio.nrk.no/podkast/kompass/l_8892c936-05eb-4d3f-b510-32d971a3d3ca</link>
+      <description>Hvordan var det å være inni VM-boblen? Og røpet spilleransvarlig Brede Hangeland for mye fra garderoben da han skrev bok? </description>
+      <guid isPermaLink="false">l_8892c936-05eb-4d3f-b510-32d971a3d3ca</guid>
+      <pubDate>Mon, 07 Dec 2026 06:07:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/8892c936-05eb-4d3f-b510-32d971a3d3ca_d41ce5b8-74af-4fd5-a05e-8b7f5d27c127_ID192MP3.mp3" type="audio/mpeg" length="40018220"></enclosure>
+      <itunes:title>Mitt spesielle 2026: Brede Hangeland</itunes:title>
+      <itunes:summary>Hvordan var det å være inni VM-boblen? Og røpet spilleransvarlig Brede Hangeland for mye fra garderoben da han skrev bok? </itunes:summary>
+      <itunes:duration>1667</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/FyFEWlVk9YtafeEvuh0wUAT60qIY-kNNfdZBILXbROLw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Mitt spesielle 2026: Marthe Kristine Paulsen</title>
+      <link>https://radio.nrk.no/podkast/kompass/l_25e92ca4-5bb3-4227-96ed-e681da390c62</link>
+      <description>&#34;Det er ikke din skyld!&#34; Ordene fra kong Harald skulle bety alt for Marthe Kristine Paulsen. Også i voksen alder. Hvorfor ble kongens trøst så viktig?</description>
+      <guid isPermaLink="false">l_25e92ca4-5bb3-4227-96ed-e681da390c62</guid>
+      <pubDate>Sun, 06 Dec 2026 06:09:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/25e92ca4-5bb3-4227-96ed-e681da390c62_f5676461-e3a1-40bc-8486-71a562fefecc_ID192MP3.mp3" type="audio/mpeg" length="28359980"></enclosure>
+      <itunes:title>Mitt spesielle 2026: Marthe Kristine Paulsen</itunes:title>
+      <itunes:summary>&#34;Det er ikke din skyld!&#34; Ordene fra kong Harald skulle bety alt for Marthe Kristine Paulsen. Også i voksen alder. Hvorfor ble kongens trøst så viktig?</itunes:summary>
+      <itunes:duration>1181</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/7Mx77Pd7GpNZTp9xTzmGUwcOtuBz0jdcfs73b3nbC5CQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Mitt indre kompass: Samuel Massie</title>
       <link>https://radio.nrk.no/podkast/kompass/l_07790206-7c5e-4224-84ee-a42ca157e1df</link>

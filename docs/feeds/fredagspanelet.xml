@@ -6,7 +6,7 @@
     <description>Vi oppsummerer kulturuka hver fredag, med faste, friske og freidige paneldeltakere.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/fredagspanelet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Fredagspanelet</title>
       <link>https://radio.nrk.no/podkast/fredagspanelet</link>
     </image>
+    <item>
+      <title>Nynorsk, musikk og upassende klesvalg</title>
+      <link>https://radio.nrk.no/podkast/fredagspanelet/l_7bcdcef2-ea41-481d-94ea-8e7bef315662</link>
+      <description>Trenger nynorsk å bli grunnlovsfesta? Er gammel musikk bedre enn ny musikk? : Ville du stilt opp i dongeri sammen med kongen?&#xA;&#xA;</description>
+      <guid isPermaLink="false">l_7bcdcef2-ea41-481d-94ea-8e7bef315662</guid>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/fredagspanelet/7bcdcef2-ea41-481d-94ea-8e7bef315662_3639474a-483c-4b06-8273-28725ee41f81_ID192MP3.mp3" type="audio/mpeg" length="16594604"></enclosure>
+      <itunes:title>Nynorsk, musikk og upassende klesvalg</itunes:title>
+      <itunes:summary>Trenger nynorsk å bli grunnlovsfesta? Er gammel musikk bedre enn ny musikk? : Ville du stilt opp i dongeri sammen med kongen?&#xA;&#xA;</itunes:summary>
+      <itunes:duration>691</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Nobel-komitéen,  strømmetall og årets nyord</title>
       <link>https://radio.nrk.no/podkast/fredagspanelet/l_f94f307b-1bd0-4338-b60f-f30d8af2ecd3</link>

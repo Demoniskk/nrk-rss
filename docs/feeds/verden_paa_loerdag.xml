@@ -6,7 +6,7 @@
     <description>Bli med ut i verden. Hør historiene og få forklaringene fra Norges største utenriksredaksjon.&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/verden_paa_loerdag.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Urix</title>
       <link>https://radio.nrk.no/podkast/verden_paa_loerdag</link>
     </image>
+    <item>
+      <title>Nobels fredspris - og hva så?</title>
+      <link>https://radio.nrk.no/podkast/verden_paa_loerdag/l_9d134aad-8f5d-4eec-b973-25ebca7b2616</link>
+      <description>Verdens mest prestisjetunge pris, blir det sagt. Men hvordan går det egentlig med fredsprisvinnerne og kampsakene deres etterpå?</description>
+      <guid isPermaLink="false">l_9d134aad-8f5d-4eec-b973-25ebca7b2616</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/verden_paa_loerdag/9d134aad-8f5d-4eec-b973-25ebca7b2616_97140014-0042-4b53-a8b7-6d0c40763543_ID192MP3.mp3" type="audio/mpeg" length="32073452"></enclosure>
+      <itunes:title>Nobels fredspris - og hva så?</itunes:title>
+      <itunes:summary>Verdens mest prestisjetunge pris, blir det sagt. Men hvordan går det egentlig med fredsprisvinnerne og kampsakene deres etterpå?</itunes:summary>
+      <itunes:duration>1336</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/lN-BOnFvJO01GP2axBilPArZILxo6IiEIv5RpzPMqr9A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Hvem overtar verdens mest umulige jobb?</title>
       <link>https://radio.nrk.no/podkast/verden_paa_loerdag/l_ad1f1a5c-667b-41b5-9d73-e270efbe42e2</link>

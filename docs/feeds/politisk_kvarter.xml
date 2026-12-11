@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>En halv million for å returnere til Syria? </title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_e246f743-b521-4d96-9eb3-ae76554adf19</link>
+      <description>Danmark og Sverige har rause støtteordninger for syrere som frivillig vender hjem. Altfor rause, ifølge Frp, som vil kaste syrere ut av landet enten de vil eller ei.  </description>
+      <guid isPermaLink="false">l_e246f743-b521-4d96-9eb3-ae76554adf19</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/e246f743-b521-4d96-9eb3-ae76554adf19_818edb2a-ffb5-40f2-bf5e-74a7453f6f77_ID192MP3.mp3" type="audio/mpeg" length="21860972"></enclosure>
+      <itunes:title>En halv million for å returnere til Syria? </itunes:title>
+      <itunes:summary>Danmark og Sverige har rause støtteordninger for syrere som frivillig vender hjem. Altfor rause, ifølge Frp, som vil kaste syrere ut av landet enten de vil eller ei.  </itunes:summary>
+      <itunes:duration>910</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/LoeJGBWbsQPK-6fN2NOlxQJE8H_8uGzcbfL_uWYBc5DQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Nobelkomiteens selvskading?</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_160b7d9a-6f09-4e01-93ae-e7e27128b5f4</link>

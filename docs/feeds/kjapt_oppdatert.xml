@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Brann i Trondheim Spektrum: Hørte ikke brannalarmen</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_5dc00733-3271-47fe-9bb2-c22ca25a5347</link>
+      <description>Og Benjamin Netanyahu er ferdig som statsminister i Israel.</description>
+      <guid isPermaLink="false">l_5dc00733-3271-47fe-9bb2-c22ca25a5347</guid>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/5dc00733-3271-47fe-9bb2-c22ca25a5347_e7c5bc1f-44c8-4beb-8a49-41d38773d969_ID192MP3.mp3" type="audio/mpeg" length="10362860"></enclosure>
+      <itunes:title>Brann i Trondheim Spektrum: Hørte ikke brannalarmen</itunes:title>
+      <itunes:summary>Og Benjamin Netanyahu er ferdig som statsminister i Israel.</itunes:summary>
+      <itunes:duration>431</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/BZQ3l9f1Po2kLff0X1OiwAkaBnL-4H8dx_ZcUXMxnSpQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Kan være over for Benjamin Netanyahu</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_835de0b4-a685-45b2-8fad-1a076eb87370</link>

@@ -6,7 +6,7 @@
     <description>Absolutt alt du kan undre deg over om språk! Jesper Nondal spør, ekspertene svarer. Send dine spørsmål og tilbakemeldinger i appen eller til snakk@nrk.no.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/spraakteigen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Språksnakk</title>
       <link>https://radio.nrk.no/podkast/spraakteigen</link>
     </image>
+    <item>
+      <title>Kæm feis - sier mye om norsk språk</title>
+      <link>https://radio.nrk.no/podkast/spraakteigen/l_d65c8c8f-c0e4-400e-86a9-5a446fb402c4</link>
+      <description>Genus, gradbøying, sikkert. Det er mange nyanser i språket. Og vi skal tenke høyt om koffert og tospråklighet.</description>
+      <guid isPermaLink="false">l_d65c8c8f-c0e4-400e-86a9-5a446fb402c4</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/spraakteigen/d65c8c8f-c0e4-400e-86a9-5a446fb402c4_4c3ee7cd-dfff-406c-84da-4b61f2c85ea5_ID192MP3.mp3" type="audio/mpeg" length="82463084"></enclosure>
+      <itunes:title>Kæm feis - sier mye om norsk språk</itunes:title>
+      <itunes:summary>Genus, gradbøying, sikkert. Det er mange nyanser i språket. Og vi skal tenke høyt om koffert og tospråklighet.</itunes:summary>
+      <itunes:duration>3435</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/2TvOfsrDcr5auT3M1LgFigvBNIkGwBHcYHL4J_JYW50Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Nåtida i fortida er framtida</title>
       <link>https://radio.nrk.no/podkast/spraakteigen/l_5f8f6a11-6531-4f26-a304-7b1976466cff</link>

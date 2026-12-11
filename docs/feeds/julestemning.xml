@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Dorullnissedommen</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_1480eee9-1b5d-4ab4-a03c-1ff3ca9619e5</link>
+      <description>Mikrobiolog Kaja er klar med bakterieprøvene fra Live og Ronnys dorullnisser, og fredagsjulecocktailen er «skumnisse sour».</description>
+      <guid isPermaLink="false">l_1480eee9-1b5d-4ab4-a03c-1ff3ca9619e5</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/1480eee9-1b5d-4ab4-a03c-1ff3ca9619e5_9dc1aa84-3ec2-4a77-b34a-a488396a5de9_ID192MP3.mp3" type="audio/mpeg" length="50042348"></enclosure>
+      <itunes:title>Dorullnissedommen</itunes:title>
+      <itunes:summary>Mikrobiolog Kaja er klar med bakterieprøvene fra Live og Ronnys dorullnisser, og fredagsjulecocktailen er «skumnisse sour».</itunes:summary>
+      <itunes:duration>2085</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/wzdUP04VuN0_XGvGKai8ygQqwBrNsfuO7VMKPC7tBG8g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Gratulerer med dagen, Live!</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_bbfe6a93-3d29-4919-ba6f-e8ffb7fc6a9c</link>

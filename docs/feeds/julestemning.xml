@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Litt av ett år</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_c203fb83-74cc-4785-b898-c13e5be801b1</link>
+      <description>Live og Ronny oppsummerer 2026, og lytterne har sendt inn sine høydepunkter fra året som snart er over. </description>
+      <guid isPermaLink="false">l_c203fb83-74cc-4785-b898-c13e5be801b1</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/c203fb83-74cc-4785-b898-c13e5be801b1_0600b01b-3226-4f7e-80a2-d350873990c7_ID192MP3.mp3" type="audio/mpeg" length="52449452"></enclosure>
+      <itunes:title>Litt av ett år</itunes:title>
+      <itunes:summary>Live og Ronny oppsummerer 2026, og lytterne har sendt inn sine høydepunkter fra året som snart er over. </itunes:summary>
+      <itunes:duration>2185</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/OEZ1jsRyJ-K3reIxlfk4eAtl4dvJgL2IZ7WZyWIznYeQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Dorullnissedommen</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_1480eee9-1b5d-4ab4-a03c-1ff3ca9619e5</link>

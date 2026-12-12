@@ -6,7 +6,7 @@
     <description>Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 14:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:55:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lørdagsrådet</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet</link>
     </image>
+    <item>
+      <title>Mia Hundvin / Henrik Fladseth / Kristin Jess Rodin</title>
+      <link>https://radio.nrk.no/podkast/loerdagsraadet/l_914cf70f-1dfe-46c0-9889-dd19a70e786f</link>
+      <description>TILBAKEMELDING: Blir USA hjemme? / PROBLEMER: Kan ikke folk bare svare på meldinger? / Mmmmmm / Ble skånet, men nå vet jeg / Drømmemannen eller drømmen om noe mer? / Bli boende alene eller flytte i kollektiv? / Et hårsårt problem / 2000-tallet &lt;3 / Råd mot prokrastinering / Hva er sovereglene på toget?</description>
+      <guid isPermaLink="false">l_914cf70f-1dfe-46c0-9889-dd19a70e786f</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/914cf70f-1dfe-46c0-9889-dd19a70e786f_2d819886-12b1-4360-ad88-44f92f55bb63_ID192MP3.mp3" type="audio/mpeg" length="198590444"></enclosure>
+      <itunes:title>Mia Hundvin / Henrik Fladseth / Kristin Jess Rodin</itunes:title>
+      <itunes:summary>TILBAKEMELDING: Blir USA hjemme? / PROBLEMER: Kan ikke folk bare svare på meldinger? / Mmmmmm / Ble skånet, men nå vet jeg / Drømmemannen eller drømmen om noe mer? / Bli boende alene eller flytte i kollektiv? / Et hårsårt problem / 2000-tallet &lt;3 / Råd mot prokrastinering / Hva er sovereglene på toget?</itunes:summary>
+      <itunes:duration>8274</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/0DRXNF40Phb_eQc0o2iHLw3-VpAd_3BidOSyEt84HZEQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Kollektiv vs. kjæreste</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet/l_766b43c5-859f-40f2-83c4-d28c4cde861a</link>

@@ -6,7 +6,7 @@
     <description>Svensken Åsa Linderborg, dansken Hassan Preisler og norsken Hilde Sandvik gir deg pan-skandinavisk familieterapi hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/norsken_svensken_og_dansken.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Norsken, svensken og dansken</title>
       <link>https://radio.nrk.no/podkast/norsken_svensken_og_dansken</link>
     </image>
+    <item>
+      <title>Aktivistenes uke</title>
+      <link>https://radio.nrk.no/podkast/norsken_svensken_og_dansken/l_7f216a50-40f9-4c40-9c25-1a7bacff0bf3</link>
+      <description>Iskanten vant politisk seier i Norge, generasjon Z aksjonerer mot våpenfabrikk, og svensk forsker og aktivist ble kastet ut av Frankrike.</description>
+      <guid isPermaLink="false">l_7f216a50-40f9-4c40-9c25-1a7bacff0bf3</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/norsken_svensken_og_dansken/7f216a50-40f9-4c40-9c25-1a7bacff0bf3_208ff139-8727-4ced-8f69-053ca921dfb1_ID192MP3.mp3" type="audio/mpeg" length="82162988"></enclosure>
+      <itunes:title>Aktivistenes uke</itunes:title>
+      <itunes:summary>Iskanten vant politisk seier i Norge, generasjon Z aksjonerer mot våpenfabrikk, og svensk forsker og aktivist ble kastet ut av Frankrike.</itunes:summary>
+      <itunes:duration>3423</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Høyre om!</title>
       <link>https://radio.nrk.no/podkast/norsken_svensken_og_dansken/l_0f1ff8e2-6228-4484-a31d-c5297bf2ea17</link>

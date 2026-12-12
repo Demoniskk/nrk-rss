@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T19:41:55Z",
-  "latest_episode": "2026-12-11T18:00:00Z",
+  "generated_at": "2026-12-12T18:20:54Z",
+  "latest_episode": "2026-12-12T14:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 236,
-  "episode_count": 60645,
+  "episode_count": 60649,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -880,10 +880,10 @@
       "description": "Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w",
-      "episode_count": 146,
+      "episode_count": 147,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml",
       "nrk_url": "https://radio.nrk.no/podkast/julestemning",
-      "latest_episode": "2026-12-11T05:00:00Z"
+      "latest_episode": "2026-12-12T05:00:00Z"
     },
     {
       "id": "juntafil",
@@ -1287,10 +1287,10 @@
       "description": "Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/sMxLsuFaNFBBmKJXuT2L6g6EwwmgKMvBujBOVc4N01pw",
-      "episode_count": 979,
+      "episode_count": 980,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml",
       "nrk_url": "https://radio.nrk.no/podkast/loerdagsraadet",
-      "latest_episode": "2026-12-11T14:45:00Z"
+      "latest_episode": "2026-12-12T11:55:00Z"
     },
     {
       "id": "manin_ja_danin",
@@ -1595,10 +1595,10 @@
       "description": "Svensken Åsa Linderborg, dansken Hassan Preisler og norsken Hilde Sandvik gir deg pan-skandinavisk familieterapi hver lørdag.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ",
-      "episode_count": 299,
+      "episode_count": 300,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/norsken_svensken_og_dansken.xml",
       "nrk_url": "https://radio.nrk.no/podkast/norsken_svensken_og_dansken",
-      "latest_episode": "2026-12-05T05:00:00Z"
+      "latest_episode": "2026-12-12T05:00:00Z"
     },
     {
       "id": "nrkscenen",
@@ -2409,10 +2409,10 @@
       "description": "Ukeslutt er nyhetsavdelingens lørdagsmagasin. Her får du et skråblikk på nyhetsuka, med friske reportasjer og aktuelle gjester.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/fbHyXQ8TzLXZCa9Ja-wCrwd8DGCnk4s5k2j_s6Ky-VoQ",
-      "episode_count": 764,
+      "episode_count": 765,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/ukeslutt.xml",
       "nrk_url": "https://radio.nrk.no/podkast/ukeslutt",
-      "latest_episode": "2026-12-05T13:00:00Z"
+      "latest_episode": "2026-12-12T14:00:00Z"
     },
     {
       "id": "ukjent",

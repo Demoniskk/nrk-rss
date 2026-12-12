@@ -6,7 +6,7 @@
     <description>Ukeslutt er nyhetsavdelingens lørdagsmagasin. Her får du et skråblikk på nyhetsuka, med friske reportasjer og aktuelle gjester.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ukeslutt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ukeslutt</title>
       <link>https://radio.nrk.no/podkast/ukeslutt</link>
     </image>
+    <item>
+      <title>Vedum i denim</title>
+      <link>https://radio.nrk.no/podkast/ukeslutt/l_dfe9bfd4-7815-410b-a4dc-8b4b62070b44</link>
+      <description>Ble jakken til Senterpartilederen større enn budsjettet?</description>
+      <guid isPermaLink="false">l_dfe9bfd4-7815-410b-a4dc-8b4b62070b44</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ukeslutt/dfe9bfd4-7815-410b-a4dc-8b4b62070b44_b183f98f-efbd-4cab-9db8-d1a1fd3bb61f_ID192MP3.mp3" type="audio/mpeg" length="104270444"></enclosure>
+      <itunes:title>Vedum i denim</itunes:title>
+      <itunes:summary>Ble jakken til Senterpartilederen større enn budsjettet?</itunes:summary>
+      <itunes:duration>4344</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Du8RBBR8YR190qNh8sxIFQ9U1noAOf6ng7e3uvsGIJwQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Hedda Foss Fives offentlige oppgjør</title>
       <link>https://radio.nrk.no/podkast/ukeslutt/l_06fb84c5-1382-4292-bfd9-5983341f6796</link>

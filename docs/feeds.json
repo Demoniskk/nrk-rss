@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T18:20:54Z",
-  "latest_episode": "2026-12-12T14:00:00Z",
+  "generated_at": "2026-12-13T17:52:33Z",
+  "latest_episode": "2026-12-13T05:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 236,
-  "episode_count": 60649,
+  "episode_count": 60651,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -880,10 +880,10 @@
       "description": "Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w",
-      "episode_count": 147,
+      "episode_count": 148,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml",
       "nrk_url": "https://radio.nrk.no/podkast/julestemning",
-      "latest_episode": "2026-12-12T05:00:00Z"
+      "latest_episode": "2026-12-13T05:00:00Z"
     },
     {
       "id": "juntafil",
@@ -2464,10 +2464,10 @@
       "description": "Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/i6WpRMdSUR8U5mKLWBcDAAGgUEsgdUJWSTNFpFaD-XUg",
-      "episode_count": 127,
+      "episode_count": 128,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml",
       "nrk_url": "https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet",
-      "latest_episode": "2026-12-10T05:00:00Z"
+      "latest_episode": "2026-12-13T05:00:00Z"
     },
     {
       "id": "valg",

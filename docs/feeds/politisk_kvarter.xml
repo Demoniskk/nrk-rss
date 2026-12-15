@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Forbode å flytte til Fredrikstad!</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_33005a7e-bfd7-4e91-b42e-9d11279896ea</link>
+      <description>Regjeringa har bestemt seg: Vil nekte flyktningar å flytte dit dei vil.</description>
+      <guid isPermaLink="false">l_33005a7e-bfd7-4e91-b42e-9d11279896ea</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/33005a7e-bfd7-4e91-b42e-9d11279896ea_9b08939f-fdf5-4eb5-a3ee-fe52e8164a7f_ID192MP3.mp3" type="audio/mpeg" length="21735404"></enclosure>
+      <itunes:title>Forbode å flytte til Fredrikstad!</itunes:title>
+      <itunes:summary>Regjeringa har bestemt seg: Vil nekte flyktningar å flytte dit dei vil.</itunes:summary>
+      <itunes:duration>905</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/nKv0YT49HCGDwimHD-ilYgay4pmYTlAYhgCUulvZ3CsA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Strømstøtte til bedrifter?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_51862aaa-0646-4a02-9ae8-1f296bf6ee55</link>
+      <description>Regjeringen varsler høye strømpriser. Nettleia skal gå i taket.&#xA;Bør bedriftene også få strømstøtte av staten?</description>
+      <guid isPermaLink="false">l_51862aaa-0646-4a02-9ae8-1f296bf6ee55</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/51862aaa-0646-4a02-9ae8-1f296bf6ee55_84fa3a16-aa23-43e6-8fc1-5fbf417ac8d4_ID192MP3.mp3" type="audio/mpeg" length="21826412"></enclosure>
+      <itunes:title>Strømstøtte til bedrifter?</itunes:title>
+      <itunes:summary>Regjeringen varsler høye strømpriser. Nettleia skal gå i taket.&#xA;Bør bedriftene også få strømstøtte av staten?</itunes:summary>
+      <itunes:duration>909</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/uBfCe4ThOhVsGYvZeejN0gFtElQSEWV2Q7A8AYoV0sEg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>En halv million for å returnere til Syria? </title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_e246f743-b521-4d96-9eb3-ae76554adf19</link>

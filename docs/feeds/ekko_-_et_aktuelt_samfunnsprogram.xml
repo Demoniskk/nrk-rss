@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Kostbare meninger</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_236d5221-69b0-4152-989a-865f2c00a5e4</link>
+      <description>Du tror du kan mene hva du vil. Men prisen for å mene noe upopulært kan koste deg venner, familie og fellesskapet i lunsjen.</description>
+      <guid isPermaLink="false">l_236d5221-69b0-4152-989a-865f2c00a5e4</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/236d5221-69b0-4152-989a-865f2c00a5e4_328446ee-b9f5-4588-aa85-0badb6995c10_ID192MP3.mp3" type="audio/mpeg" length="37205036"></enclosure>
+      <itunes:title>Kostbare meninger</itunes:title>
+      <itunes:summary>Du tror du kan mene hva du vil. Men prisen for å mene noe upopulært kan koste deg venner, familie og fellesskapet i lunsjen.</itunes:summary>
+      <itunes:duration>1550</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/paS6OysfOPclkSGhbuuFywD_CxKHiBsV1m04JlUnusjQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Iskanten sett fra naturen</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_7a59f807-b926-433f-829d-19e47e6f86f3</link>
+      <description>Iskanten skal vernes lenger sør. Dette har utløst protester, men hva innebærer det sett fra naturen selv?</description>
+      <guid isPermaLink="false">l_7a59f807-b926-433f-829d-19e47e6f86f3</guid>
+      <pubDate>Mon, 14 Dec 2026 13:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7a59f807-b926-433f-829d-19e47e6f86f3_373ae996-faad-48d7-818c-0fb63eb33e09_ID192MP3.mp3" type="audio/mpeg" length="32849900"></enclosure>
+      <itunes:title>Iskanten sett fra naturen</itunes:title>
+      <itunes:summary>Iskanten skal vernes lenger sør. Dette har utløst protester, men hva innebærer det sett fra naturen selv?</itunes:summary>
+      <itunes:duration>1368</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/1AhCrwpHTQC-BX-iUyYT5wVv1qxRIVIxqLdgKAHbkOlA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Trumps USA: Raknar det no?</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_7fbf317b-531e-4a3c-8d18-088355a206dc</link>

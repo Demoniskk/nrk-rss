@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Vismannen - Helga Samset</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_4a9b93dc-089c-4eda-b236-83a87500933f</link>
+      <description>Legg ut på vandring. Dra ut i verden, sier Helga samset til oss i denne andakten. Men hvorfor sier hun det?</description>
+      <guid isPermaLink="false">l_4a9b93dc-089c-4eda-b236-83a87500933f</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/4a9b93dc-089c-4eda-b236-83a87500933f_20197938-9f72-467a-b567-d94e4c688b99_ID192MP3.mp3" type="audio/mpeg" length="5133356"></enclosure>
+      <itunes:title>Vismannen - Helga Samset</itunes:title>
+      <itunes:summary>Legg ut på vandring. Dra ut i verden, sier Helga samset til oss i denne andakten. Men hvorfor sier hun det?</itunes:summary>
+      <itunes:duration>213</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YYx8YuyEMJcGUGtomrKjRw7nG0wlGWtcJU5-0TdlsSxQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Framtidsdrøm - Helga Samset</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_8bad588b-c1a8-4f79-a49c-d814287298cd</link>
+      <description>Drømmer ble tillagt stor vekt i tidligere tider. De fikk store følger for to bibelske personer som begge het Josef.</description>
+      <guid isPermaLink="false">l_8bad588b-c1a8-4f79-a49c-d814287298cd</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/8bad588b-c1a8-4f79-a49c-d814287298cd_5f612438-fc04-4ebe-b83a-ff91949d9f47_ID192MP3.mp3" type="audio/mpeg" length="5599340"></enclosure>
+      <itunes:title>Framtidsdrøm - Helga Samset</itunes:title>
+      <itunes:summary>Drømmer ble tillagt stor vekt i tidligere tider. De fikk store følger for to bibelske personer som begge het Josef.</itunes:summary>
+      <itunes:duration>233</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YYx8YuyEMJcGUGtomrKjRw7nG0wlGWtcJU5-0TdlsSxQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Tenn lys - Ole K. Bonden</title>
       <link>https://radio.nrk.no/podkast/andakten/l_d18fe29a-4bef-4576-b1cd-99cf8b7f2325</link>

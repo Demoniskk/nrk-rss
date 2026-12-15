@@ -6,7 +6,7 @@
     <description>Du husker ikke dager, men øyeblikk – gode og vonde. Og noen øyeblikk forandrer livet for alltid.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/yeblikket.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Øyeblikket</title>
       <link>https://radio.nrk.no/podkast/yeblikket</link>
     </image>
+    <item>
+      <title>Redningshelikopteret styrter</title>
+      <link>https://radio.nrk.no/podkast/yeblikket/l_612abac4-b3c9-4a87-b9af-265ee8ca84e4</link>
+      <description>Nordsjøen er mørk og iskald, og bølgene er fire meter høye. Espen må bruke alt han har lært for å redde seg selv og kollegene.</description>
+      <guid isPermaLink="false">l_612abac4-b3c9-4a87-b9af-265ee8ca84e4</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/yeblikket/612abac4-b3c9-4a87-b9af-265ee8ca84e4_a45e636a-c06d-4575-a1c7-42dbf687aa86_ID192MP3.mp3" type="audio/mpeg" length="39399020"></enclosure>
+      <itunes:title>Redningshelikopteret styrter</itunes:title>
+      <itunes:summary>Nordsjøen er mørk og iskald, og bølgene er fire meter høye. Espen må bruke alt han har lært for å redde seg selv og kollegene.</itunes:summary>
+      <itunes:duration>1641</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/0TfxqIw8O3vdyYIbp2xRQgmXdYBiDn3taiOCC7R4DrdA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Hodet i posen</title>
       <link>https://radio.nrk.no/podkast/yeblikket/l_28d301b9-d25f-4a96-80da-61777c5b7e9f</link>

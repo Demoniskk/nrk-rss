@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Tenker på deg - med Stein Midtlund</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_f532bb8f-e6df-4707-86fb-d9ec542ae8e8</link>
+      <description>- Telefonlisten min er full av vennskap som er satt på pause, forteller Stein Midtlund.</description>
+      <guid isPermaLink="false">l_f532bb8f-e6df-4707-86fb-d9ec542ae8e8</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/f532bb8f-e6df-4707-86fb-d9ec542ae8e8_f82c7e03-05c8-49da-86a2-7dffe389059a_ID192MP3.mp3" type="audio/mpeg" length="3615020"></enclosure>
+      <itunes:title>Tenker på deg - med Stein Midtlund</itunes:title>
+      <itunes:summary>- Telefonlisten min er full av vennskap som er satt på pause, forteller Stein Midtlund.</itunes:summary>
+      <itunes:duration>150</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/74a4XqBpVhSi6YNfmerwTQ_TxQQRyfHaeKsLITEBrEvg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Spor - med Lena Lindahl</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_96baaed7-4bde-4e6e-8b44-4137bca25b63</link>

@@ -6,7 +6,7 @@
     <description>Hverdagen er full av ting å bli glad av, det gjelder bare å legge merke til dem. Hver mandag i 52 uker presenterer vi en ny kilde til begeistring.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kilder_til_begeistring.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kilder til begeistring</title>
       <link>https://radio.nrk.no/podkast/kilder_til_begeistring</link>
     </image>
+    <item>
+      <title>Nys</title>
+      <link>https://radio.nrk.no/podkast/kilder_til_begeistring/l_7f332110-1227-4c3e-b828-e8668dee7275</link>
+      <description>Du kan merke at et nys har meldt sin uspesifiserte ankomst.</description>
+      <guid isPermaLink="false">l_7f332110-1227-4c3e-b828-e8668dee7275</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kilder_til_begeistring/7f332110-1227-4c3e-b828-e8668dee7275_80f23b3a-5e54-4907-9b0a-f9abf055bc7e_ID192MP3.mp3" type="audio/mpeg" length="2659436"></enclosure>
+      <itunes:title>Nys</itunes:title>
+      <itunes:summary>Du kan merke at et nys har meldt sin uspesifiserte ankomst.</itunes:summary>
+      <itunes:duration>110</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/k7rCuocAa718yao3_Ce6TwAqga_GQ9te4yxLjJF-9QSA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Flymat</title>
       <link>https://radio.nrk.no/podkast/kilder_til_begeistring/l_1006a137-fbbd-493b-ab25-76a64bef8770</link>

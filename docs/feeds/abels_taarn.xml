@@ -6,7 +6,7 @@
     <description>Forum for funfacts, hard forskning og bedrevitenskap </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Abels tårn</title>
       <link>https://radio.nrk.no/podkast/abels_taarn</link>
     </image>
+    <item>
+      <title>Stoler du på roboter?</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_45a38732-7fb1-4390-8628-3bee02604040</link>
+      <description>Ja skremmende mye, i følge ny forskning. Dessuten, urinlukt kan redde deg. Og vi vet nå hva forskere oftest spør KI om</description>
+      <guid isPermaLink="false">l_45a38732-7fb1-4390-8628-3bee02604040</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3" type="audio/mpeg" length="40053932"></enclosure>
+      <itunes:title>Stoler du på roboter?</itunes:title>
+      <itunes:summary>Ja skremmende mye, i følge ny forskning. Dessuten, urinlukt kan redde deg. Og vi vet nå hva forskere oftest spør KI om</itunes:summary>
+      <itunes:duration>1668</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Kan du tenke deg frisk?</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_0462f102-1cbd-473b-8181-0c07f7a5b22d</link>

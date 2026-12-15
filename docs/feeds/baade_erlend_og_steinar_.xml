@@ -6,7 +6,7 @@
     <description>En tenketank for folk med lav intelligens.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baade_erlend_og_steinar_.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Både Erlend og Steinar </title>
       <link>https://radio.nrk.no/podkast/baade_erlend_og_steinar_</link>
     </image>
+    <item>
+      <title>En flytende tenketank</title>
+      <link>https://radio.nrk.no/podkast/baade_erlend_og_steinar_/l_9b4f52f1-e154-44b2-bbca-2ec285167728</link>
+      <description>Steinar har blitt flørtet med, og Erlend har blitt observert på IKEA. Og hvordan ville verden sett ut hvis alle hadde en vara?</description>
+      <guid isPermaLink="false">l_9b4f52f1-e154-44b2-bbca-2ec285167728</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baade_erlend_og_steinar_/9b4f52f1-e154-44b2-bbca-2ec285167728_8002ec2e-1d27-4bf6-b569-1a9496145c33_ID192MP3.mp3" type="audio/mpeg" length="86401772"></enclosure>
+      <itunes:title>En flytende tenketank</itunes:title>
+      <itunes:summary>Steinar har blitt flørtet med, og Erlend har blitt observert på IKEA. Og hvordan ville verden sett ut hvis alle hadde en vara?</itunes:summary>
+      <itunes:duration>3600</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/3WxYncwSqVxuY0BpYXabVg5x2SPyAoBqor20gUhn3UEA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Historiens største selvmord </title>
       <link>https://radio.nrk.no/podkast/baade_erlend_og_steinar_/l_38851db9-9263-49bd-950b-3afa173b57b0</link>

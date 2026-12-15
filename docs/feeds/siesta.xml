@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 13:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>Jakten på julefingeren - finale</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_ee0e0171-3247-4cbc-8332-a55dc52a6b77</link>
+      <description>Anna er forbanna over folk som tar bilde av TVen, Markus &#34;hjalp&#34; en fyr på gata og vi får endelig svar på hvor julefinger kommer fra.</description>
+      <guid isPermaLink="false">l_ee0e0171-3247-4cbc-8332-a55dc52a6b77</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/ee0e0171-3247-4cbc-8332-a55dc52a6b77_823675b2-0efe-4b1b-b1da-1cc6a143dbb8_ID192MP3.mp3" type="audio/mpeg" length="65259692"></enclosure>
+      <itunes:title>Jakten på julefingeren - finale</itunes:title>
+      <itunes:summary>Anna er forbanna over folk som tar bilde av TVen, Markus &#34;hjalp&#34; en fyr på gata og vi får endelig svar på hvor julefinger kommer fra.</itunes:summary>
+      <itunes:duration>2719</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Sesongens dumfette er...</title>
+      <link>https://radio.nrk.no/podkast/siesta/l_36a7f5d9-e9e7-4b38-aecd-c82e3ed2eeba</link>
+      <description>Endelig skal sesongens dumfette kåres, søstera til Anna ringer midt i sending og Daniel synger inderlig julemusikk&lt;3</description>
+      <guid isPermaLink="false">l_36a7f5d9-e9e7-4b38-aecd-c82e3ed2eeba</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/36a7f5d9-e9e7-4b38-aecd-c82e3ed2eeba_f3a839a9-2a17-4a6c-9fba-df0e046aeb19_ID192MP3.mp3" type="audio/mpeg" length="76021676"></enclosure>
+      <itunes:title>Sesongens dumfette er...</itunes:title>
+      <itunes:summary>Endelig skal sesongens dumfette kåres, søstera til Anna ringer midt i sending og Daniel synger inderlig julemusikk&lt;3</itunes:summary>
+      <itunes:duration>3167</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Markus intervjuer Nadia Hasnaoui</title>
       <link>https://radio.nrk.no/podkast/siesta/l_e837b2bc-1cff-475e-9b0f-f1968566bc85</link>

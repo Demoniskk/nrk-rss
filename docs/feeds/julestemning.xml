@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Hallo, noro!</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_bacd613c-7847-439e-b11f-db2c019efb52</link>
+      <description>Live og Ronny har fått omgangssyke og sitter i hvert sitt hus. Men det blir semifinale i slaget om slaget likevel!</description>
+      <guid isPermaLink="false">l_bacd613c-7847-439e-b11f-db2c019efb52</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/bacd613c-7847-439e-b11f-db2c019efb52_61f2863b-b430-4891-8d15-db95f02703d9_ID192MP3.mp3" type="audio/mpeg" length="46447532"></enclosure>
+      <itunes:title>Hallo, noro!</itunes:title>
+      <itunes:summary>Live og Ronny har fått omgangssyke og sitter i hvert sitt hus. Men det blir semifinale i slaget om slaget likevel!</itunes:summary>
+      <itunes:duration>1935</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/GimgtSWd6J93cPVDfpHrCA2aYtE36El9J_mKz3tS_Yeg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
+    <item>
+      <title>Hjemme alene-vorspiel</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_e592496f-5c7c-4683-8b53-3f4da5faf3c5</link>
+      <description>Live og Ronny har funfacts-vors før vi i dag skal se julefilm sammen. Og det er mus i badebombekalenderen. </description>
+      <guid isPermaLink="false">l_e592496f-5c7c-4683-8b53-3f4da5faf3c5</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/e592496f-5c7c-4683-8b53-3f4da5faf3c5_c5eb185b-ce01-4f20-8c8a-54e3352a387f_ID192MP3.mp3" type="audio/mpeg" length="46775852"></enclosure>
+      <itunes:title>Hjemme alene-vorspiel</itunes:title>
+      <itunes:summary>Live og Ronny har funfacts-vors før vi i dag skal se julefilm sammen. Og det er mus i badebombekalenderen. </itunes:summary>
+      <itunes:duration>1948</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/6VUTdqPrr9D6xVubhHQDRANJ8oOkZyOhhmqd2Rh9jJIw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Vi ringer Saint Lucia!</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_c7fae7a1-a6b3-40b7-a166-08d74712d187</link>

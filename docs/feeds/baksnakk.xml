@@ -6,7 +6,7 @@
     <description>Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Baksnakk</title>
       <link>https://radio.nrk.no/podkast/baksnakk</link>
     </image>
+    <item>
+      <title>Jule-rizz, guttevenner og misforstått humor</title>
+      <link>https://radio.nrk.no/podkast/baksnakk/l_c17c700a-35af-4636-b94a-484d14c3b8b4</link>
+      <description>Glem «hot girl summer», nå er det jule-rizz som gjelder!&#xA;&#xA;Send oss spørsmål i appen NRK Radio:)</description>
+      <guid isPermaLink="false">l_c17c700a-35af-4636-b94a-484d14c3b8b4</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/c17c700a-35af-4636-b94a-484d14c3b8b4_3d1e8899-04e6-4cdb-909c-632bc20e6c9d_ID192MP3.mp3" type="audio/mpeg" length="68294060"></enclosure>
+      <itunes:title>Jule-rizz, guttevenner og misforstått humor</itunes:title>
+      <itunes:summary>Glem «hot girl summer», nå er det jule-rizz som gjelder!&#xA;&#xA;Send oss spørsmål i appen NRK Radio:)</itunes:summary>
+      <itunes:duration>2845</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Filmkveld: Vi ser Love Actually sammen </title>
       <link>https://radio.nrk.no/podkast/baksnakk/l_39acd6f2-63d9-4734-bdcb-bc790bc55fc4</link>

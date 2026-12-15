@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Den nye supermakten: Har vi undervurdert Kina?</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_6a3babd6-27e6-416f-ac97-bf33e7d9fb07</link>
+      <description>Slik gikk Kina fra Vestens billige fabrikk til en høyteknologisk stormakt.</description>
+      <guid isPermaLink="false">l_6a3babd6-27e6-416f-ac97-bf33e7d9fb07</guid>
+      <pubDate>Tue, 15 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/6a3babd6-27e6-416f-ac97-bf33e7d9fb07_8d4f80b7-25f7-4548-8389-3c053bf622d0_ID192MP3.mp3" type="audio/mpeg" length="26704556"></enclosure>
+      <itunes:title>Den nye supermakten: Har vi undervurdert Kina?</itunes:title>
+      <itunes:summary>Slik gikk Kina fra Vestens billige fabrikk til en høyteknologisk stormakt.</itunes:summary>
+      <itunes:duration>1112</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/xEmkapKJ8RXsVVvoe_aZzgfcau043mbOoZ-7QYng0xLw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Kreftvaksinen: Har forskerne klart det umulige?</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_a7ff6e9d-5bef-4ee1-ba7b-6b9eb47d682e</link>
+      <description>Slik skapte Moderna vaksinen få hadde tro på. Nå venter de på godkjenning.</description>
+      <guid isPermaLink="false">l_a7ff6e9d-5bef-4ee1-ba7b-6b9eb47d682e</guid>
+      <pubDate>Mon, 14 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/a7ff6e9d-5bef-4ee1-ba7b-6b9eb47d682e_852b3392-87e4-4d4d-8147-1fd25f62a6cc_ID192MP3.mp3" type="audio/mpeg" length="26307692"></enclosure>
+      <itunes:title>Kreftvaksinen: Har forskerne klart det umulige?</itunes:title>
+      <itunes:summary>Slik skapte Moderna vaksinen få hadde tro på. Nå venter de på godkjenning.</itunes:summary>
+      <itunes:duration>1096</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Q9bjjporGieQxtN4WrN0MwiWPQmIvh1zz9fBBsyTtJhw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Varslet mot Elizabeth Holmes: Blir vi lurt igjen?</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_2bde44ed-c2c5-4983-865f-00a908af2bfa</link>

@@ -6,7 +6,7 @@
     <description>Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Dagsnytt 18</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten</link>
     </image>
+    <item>
+      <title>Ny politisk meningsmåling</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_34620b58-a08c-4127-a026-30c7cd2694b9</link>
+      <description>Første meningsmåling etter budsjettenigheten.</description>
+      <guid isPermaLink="false">l_34620b58-a08c-4127-a026-30c7cd2694b9</guid>
+      <pubDate>Tue, 15 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/34620b58-a08c-4127-a026-30c7cd2694b9_7f1ddd5c-9fd7-4776-9c6a-bad4d069c9f8_ID192MP3.mp3" type="audio/mpeg" length="85079852"></enclosure>
+      <itunes:title>Ny politisk meningsmåling</itunes:title>
+      <itunes:summary>Første meningsmåling etter budsjettenigheten.</itunes:summary>
+      <itunes:duration>3544</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/OIQyk_cav4z6pwhZk9xcxwGlRqupIJDwAukzeDYKLsqw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Fryktkultur på norske restaurantkjøkken</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_68bb9701-852f-4697-bb48-5c4362df4b22</link>
+      <description>“Late jævla idioter”, “ubrukelige esel” - utsagn fra sjefen til kokker og servitører.</description>
+      <guid isPermaLink="false">l_68bb9701-852f-4697-bb48-5c4362df4b22</guid>
+      <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/68bb9701-852f-4697-bb48-5c4362df4b22_b564300b-4812-437a-b798-a88078f4cab4_ID192MP3.mp3" type="audio/mpeg" length="85028012"></enclosure>
+      <itunes:title>Fryktkultur på norske restaurantkjøkken</itunes:title>
+      <itunes:summary>“Late jævla idioter”, “ubrukelige esel” - utsagn fra sjefen til kokker og servitører.</itunes:summary>
+      <itunes:duration>3542</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/dBnFsEzM8pgYQH6ZBtrTGQtGTR3qsGj6wkvrQ8v2x87g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Fortsatt overnatting ved koranskoler</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_10e423eb-ff22-41bf-99c4-e11a0fc1f847</link>

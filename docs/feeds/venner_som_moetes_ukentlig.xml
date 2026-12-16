@@ -6,7 +6,7 @@
     <description>Martha, Karsten og Annika freser gjennom voksenlivets banale oppturer og festlige nedturer. Heldigvis har de hverandre.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/venner_som_moetes_ukentlig.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Venner som møtes ukentlig</title>
       <link>https://radio.nrk.no/podkast/venner_som_moetes_ukentlig</link>
     </image>
+    <item>
+      <title>Høne å plukke med Hanna Martine</title>
+      <link>https://radio.nrk.no/podkast/venner_som_moetes_ukentlig/l_834d0b47-7c66-404c-bba2-3ef18ffd854c</link>
+      <description>Om Annikas «beef» med Hanna Martine, Karstens nye liv med ny do og Marthas avsløring av hvorfor hun ikke bryr seg om viktige ting.</description>
+      <guid isPermaLink="false">l_834d0b47-7c66-404c-bba2-3ef18ffd854c</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/venner_som_moetes_ukentlig/834d0b47-7c66-404c-bba2-3ef18ffd854c_95de5545-64e7-457d-88c6-e0a0ac261bc2_ID192MP3.mp3" type="audio/mpeg" length="55983788"></enclosure>
+      <itunes:title>Høne å plukke med Hanna Martine</itunes:title>
+      <itunes:summary>Om Annikas «beef» med Hanna Martine, Karstens nye liv med ny do og Marthas avsløring av hvorfor hun ikke bryr seg om viktige ting.</itunes:summary>
+      <itunes:duration>2332</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/bWkIt0jcqHmn1nU4VHMgPwcCMKj8GBRqjU-HbAL4Uvtw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>En bønn til rumpehullet </title>
       <link>https://radio.nrk.no/podkast/venner_som_moetes_ukentlig/l_3f36806a-8d77-4d64-9e2b-65295310f273</link>

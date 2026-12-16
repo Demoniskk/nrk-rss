@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Må Vedum gå?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_ab22ea30-5b33-4876-9785-cdde42dc0fc8</link>
+      <description>Tida er inne for at Senterparti-leiaren gir seg, meiner fleire i viktige fylkeslag, ifølgje kommentator.</description>
+      <guid isPermaLink="false">l_ab22ea30-5b33-4876-9785-cdde42dc0fc8</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/ab22ea30-5b33-4876-9785-cdde42dc0fc8_f24875cf-bb13-421f-9cb4-c039c593caac_ID192MP3.mp3" type="audio/mpeg" length="21881132"></enclosure>
+      <itunes:title>Må Vedum gå?</itunes:title>
+      <itunes:summary>Tida er inne for at Senterparti-leiaren gir seg, meiner fleire i viktige fylkeslag, ifølgje kommentator.</itunes:summary>
+      <itunes:duration>911</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/tgDGSa3v4d9bvlGD_t98jgd0pGJ5W0LLL3Gw2Y8J7NFQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Forbode å flytte til Fredrikstad!</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_33005a7e-bfd7-4e91-b42e-9d11279896ea</link>

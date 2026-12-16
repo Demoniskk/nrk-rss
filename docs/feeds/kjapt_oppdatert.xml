@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Ansatt i grensepolitiet tiltalt for drap på Alex Pretti</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_856ba5d1-b0ad-4d04-927e-2604d649ec3c</link>
+      <description>Og Norge er fortsatt med i Oscar-løpet.</description>
+      <guid isPermaLink="false">l_856ba5d1-b0ad-4d04-927e-2604d649ec3c</guid>
+      <pubDate>Wed, 16 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/856ba5d1-b0ad-4d04-927e-2604d649ec3c_72088710-ba76-421f-9e14-46bf9b14e7be_ID192MP3.mp3" type="audio/mpeg" length="7964972"></enclosure>
+      <itunes:title>Ansatt i grensepolitiet tiltalt for drap på Alex Pretti</itunes:title>
+      <itunes:summary>Og Norge er fortsatt med i Oscar-løpet.</itunes:summary>
+      <itunes:duration>331</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/nm9kW8WWjMe1IqxKBw6eYg1WMh4I5p5Gm3rBJsO-ij3g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Regjeringen får kritikk for flyktningforslag</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_1e49a3b1-3460-4617-aff9-cde4d4c50704</link>

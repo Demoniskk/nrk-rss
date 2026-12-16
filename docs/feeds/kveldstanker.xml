@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Grøt - med Lia Ciobanu Andresen</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_b8aa958c-1d87-4a0d-a808-640e9e622ca2</link>
+      <description>- Det verste jeg vet er grøt, forteller Lia Ciobanu Andresen.</description>
+      <guid isPermaLink="false">l_b8aa958c-1d87-4a0d-a808-640e9e622ca2</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/b8aa958c-1d87-4a0d-a808-640e9e622ca2_9c3dbd12-2ffd-41ab-a71f-6284fd750836_ID192MP3.mp3" type="audio/mpeg" length="4938668"></enclosure>
+      <itunes:title>Grøt - med Lia Ciobanu Andresen</itunes:title>
+      <itunes:summary>- Det verste jeg vet er grøt, forteller Lia Ciobanu Andresen.</itunes:summary>
+      <itunes:duration>205</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/cPrX8rxaTw5Ebp7KsLZokQ663aeyte_oNrjxWy6Ji4sA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Tenker på deg - med Stein Midtlund</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_f532bb8f-e6df-4707-86fb-d9ec542ae8e8</link>

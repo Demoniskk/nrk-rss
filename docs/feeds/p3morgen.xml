@@ -6,7 +6,7 @@
     <description>Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>P3morgen for B-mennesker</title>
       <link>https://radio.nrk.no/podkast/p3morgen</link>
     </image>
+    <item>
+      <title>Skitne penger til veldedighet</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_b0bc2f73-ef16-4872-8712-c38e8267a0d5</link>
+      <description>Er det greit å ta i mot kriminelle penger, om de går til veldedig formål? Det er et problem de må ta stilling til i Vestfossen i Buskerud. Hva ville du gjort?</description>
+      <guid isPermaLink="false">l_b0bc2f73-ef16-4872-8712-c38e8267a0d5</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/b0bc2f73-ef16-4872-8712-c38e8267a0d5_1ef43387-ef1f-46c0-87d9-b9e585484821_ID192MP3.mp3" type="audio/mpeg" length="62607212"></enclosure>
+      <itunes:title>Skitne penger til veldedighet</itunes:title>
+      <itunes:summary>Er det greit å ta i mot kriminelle penger, om de går til veldedig formål? Det er et problem de må ta stilling til i Vestfossen i Buskerud. Hva ville du gjort?</itunes:summary>
+      <itunes:duration>2608</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/7uoRgNoSCNMbPStiZ1t4qQfif0SP32BP3bm2Agz75hqA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Er Henning et rasshøl?</title>
       <link>https://radio.nrk.no/podkast/p3morgen/l_16264577-d376-4ba1-aaca-0a82b4ae1a62</link>

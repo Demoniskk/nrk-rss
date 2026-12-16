@@ -6,7 +6,7 @@
     <description>Galskap, korrupsjon og andre lættis temaer får du av MAR-gjengen. Abu, Anders, Galvan, Sandeep og Tara blikker verden og diskuterer helt usensurert.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/med_all_respekt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Med all respekt</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt</link>
     </image>
+    <item>
+      <title>Runking på nakenspa</title>
+      <link>https://radio.nrk.no/podkast/med_all_respekt/l_d9bb6eba-da1b-477b-b8f3-6f2765b68d80</link>
+      <description>Runking på The Well, Abu hevder han vet hvem den mistenkte er. Hvem trenger å gå i terapi? Vi har jo hverandre!</description>
+      <guid isPermaLink="false">l_d9bb6eba-da1b-477b-b8f3-6f2765b68d80</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/d9bb6eba-da1b-477b-b8f3-6f2765b68d80_f2346950-d59f-4b37-84cb-f1883ea62824_ID192MP3.mp3" type="audio/mpeg" length="54153836"></enclosure>
+      <itunes:title>Runking på nakenspa</itunes:title>
+      <itunes:summary>Runking på The Well, Abu hevder han vet hvem den mistenkte er. Hvem trenger å gå i terapi? Vi har jo hverandre!</itunes:summary>
+      <itunes:duration>2256</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Fotsopp eller vanlig tåfis?</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt/l_b6df288d-cf0b-4354-a58f-b78087d401f1</link>

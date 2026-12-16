@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Å glede seg - Helga Samset</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_bdaba4ac-2957-4039-90aa-8bc5f556338e</link>
+      <description>For mange handler advent og jul om forventning og glede. For Helga Samset har det ikke vært slik.</description>
+      <guid isPermaLink="false">l_bdaba4ac-2957-4039-90aa-8bc5f556338e</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/bdaba4ac-2957-4039-90aa-8bc5f556338e_8eb4a02e-1901-4e1f-a90e-20d90f2862fe_ID192MP3.mp3" type="audio/mpeg" length="5315948"></enclosure>
+      <itunes:title>Å glede seg - Helga Samset</itunes:title>
+      <itunes:summary>For mange handler advent og jul om forventning og glede. For Helga Samset har det ikke vært slik.</itunes:summary>
+      <itunes:duration>221</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YYx8YuyEMJcGUGtomrKjRw7nG0wlGWtcJU5-0TdlsSxQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Vismannen - Helga Samset</title>
       <link>https://radio.nrk.no/podkast/andakten/l_4a9b93dc-089c-4eda-b236-83a87500933f</link>

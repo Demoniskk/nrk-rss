@@ -6,7 +6,7 @@
     <description>Hvordan kan noen få ord gi trøst, håp og et lite løft i hverdagen? Hans Olav Brenner og gjester deler sine favorittdikt.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/brenner_deler_dikt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Brenner deler dikt</title>
       <link>https://radio.nrk.no/podkast/brenner_deler_dikt</link>
     </image>
+    <item>
+      <title>Öde Nerdrum: Paa Vidderne</title>
+      <link>https://radio.nrk.no/podkast/brenner_deler_dikt/l_c379bda2-e135-423a-b64d-26bed3d6b75b</link>
+      <description>Kunstneren kjenner seg igjen i Ibsen og deler et dikt om en mann som ofrer lykken.</description>
+      <guid isPermaLink="false">l_c379bda2-e135-423a-b64d-26bed3d6b75b</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/brenner_deler_dikt/c379bda2-e135-423a-b64d-26bed3d6b75b_f63f7240-19a5-4b64-974f-3706863dff64_ID192MP3.mp3" type="audio/mpeg" length="74044844"></enclosure>
+      <itunes:title>Öde Nerdrum: Paa Vidderne</itunes:title>
+      <itunes:summary>Kunstneren kjenner seg igjen i Ibsen og deler et dikt om en mann som ofrer lykken.</itunes:summary>
+      <itunes:duration>3085</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/5zebyPN-F0_Ocl-or-yOuAoKktLZ44UwyY_IcioxBYiQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Pia Tjelta: Mor og datter</title>
       <link>https://radio.nrk.no/podkast/brenner_deler_dikt/l_6d6d2579-be75-4727-97f2-c35b765ff33f</link>

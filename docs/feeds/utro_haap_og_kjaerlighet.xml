@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Wanda Mashadi: Prioritere dating?</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_08408340-3607-4fd0-b420-26739fba29ab</link>
+      <description>Hvor mye bør man prioritere dating når man allerede trives i livet og får dekket de fleste behovene gjennom venner og familie?</description>
+      <guid isPermaLink="false">l_08408340-3607-4fd0-b420-26739fba29ab</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/08408340-3607-4fd0-b420-26739fba29ab_93ee4131-cabc-4750-b66e-9b052aacf1cc_ID192MP3.mp3" type="audio/mpeg" length="79189100"></enclosure>
+      <itunes:title>Wanda Mashadi: Prioritere dating?</itunes:title>
+      <itunes:summary>Hvor mye bør man prioritere dating når man allerede trives i livet og får dekket de fleste behovene gjennom venner og familie?</itunes:summary>
+      <itunes:duration>3299</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/OJbq76cpSkV-1U5KXBjiPQ44Vqfadax78Mqeo_0YK89w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Kirsti Bergstø: Alternativ familie?</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_f1dc6467-e6aa-4a6f-b9a0-a367a865af15</link>

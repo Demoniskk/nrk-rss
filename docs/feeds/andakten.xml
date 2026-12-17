@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Bål i natta - Helga Samset</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_198c1772-0a43-45d1-bfeb-4900e036e8f1</link>
+      <description>Helga Samset snakker om de nederste på rangstigen. Hun tenner et bål for de utstøtte og forlatte</description>
+      <guid isPermaLink="false">l_198c1772-0a43-45d1-bfeb-4900e036e8f1</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/198c1772-0a43-45d1-bfeb-4900e036e8f1_618f4177-393e-4df3-9a39-950c95928450_ID192MP3.mp3" type="audio/mpeg" length="5529644"></enclosure>
+      <itunes:title>Bål i natta - Helga Samset</itunes:title>
+      <itunes:summary>Helga Samset snakker om de nederste på rangstigen. Hun tenner et bål for de utstøtte og forlatte</itunes:summary>
+      <itunes:duration>230</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YYx8YuyEMJcGUGtomrKjRw7nG0wlGWtcJU5-0TdlsSxQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Å glede seg - Helga Samset</title>
       <link>https://radio.nrk.no/podkast/andakten/l_bdaba4ac-2957-4039-90aa-8bc5f556338e</link>

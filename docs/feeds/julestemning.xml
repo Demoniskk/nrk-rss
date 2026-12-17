@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Live får orgelkjeft</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_2b404607-3eb7-4d13-a903-7055f48354d8</link>
+      <description>Skimmer-pappaen kjefter på Live, det smakes på semifinalister, og Ronny har satt store krefter i sving for dagens lyden av jul.</description>
+      <guid isPermaLink="false">l_2b404607-3eb7-4d13-a903-7055f48354d8</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/2b404607-3eb7-4d13-a903-7055f48354d8_4cd8c900-0560-4838-a572-688f5dc2b3f5_ID192MP3.mp3" type="audio/mpeg" length="47138156"></enclosure>
+      <itunes:title>Live får orgelkjeft</itunes:title>
+      <itunes:summary>Skimmer-pappaen kjefter på Live, det smakes på semifinalister, og Ronny har satt store krefter i sving for dagens lyden av jul.</itunes:summary>
+      <itunes:duration>1964</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Nkgt0whG2bOoH2gBnvwDWwf5b0Ah9yfFIZVAPufWcyUA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Spiselige hjemmelagde gaver</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_d2081b78-02f9-4e1d-9ac5-ff8ac482f0eb</link>

@@ -6,7 +6,7 @@
     <description>Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>P3morgen for B-mennesker</title>
       <link>https://radio.nrk.no/podkast/p3morgen</link>
     </image>
+    <item>
+      <title>Skuffende gleder</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_092d9ee8-b922-4656-b1cd-672580b815f1</link>
+      <description>Marvelfans venter spent på Avengers Doomsday, filmen har fått sånn passe anmeldelser. Har du hatt noe du har gledet deg veldig til, men som har skuffet massivt?</description>
+      <guid isPermaLink="false">l_092d9ee8-b922-4656-b1cd-672580b815f1</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/092d9ee8-b922-4656-b1cd-672580b815f1_38d6003d-7af4-40f1-9eb9-3e00799f3a7e_ID192MP3.mp3" type="audio/mpeg" length="57346604"></enclosure>
+      <itunes:title>Skuffende gleder</itunes:title>
+      <itunes:summary>Marvelfans venter spent på Avengers Doomsday, filmen har fått sånn passe anmeldelser. Har du hatt noe du har gledet deg veldig til, men som har skuffet massivt?</itunes:summary>
+      <itunes:duration>2389</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/2WrndQIO84Z1mA51ggTEMgpaubod5t1-Nw00IsBur5lA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Skitne penger til veldedighet</title>
       <link>https://radio.nrk.no/podkast/p3morgen/l_b0bc2f73-ef16-4872-8712-c38e8267a0d5</link>

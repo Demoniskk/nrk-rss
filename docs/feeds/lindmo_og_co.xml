@@ -6,7 +6,7 @@
     <description>Din ukentlige dose vesentlig vrøvl. Med Anne Lindmo, Halvor Haugen og Rune Norum Engelsøy. Tilbake 10. september.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/lindmo_og_co.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Lindmo og Co</title>
       <link>https://radio.nrk.no/podkast/lindmo_og_co</link>
     </image>
+    <item>
+      <title>Antikk dong på avveie</title>
+      <link>https://radio.nrk.no/podkast/lindmo_og_co/l_1301583c-85e4-476f-8d46-f086e7dd31c9</link>
+      <description>Anne er tilbake fra slitetur med et mysterium, Rune møter en deprimert nisse og Halvor serverer podkastens egen &#34;Wrapped&#34;.</description>
+      <guid isPermaLink="false">l_1301583c-85e4-476f-8d46-f086e7dd31c9</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/1301583c-85e4-476f-8d46-f086e7dd31c9_5201fd15-aa8a-4247-87d4-80ff2643b78c_ID192MP3.mp3" type="audio/mpeg" length="31532588"></enclosure>
+      <itunes:title>Antikk dong på avveie</itunes:title>
+      <itunes:summary>Anne er tilbake fra slitetur med et mysterium, Rune møter en deprimert nisse og Halvor serverer podkastens egen &#34;Wrapped&#34;.</itunes:summary>
+      <itunes:duration>1313</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Få på pumpet!</title>
       <link>https://radio.nrk.no/podkast/lindmo_og_co/l_90be4032-8a87-43e4-a8f2-cc0da12ef892</link>

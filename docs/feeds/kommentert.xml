@@ -6,7 +6,7 @@
     <description>De store sakene fra nyhetsbildet forklart av NRKs kommentatorer. Programleder er Eivind Waage.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 15:47:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:13:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kommentert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kommentert</title>
       <link>https://radio.nrk.no/podkast/kommentert</link>
     </image>
+    <item>
+      <title>Hvor er Jens Stoltenberg? – Veldig fraværende </title>
+      <link>https://radio.nrk.no/podkast/kommentert/l_4ef3f182-5a4b-4052-a90f-9d9412cf7f67</link>
+      <description>Da Jens Stoltenberg gjorde comeback i norsk politikk oppstod det halleluja-stemning mange steder. Men i en turbulent politisk høst har han vært vanskelig å få øye på. Hvor er Jens Stoltenberg? &#xA;&#xA;Vi snakker oss igjennom hvordan det går med gjengen som styrer dette landet, med en tur innom Trygve Slagsvold Vedums usikre posisjon som partileder.</description>
+      <guid isPermaLink="false">l_4ef3f182-5a4b-4052-a90f-9d9412cf7f67</guid>
+      <pubDate>Thu, 17 Dec 2026 17:13:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kommentert/4ef3f182-5a4b-4052-a90f-9d9412cf7f67_89c2a609-e83e-4b48-be29-7e6d02ee153f_ID192MP3.mp3" type="audio/mpeg" length="43701740"></enclosure>
+      <itunes:title>Hvor er Jens Stoltenberg? – Veldig fraværende </itunes:title>
+      <itunes:summary>Da Jens Stoltenberg gjorde comeback i norsk politikk oppstod det halleluja-stemning mange steder. Men i en turbulent politisk høst har han vært vanskelig å få øye på. Hvor er Jens Stoltenberg? &#xA;&#xA;Vi snakker oss igjennom hvordan det går med gjengen som styrer dette landet, med en tur innom Trygve Slagsvold Vedums usikre posisjon som partileder.</itunes:summary>
+      <itunes:duration>1820</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/TerrJKcPGWfA2tkzMShO3wHgSQ7M8aC_E0zMXRK5l1PQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Skole, bøker og politikk: Hvor er det greit å bruke KI? </title>
       <link>https://radio.nrk.no/podkast/kommentert/l_ea4930c0-37e5-4f54-b486-e1d836cfc8fd</link>

@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Nytt gruvehåp i Kirkenes?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_6c81a8f5-e488-4ca8-857d-ef3b0ea45e5b</link>
+      <description>Kan det bli jernmalmutvinning ved Russland-grensa i Sør-Varanger igjen? Då må staten spytte inn pengar.</description>
+      <guid isPermaLink="false">l_6c81a8f5-e488-4ca8-857d-ef3b0ea45e5b</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/6c81a8f5-e488-4ca8-857d-ef3b0ea45e5b_0b2fa6ee-0fd7-4c48-835f-900bbd7f1154_ID192MP3.mp3" type="audio/mpeg" length="21640940"></enclosure>
+      <itunes:title>Nytt gruvehåp i Kirkenes?</itunes:title>
+      <itunes:summary>Kan det bli jernmalmutvinning ved Russland-grensa i Sør-Varanger igjen? Då må staten spytte inn pengar.</itunes:summary>
+      <itunes:duration>901</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/UBc4D1GLgOF5RJYfseKc0Avqtqdca_IfsUAorAGk_XTA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Støre oppsummerer høsten</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_aae2089e-56f8-44aa-a876-eb5bff71e409</link>

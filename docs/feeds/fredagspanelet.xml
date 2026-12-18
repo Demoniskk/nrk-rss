@@ -6,7 +6,7 @@
     <description>Vi oppsummerer kulturuka hver fredag, med faste, friske og freidige paneldeltakere.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/fredagspanelet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Fredagspanelet</title>
       <link>https://radio.nrk.no/podkast/fredagspanelet</link>
     </image>
+    <item>
+      <title>Stjernekokker, Harry Potter og 16-årsgrense i sosiale medier</title>
+      <link>https://radio.nrk.no/podkast/fredagspanelet/l_ee80b388-b777-4c00-be0a-ae3dba053530</link>
+      <description>Søvnproblemer, panikkanfall og også vold i ett tilfelle, på norske prestisjekjøkken.  Bør vi ha dårlig samvittighet for å gå på fine restauranter?  1. juledag har HBO Max premiere på nyinnspillingen av Harry Potter. Er det for tidlig med nyinnspilling? Regjeringen legger fram lovforslaget om 16-års aldersgrense for sosiale medier.  Vil det virke?</description>
+      <guid isPermaLink="false">l_ee80b388-b777-4c00-be0a-ae3dba053530</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/fredagspanelet/ee80b388-b777-4c00-be0a-ae3dba053530_79cf5d8f-0e0f-4910-a807-405236c7cec5_ID192MP3.mp3" type="audio/mpeg" length="19157228"></enclosure>
+      <itunes:title>Stjernekokker, Harry Potter og 16-årsgrense i sosiale medier</itunes:title>
+      <itunes:summary>Søvnproblemer, panikkanfall og også vold i ett tilfelle, på norske prestisjekjøkken.  Bør vi ha dårlig samvittighet for å gå på fine restauranter?  1. juledag har HBO Max premiere på nyinnspillingen av Harry Potter. Er det for tidlig med nyinnspilling? Regjeringen legger fram lovforslaget om 16-års aldersgrense for sosiale medier.  Vil det virke?</itunes:summary>
+      <itunes:duration>798</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Nynorsk, musikk og upassende klesvalg</title>
       <link>https://radio.nrk.no/podkast/fredagspanelet/l_7bcdcef2-ea41-481d-94ea-8e7bef315662</link>

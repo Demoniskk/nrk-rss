@@ -6,7 +6,7 @@
     <description>Alt kan skje og ingen er trygge når fire komikere oppsummerer uka!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/desken_brenner.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Desken brenner</title>
       <link>https://radio.nrk.no/podkast/desken_brenner</link>
     </image>
+    <item>
+      <title>Bon appétit, fittetryne!</title>
+      <link>https://radio.nrk.no/podkast/desken_brenner/l_9290cea2-33f2-4faf-9cc2-d543a2441b3e</link>
+      <description>Norske Michelin-stjerner koster dyrt for de ansatte. Natteravnene vil ta gata tilbake fra de kriminelle. Hvilke ord mangler i Språkrådets kåring av årets ord?</description>
+      <guid isPermaLink="false">l_9290cea2-33f2-4faf-9cc2-d543a2441b3e</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/desken_brenner/9290cea2-33f2-4faf-9cc2-d543a2441b3e_ce84a949-fcf0-4138-b459-9f679ba84976_ID192MP3.mp3" type="audio/mpeg" length="57140972"></enclosure>
+      <itunes:title>Bon appétit, fittetryne!</itunes:title>
+      <itunes:summary>Norske Michelin-stjerner koster dyrt for de ansatte. Natteravnene vil ta gata tilbake fra de kriminelle. Hvilke ord mangler i Språkrådets kåring av årets ord?</itunes:summary>
+      <itunes:duration>2380</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ePgojhPhmuymvlmaevKlsQAodV-L_n5VDpyCjSU-Th2Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Statsbudsjett i Blåfjell</title>
       <link>https://radio.nrk.no/podkast/desken_brenner/l_853d3573-6156-4b10-a40c-eb05f78ff5d8</link>

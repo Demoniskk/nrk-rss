@@ -6,7 +6,7 @@
     <description>Galskap, korrupsjon og andre lættis temaer får du av MAR-gjengen. Abu, Anders, Galvan, Sandeep og Tara blikker verden og diskuterer helt usensurert.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/med_all_respekt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Med all respekt</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt</link>
     </image>
+    <item>
+      <title>Abu går full doomerism</title>
+      <link>https://radio.nrk.no/podkast/med_all_respekt/l_4b9736ad-5ca4-4c64-a084-0b674332fe78</link>
+      <description>Gjengen tester årets ord og Abu går så full doomerism at han avlyser Jesus og mener KI er vårt ekte Armageddon.&#xA;Kirsten Schwalbe ringer inn med julehilsen!</description>
+      <guid isPermaLink="false">l_4b9736ad-5ca4-4c64-a084-0b674332fe78</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/4b9736ad-5ca4-4c64-a084-0b674332fe78_88eb61d3-a32a-4d64-b790-c9382eefd680_ID192MP3.mp3" type="audio/mpeg" length="44122220"></enclosure>
+      <itunes:title>Abu går full doomerism</itunes:title>
+      <itunes:summary>Gjengen tester årets ord og Abu går så full doomerism at han avlyser Jesus og mener KI er vårt ekte Armageddon.&#xA;Kirsten Schwalbe ringer inn med julehilsen!</itunes:summary>
+      <itunes:duration>1838</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Ræva julegaver</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt/l_71f84430-bfbd-4821-bcd5-1c576d711b45</link>

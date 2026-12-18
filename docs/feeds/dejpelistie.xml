@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dejpelistie</title>
+    <link>https://radio.nrk.no/podkast/dejpelistie</link>
+    <description>Åarjelsaemiengïeleldh podde mesnie båeries mojhtesh, soptsesh jïh orre åssjalommesh pleentesuvvieh.</description>
+    <language>no</language>
+    <copyright>NRK</copyright>
+    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <generator>nrk-rss</generator>
+    <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dejpelistie.xml" rel="self" type="application/rss+xml"></atom:link>
+    <itunes:author>NRK</itunes:author>
+    <itunes:summary>Åarjelsaemiengïeleldh podde mesnie båeries mojhtesh, soptsesh jïh orre åssjalommesh pleentesuvvieh.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>NRK</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+    <itunes:category text="Arts"></itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <image>
+      <url>https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw</url>
+      <title>Dejpelistie</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie</link>
+    </image>
+    <item>
+      <title>Aejlegsbiejjie lea löövles</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_09c6de7d-3ac9-4d1f-9d23-55c45bb4fe3d</link>
+      <description>Daennie gåalmeden boelhkesne fihkebe Stina Sjulsson Fjällströmen jïh Sig-Britt Perssonen byjjenimmietïjjen bïjre goltelidh.</description>
+      <guid isPermaLink="false">l_09c6de7d-3ac9-4d1f-9d23-55c45bb4fe3d</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/09c6de7d-3ac9-4d1f-9d23-55c45bb4fe3d_d37fba88-72e1-42b6-867a-6a344c4610ae_ID192MP3.mp3" type="audio/mpeg" length="30147884"></enclosure>
+      <itunes:title>Aejlegsbiejjie lea löövles</itunes:title>
+      <itunes:summary>Daennie gåalmeden boelhkesne fihkebe Stina Sjulsson Fjällströmen jïh Sig-Britt Perssonen byjjenimmietïjjen bïjre goltelidh.</itunes:summary>
+      <itunes:duration>1256</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Hearskoes beapmoe</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_5a1e18f7-b9e9-478d-ae19-cc329a33499d</link>
+      <description>Daennie boelhkesne edtjebe Jïjnjevaaran jïh beapmoe jurjiehtidh.</description>
+      <guid isPermaLink="false">l_5a1e18f7-b9e9-478d-ae19-cc329a33499d</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/5a1e18f7-b9e9-478d-ae19-cc329a33499d_1f09826a-3b88-4a37-8022-69d0030c38ac_ID192MP3.mp3" type="audio/mpeg" length="35978732"></enclosure>
+      <itunes:title>Hearskoes beapmoe</itunes:title>
+      <itunes:summary>Daennie boelhkesne edtjebe Jïjnjevaaran jïh beapmoe jurjiehtidh.</itunes:summary>
+      <itunes:duration>1499</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Ij barre tjåetskeme</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_624f869e-6783-44e0-a890-7772a6aaa9db</link>
+      <description>Daennie njealjeden boelhkesne edtjebe goltelidh guktie dejpelisnie juhtieji.</description>
+      <guid isPermaLink="false">l_624f869e-6783-44e0-a890-7772a6aaa9db</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/624f869e-6783-44e0-a890-7772a6aaa9db_df3a5f62-c386-40ba-9c50-e27fb15c0d31_ID192MP3.mp3" type="audio/mpeg" length="27455084"></enclosure>
+      <itunes:title>Ij barre tjåetskeme</itunes:title>
+      <itunes:summary>Daennie njealjeden boelhkesne edtjebe goltelidh guktie dejpelisnie juhtieji.</itunes:summary>
+      <itunes:duration>1143</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Hijven domtoe gïelem govledh</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_77bb6516-44b0-421f-ae1e-6ea5bda2bd27</link>
+      <description>Daennie mubpien boelhkesne mijjieh åarjelsaemiengïeline jåerhkebe.</description>
+      <guid isPermaLink="false">l_77bb6516-44b0-421f-ae1e-6ea5bda2bd27</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/77bb6516-44b0-421f-ae1e-6ea5bda2bd27_de296143-d943-48d7-bf83-2e9b23196e3d_ID192MP3.mp3" type="audio/mpeg" length="29353004"></enclosure>
+      <itunes:title>Hijven domtoe gïelem govledh</itunes:title>
+      <itunes:summary>Daennie mubpien boelhkesne mijjieh åarjelsaemiengïeline jåerhkebe.</itunes:summary>
+      <itunes:duration>1222</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Ov-murreds aamhtesen bïjre</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_98ba8706-d0a5-4717-8450-54d2c1adbf22</link>
+      <description>Daennie boelhkesne åadtjobe ånnetji ov-murreds aamhtesen bïjre goltelidh.</description>
+      <guid isPermaLink="false">l_98ba8706-d0a5-4717-8450-54d2c1adbf22</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/98ba8706-d0a5-4717-8450-54d2c1adbf22_eb2722fb-3712-406e-a903-f421098b95b1_ID192MP3.mp3" type="audio/mpeg" length="26098028"></enclosure>
+      <itunes:title>Ov-murreds aamhtesen bïjre</itunes:title>
+      <itunes:summary>Daennie boelhkesne åadtjobe ånnetji ov-murreds aamhtesen bïjre goltelidh.</itunes:summary>
+      <itunes:duration>1087</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Mallorcaste Guovdageaidnuse</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_b6cc572c-8913-43d9-845e-06fcde38b448</link>
+      <description>Daennie boelhkesne åadtjobe juhtemi bïjre goltelidh.</description>
+      <guid isPermaLink="false">l_b6cc572c-8913-43d9-845e-06fcde38b448</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/b6cc572c-8913-43d9-845e-06fcde38b448_99ebfacf-56dd-4a78-8bfe-5d43d0accb31_ID192MP3.mp3" type="audio/mpeg" length="23886188"></enclosure>
+      <itunes:title>Mallorcaste Guovdageaidnuse</itunes:title>
+      <itunes:summary>Daennie boelhkesne åadtjobe juhtemi bïjre goltelidh.</itunes:summary>
+      <itunes:duration>995</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Bovtsigujmie rïpmedh</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_cbe953eb-365a-4254-bfc4-699dc08027a6</link>
+      <description>Daennie boelhkesne åådtjede goltelidh guktie lij gosse Nöörjen båatsoesaemieh Svöörjese rïpmin.</description>
+      <guid isPermaLink="false">l_cbe953eb-365a-4254-bfc4-699dc08027a6</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/cbe953eb-365a-4254-bfc4-699dc08027a6_01aec31b-bfa7-4041-bac4-da20de62ffb9_ID192MP3.mp3" type="audio/mpeg" length="30061484"></enclosure>
+      <itunes:title>Bovtsigujmie rïpmedh</itunes:title>
+      <itunes:summary>Daennie boelhkesne åådtjede goltelidh guktie lij gosse Nöörjen båatsoesaemieh Svöörjese rïpmin.</itunes:summary>
+      <itunes:duration>1252</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Åarjelsaemien båetije biejjie</title>
+      <link>https://radio.nrk.no/podkast/dejpelistie/l_dc648b91-113b-4e78-af3a-e2da2c932d05</link>
+      <description>Dennie voestes boelhkesne åådtjede åarjelsaemien gïelen bïjre goltelidh. Guktie gïelen båetien biejjien vååjnoe?</description>
+      <guid isPermaLink="false">l_dc648b91-113b-4e78-af3a-e2da2c932d05</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dejpelistie/dc648b91-113b-4e78-af3a-e2da2c932d05_45519ace-36a6-4a48-bf2a-9108b1c956ba_ID192MP3.mp3" type="audio/mpeg" length="37120364"></enclosure>
+      <itunes:title>Åarjelsaemien båetije biejjie</itunes:title>
+      <itunes:summary>Dennie voestes boelhkesne åådtjede åarjelsaemien gïelen bïjre goltelidh. Guktie gïelen båetien biejjien vååjnoe?</itunes:summary>
+      <itunes:duration>1546</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uA03sK7AjpQjgQpdmo9SgQQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+  </channel>
+</rss>

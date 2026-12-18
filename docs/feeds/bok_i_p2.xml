@@ -6,7 +6,7 @@
     <description>Møt aktuelle forfattere, hør dem fortelle om den nye boken sin, forfatterskapet og hvordan bøkene blir til. Ny episode hver fredag!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/bok_i_p2.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Åpen bok</title>
       <link>https://radio.nrk.no/podkast/bok_i_p2</link>
     </image>
+    <item>
+      <title>Aasne Linnestå-Jeg er ikke ferdig med Rjukan</title>
+      <link>https://radio.nrk.no/podkast/bok_i_p2/l_e5de29df-f39a-465d-b8a2-db0d5457011a</link>
+      <description>Forfatter og poet Aasne Linnestå er aktuell med boken &#34;Solen er en het juvel&#34; I dette intervjuet forteller hun om sin dype kjærlighet til hjemstedet Rjukan, hvorfor hun mener flere menn bør lese og hvorfor hun ikke trodde at hun hadde det i seg å skrive en hel roman.</description>
+      <guid isPermaLink="false">l_e5de29df-f39a-465d-b8a2-db0d5457011a</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/bok_i_p2/e5de29df-f39a-465d-b8a2-db0d5457011a_1a89bc22-4650-4e30-8003-9b570b5305f8_ID192MP3.mp3" type="audio/mpeg" length="81743084"></enclosure>
+      <itunes:title>Aasne Linnestå-Jeg er ikke ferdig med Rjukan</itunes:title>
+      <itunes:summary>Forfatter og poet Aasne Linnestå er aktuell med boken &#34;Solen er en het juvel&#34; I dette intervjuet forteller hun om sin dype kjærlighet til hjemstedet Rjukan, hvorfor hun mener flere menn bør lese og hvorfor hun ikke trodde at hun hadde det i seg å skrive en hel roman.</itunes:summary>
+      <itunes:duration>3405</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/wnBJFXk-xlOkHAe84Y3T6A4YLgQZDihIhgknE1pAezvg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Sigbjørn Skåden-Planterhaug er hjemme</title>
       <link>https://radio.nrk.no/podkast/bok_i_p2/l_8b43c1d4-0c07-41a6-8de9-b9b98bf40abc</link>

@@ -6,7 +6,7 @@
     <description>Hva er det som gjør enkelte så proppfulle av visjoner, giv og lidenskap? Vegard Larsen leter etter svar blant mennesker med unik drivkraft. </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 12:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:23:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/drivkraft.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Drivkraft</title>
       <link>https://radio.nrk.no/podkast/drivkraft</link>
     </image>
+    <item>
+      <title>Ingar Helge Gimle</title>
+      <link>https://radio.nrk.no/podkast/drivkraft/l_a718e3a5-1346-4e98-81ef-7dc78dfb71c2</link>
+      <description>Skuespilleren elsker å shoppe og leter etter tennis-skatter på Finn om natten. &#xA;</description>
+      <guid isPermaLink="false">l_a718e3a5-1346-4e98-81ef-7dc78dfb71c2</guid>
+      <pubDate>Thu, 17 Dec 2026 13:23:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/a718e3a5-1346-4e98-81ef-7dc78dfb71c2_a0d81697-93b2-4eef-b618-19745b016a27_ID192MP3.mp3" type="audio/mpeg" length="82410668"></enclosure>
+      <itunes:title>Ingar Helge Gimle</itunes:title>
+      <itunes:summary>Skuespilleren elsker å shoppe og leter etter tennis-skatter på Finn om natten. &#xA;</itunes:summary>
+      <itunes:duration>3433</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/2mf6JAVjPdjdY3YrWKLSbQsqFRLRDfhCIyZa-1Ikkc4g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Tone Damli</title>
       <link>https://radio.nrk.no/podkast/drivkraft/l_cdcf355e-66a8-4966-983e-dfed7a150d0b</link>

@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Trumps USA: Mye på spill</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_a60ad3f1-2f05-427e-93e3-d2b37fa201da</link>
+      <description>Vil Trumps veto stanse nye Epstein-avsløringer? Hva kom egentlig ut av G20-møtet i Florida? Ekspertene oppsummerer uka.</description>
+      <guid isPermaLink="false">l_a60ad3f1-2f05-427e-93e3-d2b37fa201da</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/a60ad3f1-2f05-427e-93e3-d2b37fa201da_2b2f3d79-87b1-400c-91c6-2228066a9001_ID192MP3.mp3" type="audio/mpeg" length="81403820"></enclosure>
+      <itunes:title>Trumps USA: Mye på spill</itunes:title>
+      <itunes:summary>Vil Trumps veto stanse nye Epstein-avsløringer? Hva kom egentlig ut av G20-møtet i Florida? Ekspertene oppsummerer uka.</itunes:summary>
+      <itunes:duration>3391</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/4ZuQ2X3Gm0-IgU-o0JE9tA9Etdz8J-7VIa4ZuE2KcLMQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Hummer og manerar</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_232a3d35-16ff-4166-982c-b5607e857963</link>

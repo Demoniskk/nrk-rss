@@ -6,7 +6,7 @@
     <description>For folk  som liker å vite litt mer</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/verdiboersen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Verdibørsen</title>
       <link>https://radio.nrk.no/podkast/verdiboersen</link>
     </image>
+    <item>
+      <title> Vi blir kvalt av regler</title>
+      <link>https://radio.nrk.no/podkast/verdiboersen/l_86df9398-a221-4125-a616-00c5ba1ba88e</link>
+      <description>Stadig flere regler, systemer og byråkrati gjør oss utslitte og ulykkelige, hevder tysk stjernesosiolog.</description>
+      <guid isPermaLink="false">l_86df9398-a221-4125-a616-00c5ba1ba88e</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/86df9398-a221-4125-a616-00c5ba1ba88e_a2c77f4a-cbd7-4d7b-ad71-1e112e5d3817_ID192MP3.mp3" type="audio/mpeg" length="38460716"></enclosure>
+      <itunes:title> Vi blir kvalt av regler</itunes:title>
+      <itunes:summary>Stadig flere regler, systemer og byråkrati gjør oss utslitte og ulykkelige, hevder tysk stjernesosiolog.</itunes:summary>
+      <itunes:duration>1602</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title> Norge - en uventet suksess (4:4)</title>
       <link>https://radio.nrk.no/podkast/verdiboersen/l_453fcbf0-493b-43e7-9ee4-3c0e36b9198a</link>

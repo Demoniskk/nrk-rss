@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Hjem til Lives  jul</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_d474cc62-a75e-47b6-85c3-e2413bdf62bc</link>
+      <description>På en typisk utfartsdag kjører Live og Ronny til Lives barndomshjem. Og de serverer lydsporet «hjem til jul» på veien. &#xA;</description>
+      <guid isPermaLink="false">l_d474cc62-a75e-47b6-85c3-e2413bdf62bc</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/d474cc62-a75e-47b6-85c3-e2413bdf62bc_da3171e7-fe01-44d1-873e-496ff6e27d15_ID192MP3.mp3" type="audio/mpeg" length="70835372"></enclosure>
+      <itunes:title>Hjem til Lives  jul</itunes:title>
+      <itunes:summary>På en typisk utfartsdag kjører Live og Ronny til Lives barndomshjem. Og de serverer lydsporet «hjem til jul» på veien. &#xA;</itunes:summary>
+      <itunes:duration>2951</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/IKu8oAxqSKg9gXH1j7zCPglaL69Cbbu2GotNu3XjOXmQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Nå er det kaos!</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_0b7e2313-146e-4565-939f-bca68a4dd097</link>

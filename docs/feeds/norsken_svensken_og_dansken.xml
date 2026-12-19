@@ -6,7 +6,7 @@
     <description>Svensken Åsa Linderborg, dansken Hassan Preisler og norsken Hilde Sandvik gir deg pan-skandinavisk familieterapi hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/norsken_svensken_og_dansken.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Norsken, svensken og dansken</title>
       <link>https://radio.nrk.no/podkast/norsken_svensken_og_dansken</link>
     </image>
+    <item>
+      <title>Røde linjer</title>
+      <link>https://radio.nrk.no/podkast/norsken_svensken_og_dansken/l_d179eb87-a25f-4ec3-938b-8c0c4c8c587a</link>
+      <description>Et vilt år nærmer seg slutten, og røde linjer har blitt krysset i hele Norden, men julen går sin skeive gang i våre land.</description>
+      <guid isPermaLink="false">l_d179eb87-a25f-4ec3-938b-8c0c4c8c587a</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/norsken_svensken_og_dansken/d179eb87-a25f-4ec3-938b-8c0c4c8c587a_dfefd7f7-388a-4366-8f47-a84510784cfe_ID192MP3.mp3" type="audio/mpeg" length="82160108"></enclosure>
+      <itunes:title>Røde linjer</itunes:title>
+      <itunes:summary>Et vilt år nærmer seg slutten, og røde linjer har blitt krysset i hele Norden, men julen går sin skeive gang i våre land.</itunes:summary>
+      <itunes:duration>3423</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Aktivistenes uke</title>
       <link>https://radio.nrk.no/podkast/norsken_svensken_og_dansken/l_7f216a50-40f9-4c40-9c25-1a7bacff0bf3</link>

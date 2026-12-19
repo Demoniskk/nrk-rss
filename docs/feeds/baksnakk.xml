@@ -6,7 +6,7 @@
     <description>Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Baksnakk</title>
       <link>https://radio.nrk.no/podkast/baksnakk</link>
     </image>
+    <item>
+      <title>Dodraugen, sprøyteskrekk og Sades egentlige navn</title>
+      <link>https://radio.nrk.no/podkast/baksnakk/l_869958bf-2bd0-481b-8ebe-f9711f46d804</link>
+      <description>Hvis du ikke var redd for dodraugen fra før, kommer du til å bli det nå.&#xA;&#xA;Send oss spørsmål i appen NRK Radio! :)</description>
+      <guid isPermaLink="false">l_869958bf-2bd0-481b-8ebe-f9711f46d804</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/869958bf-2bd0-481b-8ebe-f9711f46d804_979decb2-1c6e-467c-b57e-4c2849907128_ID192MP3.mp3" type="audio/mpeg" length="68446700"></enclosure>
+      <itunes:title>Dodraugen, sprøyteskrekk og Sades egentlige navn</itunes:title>
+      <itunes:summary>Hvis du ikke var redd for dodraugen fra før, kommer du til å bli det nå.&#xA;&#xA;Send oss spørsmål i appen NRK Radio! :)</itunes:summary>
+      <itunes:duration>2851</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Jule-rizz, guttevenner og misforstått humor</title>
       <link>https://radio.nrk.no/podkast/baksnakk/l_c17c700a-35af-4636-b94a-484d14c3b8b4</link>

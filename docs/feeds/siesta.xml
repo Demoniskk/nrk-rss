@@ -6,7 +6,7 @@
     <description>Anna, Daniel og Markus gir deg en pause fra alt det kjedelige i livet. Sånt lukter det svidd av.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/siesta.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Siesta</title>
       <link>https://radio.nrk.no/podkast/siesta</link>
     </image>
+    <item>
+      <title>Markus intervjuer Per Christian Ellefsen </title>
+      <link>https://radio.nrk.no/podkast/siesta/l_8d8d5697-4186-4f4c-9113-2bc73ccb345e</link>
+      <description>Rock Fjelstad skal lese juleevangeliet, hvem vinner siste Quizmasvang og Markus intervjuer skuespiller Per Christian Ellefsen. </description>
+      <guid isPermaLink="false">l_8d8d5697-4186-4f4c-9113-2bc73ccb345e</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/8d8d5697-4186-4f4c-9113-2bc73ccb345e_a1aaa10c-7f08-4980-9b5d-540ff6383a6d_ID192MP3.mp3" type="audio/mpeg" length="78652268"></enclosure>
+      <itunes:title>Markus intervjuer Per Christian Ellefsen </itunes:title>
+      <itunes:summary>Rock Fjelstad skal lese juleevangeliet, hvem vinner siste Quizmasvang og Markus intervjuer skuespiller Per Christian Ellefsen. </itunes:summary>
+      <itunes:duration>3277</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/b35koiEa24jQG1fj9byJ-Qvr0eT7TQBkn6wI0MiQj7Ow"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Årets beste vitser </title>
       <link>https://radio.nrk.no/podkast/siesta/l_ece70918-dc41-4464-82cf-17c76277a521</link>

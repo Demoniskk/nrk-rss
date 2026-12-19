@@ -6,7 +6,7 @@
     <description>Forum for funfacts, hard forskning og bedrevitenskap </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 08:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:14:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,84 @@
       <title>Abels tårn</title>
       <link>https://radio.nrk.no/podkast/abels_taarn</link>
     </image>
+    <item>
+      <title>Appendix 8 - Riemanns geometri</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_2960faa6-3790-4e90-80f8-aea9cebbb682</link>
+      <description>Matematikken Einstein trengte for å komme i mål. En fullstendig fryktløs idé fra en fryktelig redd mann. En idé som endra alt.</description>
+      <guid isPermaLink="false">l_2960faa6-3790-4e90-80f8-aea9cebbb682</guid>
+      <pubDate>Fri, 18 Dec 2026 09:14:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2960faa6-3790-4e90-80f8-aea9cebbb682_79624370-f79b-4f58-aa57-9bb4d6df5116_ID192MP3.mp3" type="audio/mpeg" length="46488428"></enclosure>
+      <itunes:title>Appendix 8 - Riemanns geometri</itunes:title>
+      <itunes:summary>Matematikken Einstein trengte for å komme i mål. En fullstendig fryktløs idé fra en fryktelig redd mann. En idé som endra alt.</itunes:summary>
+      <itunes:duration>1936</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Berlin. Krig, brudd og geometri (8:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_40d4ccda-8136-4787-b63a-6af836f35cc5</link>
+      <description>Einstein flytter til Berlin med Mileva, men ekteskapet tar slutt. Mens krigen bryter ut, jobber han intenst mot en generell teori.</description>
+      <guid isPermaLink="false">l_40d4ccda-8136-4787-b63a-6af836f35cc5</guid>
+      <pubDate>Fri, 18 Dec 2026 09:13:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/40d4ccda-8136-4787-b63a-6af836f35cc5_79ae4cd8-1442-4781-a61d-4bf7b9eedb0c_ID192MP3.mp3" type="audio/mpeg" length="54884204"></enclosure>
+      <itunes:title>Berlin. Krig, brudd og geometri (8:12)</itunes:title>
+      <itunes:summary>Einstein flytter til Berlin med Mileva, men ekteskapet tar slutt. Mens krigen bryter ut, jobber han intenst mot en generell teori.</itunes:summary>
+      <itunes:duration>2286</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Einsteins lykkeligste tanke (7:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_3b05caa3-8cf7-4313-89aa-7491c9547b83</link>
+      <description>Hvordan føles det å falle gjennom jorda? Om kimen til generell relativitet, gryende berømmelse og forbudt romanse.</description>
+      <guid isPermaLink="false">l_3b05caa3-8cf7-4313-89aa-7491c9547b83</guid>
+      <pubDate>Fri, 18 Dec 2026 09:12:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/3b05caa3-8cf7-4313-89aa-7491c9547b83_68f1511f-e0a7-48cf-a0fc-8e94b899dec6_ID192MP3.mp3" type="audio/mpeg" length="52015724"></enclosure>
+      <itunes:title>Einsteins lykkeligste tanke (7:12)</itunes:title>
+      <itunes:summary>Hvordan føles det å falle gjennom jorda? Om kimen til generell relativitet, gryende berømmelse og forbudt romanse.</itunes:summary>
+      <itunes:duration>2167</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Appendix 6 -  Inn i materien</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_fe086f49-2a06-4acb-9b05-7df604d4c825</link>
+      <description>Hva betyr det egentlig at masse = energi? Og hvordan kom Einstein fram til det? </description>
+      <guid isPermaLink="false">l_fe086f49-2a06-4acb-9b05-7df604d4c825</guid>
+      <pubDate>Fri, 18 Dec 2026 09:11:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/fe086f49-2a06-4acb-9b05-7df604d4c825_c5c62878-d489-4c9a-909e-f935b5499935_ID192MP3.mp3" type="audio/mpeg" length="24285356"></enclosure>
+      <itunes:title>Appendix 6 -  Inn i materien</itunes:title>
+      <itunes:summary>Hva betyr det egentlig at masse = energi? Og hvordan kom Einstein fram til det? </itunes:summary>
+      <itunes:duration>1011</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Atombomben og E=mc2 (6:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_9c16f89b-43fc-4945-a373-038a73d70bac</link>
+      <description>Om verdens mest berømte ligning. Er Einstein ansvarlig for atombomben?</description>
+      <guid isPermaLink="false">l_9c16f89b-43fc-4945-a373-038a73d70bac</guid>
+      <pubDate>Fri, 18 Dec 2026 09:10:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/9c16f89b-43fc-4945-a373-038a73d70bac_9f7cb95a-c73f-4edf-87fa-1d18be4cbb5e_ID192MP3.mp3" type="audio/mpeg" length="49101740"></enclosure>
+      <itunes:title>Atombomben og E=mc2 (6:12)</itunes:title>
+      <itunes:summary>Om verdens mest berømte ligning. Er Einstein ansvarlig for atombomben?</itunes:summary>
+      <itunes:duration>2045</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Appendix 5 - En reise til universets ende</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_66d5c6d4-ec70-422c-b597-7b7facf1f9ac</link>
+      <description>Hva 1905-artikkelen egentlig sa. Om romtiden, og om reiser i 99.99% av lyshastigheten. </description>
+      <guid isPermaLink="false">l_66d5c6d4-ec70-422c-b597-7b7facf1f9ac</guid>
+      <pubDate>Fri, 18 Dec 2026 09:09:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/66d5c6d4-ec70-422c-b597-7b7facf1f9ac_12ec6d60-39e0-4e5f-837a-2399df57c29b_ID192MP3.mp3" type="audio/mpeg" length="48015980"></enclosure>
+      <itunes:title>Appendix 5 - En reise til universets ende</itunes:title>
+      <itunes:summary>Hva 1905-artikkelen egentlig sa. Om romtiden, og om reiser i 99.99% av lyshastigheten. </itunes:summary>
+      <itunes:duration>2000</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Spesiell relativitetsteori (5:12)</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_b2095884-7514-4955-9f17-c196ea8845e9</link>

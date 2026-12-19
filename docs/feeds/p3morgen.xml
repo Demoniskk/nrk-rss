@@ -6,7 +6,7 @@
     <description>Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>P3morgen for B-mennesker</title>
       <link>https://radio.nrk.no/podkast/p3morgen</link>
     </image>
+    <item>
+      <title>Ho-Ho-Haaland</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_29ccdfe1-f4f4-4160-ad93-a7f5c3302a17</link>
+      <description>Haaland har kledd seg ut som nisse og gledet små barn, men hva skal til for å være en god julenisse? Vi tar imot nissetips fra deg!</description>
+      <guid isPermaLink="false">l_29ccdfe1-f4f4-4160-ad93-a7f5c3302a17</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/29ccdfe1-f4f4-4160-ad93-a7f5c3302a17_ac5fd59e-8680-4bc5-b2ec-38ffd164fd03_ID192MP3.mp3" type="audio/mpeg" length="63429164"></enclosure>
+      <itunes:title>Ho-Ho-Haaland</itunes:title>
+      <itunes:summary>Haaland har kledd seg ut som nisse og gledet små barn, men hva skal til for å være en god julenisse? Vi tar imot nissetips fra deg!</itunes:summary>
+      <itunes:duration>2642</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/0mfKIEkmo68ZWtlT5Y1ojg4bHVBRb0zfiD00FUo_bWWw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Skuffende gleder</title>
       <link>https://radio.nrk.no/podkast/p3morgen/l_092d9ee8-b922-4656-b1cd-672580b815f1</link>

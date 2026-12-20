@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Trolldeig og Zimmermann</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_e9ad779e-b2d1-4617-851b-2e1c739a742f</link>
+      <description>Det rakner fullstendig når Live skal lage barndommens trolldeig. Heldigvis kan live musikk fra Zimmermann stå for julestemningen.</description>
+      <guid isPermaLink="false">l_e9ad779e-b2d1-4617-851b-2e1c739a742f</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/e9ad779e-b2d1-4617-851b-2e1c739a742f_1f160d80-023c-4ca0-ac61-9e9ee3639e40_ID192MP3.mp3" type="audio/mpeg" length="47081132"></enclosure>
+      <itunes:title>Trolldeig og Zimmermann</itunes:title>
+      <itunes:summary>Det rakner fullstendig når Live skal lage barndommens trolldeig. Heldigvis kan live musikk fra Zimmermann stå for julestemningen.</itunes:summary>
+      <itunes:duration>1961</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/zg6Ur5K8rFMuqovDj00Njgr1whnS-A02jJR-KV2ohHIw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Hjem til Lives  jul</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_d474cc62-a75e-47b6-85c3-e2413bdf62bc</link>

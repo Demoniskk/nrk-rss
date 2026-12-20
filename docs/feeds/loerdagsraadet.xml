@@ -6,7 +6,7 @@
     <description>Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 11:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lørdagsrådet</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet</link>
     </image>
+    <item>
+      <title>Høydepunkter fra 2025 - nr. 13</title>
+      <link>https://radio.nrk.no/podkast/loerdagsraadet/l_84ee798c-2eb2-496c-93de-8f42b300f9e1</link>
+      <description>Rådgivere er: Hilde Skaar / Hans Olav Brenner / Marlene Stavrum / Tete Lidbom / Ella Marie Hætta Isaksen / Håvard Lilleheie / Trond-Viggo Torgersen / Marte Bratberg / Olli Wermskog</description>
+      <guid isPermaLink="false">l_84ee798c-2eb2-496c-93de-8f42b300f9e1</guid>
+      <pubDate>Sat, 19 Dec 2026 11:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/84ee798c-2eb2-496c-93de-8f42b300f9e1_7d81a3ac-1983-4911-b87f-0c11b9f74d87_ID192MP3.mp3" type="audio/mpeg" length="140311340"></enclosure>
+      <itunes:title>Høydepunkter fra 2025 - nr. 13</itunes:title>
+      <itunes:summary>Rådgivere er: Hilde Skaar / Hans Olav Brenner / Marlene Stavrum / Tete Lidbom / Ella Marie Hætta Isaksen / Håvard Lilleheie / Trond-Viggo Torgersen / Marte Bratberg / Olli Wermskog</itunes:summary>
+      <itunes:duration>5846</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/sMxLsuFaNFBBmKJXuT2L6g6EwwmgKMvBujBOVc4N01pw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Mia Hundvin / Henrik Fladseth / Kristin Jess Rodin</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet/l_914cf70f-1dfe-46c0-9889-dd19a70e786f</link>

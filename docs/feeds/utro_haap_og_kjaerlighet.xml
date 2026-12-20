@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Panelet: Tindertips og rumpemaske</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_84440bcf-d044-4b9a-98f0-7a47c02b9a7d</link>
+      <description>Jonas synger julen inn, og Kai Thomas har med overraskelser. Panelet diskuterer: Hvor mye skal man tilpasse seg partnerens verdier?</description>
+      <guid isPermaLink="false">l_84440bcf-d044-4b9a-98f0-7a47c02b9a7d</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/84440bcf-d044-4b9a-98f0-7a47c02b9a7d_fb9988a9-f8a5-4db4-b46d-810a31f55556_ID192MP3.mp3" type="audio/mpeg" length="60981164"></enclosure>
+      <itunes:title>Panelet: Tindertips og rumpemaske</itunes:title>
+      <itunes:summary>Jonas synger julen inn, og Kai Thomas har med overraskelser. Panelet diskuterer: Hvor mye skal man tilpasse seg partnerens verdier?</itunes:summary>
+      <itunes:duration>2540</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/yJWGnGgnz8jzvPiGxbqKuQ_PjVBl4VqtDjjmQwLlbNQw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Wanda Mashadi: Prioritere dating?</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_08408340-3607-4fd0-b420-26739fba29ab</link>

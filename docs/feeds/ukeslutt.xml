@@ -6,7 +6,7 @@
     <description>Ukeslutt er nyhetsavdelingens lørdagsmagasin. Her får du et skråblikk på nyhetsuka, med friske reportasjer og aktuelle gjester.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ukeslutt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ukeslutt</title>
       <link>https://radio.nrk.no/podkast/ukeslutt</link>
     </image>
+    <item>
+      <title>Støre vil skjerme barna</title>
+      <link>https://radio.nrk.no/podkast/ukeslutt/l_53189e64-719a-46bc-a51d-502bbd9a6a4b</link>
+      <description>Men hva vil aldersgrense på some bety?</description>
+      <guid isPermaLink="false">l_53189e64-719a-46bc-a51d-502bbd9a6a4b</guid>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ukeslutt/53189e64-719a-46bc-a51d-502bbd9a6a4b_e60e30bd-b764-49d7-9bb1-fa7db64e637d_ID192MP3.mp3" type="audio/mpeg" length="82986092"></enclosure>
+      <itunes:title>Støre vil skjerme barna</itunes:title>
+      <itunes:summary>Men hva vil aldersgrense på some bety?</itunes:summary>
+      <itunes:duration>3457</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/07rGnpjPEyJ_aBJ4ONA4aAqfoRLI0UqMBt21mMk8hRfQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Vedum i denim</title>
       <link>https://radio.nrk.no/podkast/ukeslutt/l_dfe9bfd4-7815-410b-a4dc-8b4b62070b44</link>

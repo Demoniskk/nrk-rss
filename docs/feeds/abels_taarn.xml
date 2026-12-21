@@ -6,7 +6,7 @@
     <description>Forum for funfacts, hard forskning og bedrevitenskap </description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 08:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/abels_taarn.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Abels tårn</title>
       <link>https://radio.nrk.no/podkast/abels_taarn</link>
     </image>
+    <item>
+      <title>Troen på opiater</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_4d0ac99f-3158-4c98-be51-dc05d39a0528</link>
+      <description>Ny norsk forskning viser at vi opiater ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.</description>
+      <guid isPermaLink="false">l_4d0ac99f-3158-4c98-be51-dc05d39a0528</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3" type="audio/mpeg" length="39559724"></enclosure>
+      <itunes:title>Troen på opiater</itunes:title>
+      <itunes:summary>Ny norsk forskning viser at vi opiater ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.</itunes:summary>
+      <itunes:duration>1648</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Appendix 8 - Riemanns geometri</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_2960faa6-3790-4e90-80f8-aea9cebbb682</link>

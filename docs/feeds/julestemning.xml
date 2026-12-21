@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Finalekakenes kamp</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_d468fbbd-b21b-4fa3-ade7-4c517acf369b</link>
+      <description>Det julebukkes, det spises krum, det spises smult, Live gruer seg til orgelkonsert og Ronny drar 20 år tilbake til Halden.</description>
+      <guid isPermaLink="false">l_d468fbbd-b21b-4fa3-ade7-4c517acf369b</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/d468fbbd-b21b-4fa3-ade7-4c517acf369b_dd4e7b82-60c3-4c29-ab38-a34e5872c30a_ID192MP3.mp3" type="audio/mpeg" length="47600108"></enclosure>
+      <itunes:title>Finalekakenes kamp</itunes:title>
+      <itunes:summary>Det julebukkes, det spises krum, det spises smult, Live gruer seg til orgelkonsert og Ronny drar 20 år tilbake til Halden.</itunes:summary>
+      <itunes:duration>1983</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/YvNnzBkEM9FZbSqand-Vgw6b832FIY-zFQKvEKnSui2Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Trolldeig og Zimmermann</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_e9ad779e-b2d1-4617-851b-2e1c739a742f</link>

@@ -6,7 +6,7 @@
     <description>En tenketank for folk med lav intelligens.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baade_erlend_og_steinar_.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Både Erlend og Steinar </title>
       <link>https://radio.nrk.no/podkast/baade_erlend_og_steinar_</link>
     </image>
+    <item>
+      <title>Har vi mistet magefølelsen?</title>
+      <link>https://radio.nrk.no/podkast/baade_erlend_og_steinar_/l_2cb017de-3f1c-4050-b035-e5a932f5b89d</link>
+      <description>Holder samfunnet på å miste magefølelsen?  Hvordan sitter man maskulint på annen manns fang? Og må et trylletriks til 23 000 kroner virke hver gang?</description>
+      <guid isPermaLink="false">l_2cb017de-3f1c-4050-b035-e5a932f5b89d</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baade_erlend_og_steinar_/2cb017de-3f1c-4050-b035-e5a932f5b89d_a28f800a-eafa-4d40-9aae-16c8c2244cad_ID192MP3.mp3" type="audio/mpeg" length="69915500"></enclosure>
+      <itunes:title>Har vi mistet magefølelsen?</itunes:title>
+      <itunes:summary>Holder samfunnet på å miste magefølelsen?  Hvordan sitter man maskulint på annen manns fang? Og må et trylletriks til 23 000 kroner virke hver gang?</itunes:summary>
+      <itunes:duration>2913</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/3WxYncwSqVxuY0BpYXabVg5x2SPyAoBqor20gUhn3UEA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>En flytende tenketank</title>
       <link>https://radio.nrk.no/podkast/baade_erlend_og_steinar_/l_9b4f52f1-e154-44b2-bbca-2ec285167728</link>

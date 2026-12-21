@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Kan Senterpartiet skifte side?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_0969dae4-5856-4ea0-ad56-7e1b7c169000</link>
+      <description>Avtroppende Sp-leder Trygve Slagsvold Vedum sto trygt på Arbeiderpartiets side. Men har Jonas Gahr Støre grunn til å frykte at Senterpartiet hopper over til høyresiden når partiet velger ny leder til våren?  &#xA;</description>
+      <guid isPermaLink="false">l_0969dae4-5856-4ea0-ad56-7e1b7c169000</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/0969dae4-5856-4ea0-ad56-7e1b7c169000_87dd4a81-23a0-4477-9a8d-6fa1f87f6a9e_ID192MP3.mp3" type="audio/mpeg" length="21726188"></enclosure>
+      <itunes:title>Kan Senterpartiet skifte side?</itunes:title>
+      <itunes:summary>Avtroppende Sp-leder Trygve Slagsvold Vedum sto trygt på Arbeiderpartiets side. Men har Jonas Gahr Støre grunn til å frykte at Senterpartiet hopper over til høyresiden når partiet velger ny leder til våren?  &#xA;</itunes:summary>
+      <itunes:duration>905</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Pt_HVwHp3O6jNdHZAEeCOQB9gVk1PSZgdIXVg03K2IBQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Nytt gruvehåp i Kirkenes?</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_6c81a8f5-e488-4ca8-857d-ef3b0ea45e5b</link>

@@ -6,7 +6,7 @@
     <description>Hverdagen er full av ting å bli glad av, det gjelder bare å legge merke til dem. Hver mandag i 52 uker presenterer vi en ny kilde til begeistring.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kilder_til_begeistring.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kilder til begeistring</title>
       <link>https://radio.nrk.no/podkast/kilder_til_begeistring</link>
     </image>
+    <item>
+      <title>Når saksen begynner å gli gjennom papiret.</title>
+      <link>https://radio.nrk.no/podkast/kilder_til_begeistring/l_edbd33a5-2244-4902-b8d0-20d2936049b5</link>
+      <description>Saksen er så kort og innpakningspapiret er så bredt.</description>
+      <guid isPermaLink="false">l_edbd33a5-2244-4902-b8d0-20d2936049b5</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kilder_til_begeistring/edbd33a5-2244-4902-b8d0-20d2936049b5_5fff3d6a-abf7-49ad-8e3d-d48cc78450e3_ID192MP3.mp3" type="audio/mpeg" length="1828268"></enclosure>
+      <itunes:title>Når saksen begynner å gli gjennom papiret.</itunes:title>
+      <itunes:summary>Saksen er så kort og innpakningspapiret er så bredt.</itunes:summary>
+      <itunes:duration>76</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/agcsllb2T_NRgXgM0DzURwv6oZRRuDHQh9iC2bqh19lQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Nys</title>
       <link>https://radio.nrk.no/podkast/kilder_til_begeistring/l_7f332110-1227-4c3e-b828-e8668dee7275</link>

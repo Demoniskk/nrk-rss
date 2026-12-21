@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Artist piska i Iran: Slik trossa ho styret</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_3d0931a7-6355-4d60-a156-d6919d42d3ee</link>
+      <description>Parastoo Ahmadi la ut songvideoar på youtube. Det enda i ei brutal straff.</description>
+      <guid isPermaLink="false">l_3d0931a7-6355-4d60-a156-d6919d42d3ee</guid>
+      <pubDate>Mon, 21 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/3d0931a7-6355-4d60-a156-d6919d42d3ee_afcf84d4-945e-4f6e-9ead-0bcf12451a03_ID192MP3.mp3" type="audio/mpeg" length="28817900"></enclosure>
+      <itunes:title>Artist piska i Iran: Slik trossa ho styret</itunes:title>
+      <itunes:summary>Parastoo Ahmadi la ut songvideoar på youtube. Det enda i ei brutal straff.</itunes:summary>
+      <itunes:duration>1200</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/HBPhtB3MxC7Mp1jiBbOtSAOxZTk4jevcNaCKAQNowLoA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Dommedag og dødsfall: Elitesekten i New York</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_3b08be5b-1c47-4386-8546-6cb766b9a103</link>

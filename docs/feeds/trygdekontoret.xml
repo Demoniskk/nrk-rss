@@ -6,7 +6,7 @@
     <description>Thomas Seltzer med gjester gir deg kvalifisert synsing og ren kvasi-idioti som gjør deg opplyst og forvirret.  &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/trygdekontoret.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Trygdekontoret</title>
       <link>https://radio.nrk.no/podkast/trygdekontoret</link>
     </image>
+    <item>
+      <title>Tater</title>
+      <link>https://radio.nrk.no/podkast/trygdekontoret/l_01255647-34c3-4a8d-b7fa-367dc855f501</link>
+      <description>Musiker, kulturformidler og barnebarn av «Tater-Milla»; Nora Christin Pettersen er tater på heltid.</description>
+      <guid isPermaLink="false">l_01255647-34c3-4a8d-b7fa-367dc855f501</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/01255647-34c3-4a8d-b7fa-367dc855f501_266b8ae2-8ddd-44df-90e1-e5ae54aa12f5_ID192MP3.mp3" type="audio/mpeg" length="77641388"></enclosure>
+      <itunes:title>Tater</itunes:title>
+      <itunes:summary>Musiker, kulturformidler og barnebarn av «Tater-Milla»; Nora Christin Pettersen er tater på heltid.</itunes:summary>
+      <itunes:duration>3235</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/gLPtBx6HjK_64ITk7RtGzAzRejAjMvrA_GTrOKoFCIGA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Blekingegadebanden</title>
       <link>https://radio.nrk.no/podkast/trygdekontoret/l_24b5c018-8cca-4b42-b8fa-4fa5180c6487</link>

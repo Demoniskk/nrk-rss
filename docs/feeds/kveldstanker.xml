@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Tøflene- med Lena Lindahl</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_105b631c-af1b-40f4-8ea2-6a8e5bdf14d6</link>
+      <description>- Et nissebesøk på julaften er et deilig mysterium for barn, forteller Lena Lindahl.</description>
+      <guid isPermaLink="false">l_105b631c-af1b-40f4-8ea2-6a8e5bdf14d6</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/105b631c-af1b-40f4-8ea2-6a8e5bdf14d6_77831003-438e-4b30-b78e-bb70230e0a9b_ID192MP3.mp3" type="audio/mpeg" length="4496300"></enclosure>
+      <itunes:title>Tøflene- med Lena Lindahl</itunes:title>
+      <itunes:summary>- Et nissebesøk på julaften er et deilig mysterium for barn, forteller Lena Lindahl.</itunes:summary>
+      <itunes:duration>187</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+    <item>
+      <title>Juleminner - med Miriam Våga</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_c16dfac7-7969-4d6f-8503-bb5fb1638421</link>
+      <description>- Jeg har heldigvis massevis av uperfekte juleminner, forteller Miriam Våga</description>
+      <guid isPermaLink="false">l_c16dfac7-7969-4d6f-8503-bb5fb1638421</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/c16dfac7-7969-4d6f-8503-bb5fb1638421_82958fd5-b240-4cc6-b69d-85347bc7f797_ID192MP3.mp3" type="audio/mpeg" length="4117868"></enclosure>
+      <itunes:title>Juleminner - med Miriam Våga</itunes:title>
+      <itunes:summary>- Jeg har heldigvis massevis av uperfekte juleminner, forteller Miriam Våga</itunes:summary>
+      <itunes:duration>171</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/aRIlWUZUajBD9lC3JJ6E8wiojXQUNgH2B41RSpAPMxIQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Grøt - med Lia Ciobanu Andresen</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_b8aa958c-1d87-4a0d-a808-640e9e622ca2</link>

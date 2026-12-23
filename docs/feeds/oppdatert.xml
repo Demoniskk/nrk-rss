@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Drapsgåte: Juleklassikerens mørke historie</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_d71fe775-3f74-4d8e-a18e-263d69b9fe17</link>
+      <description>Den ikoniske sangen kjent fra «Hjemme Alene» var egentlig ikke en julelåt.</description>
+      <guid isPermaLink="false">l_d71fe775-3f74-4d8e-a18e-263d69b9fe17</guid>
+      <pubDate>Wed, 23 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/d71fe775-3f74-4d8e-a18e-263d69b9fe17_41979d2f-69ee-476a-814d-3d5bbaca6c10_ID192MP3.mp3" type="audio/mpeg" length="24383276"></enclosure>
+      <itunes:title>Drapsgåte: Juleklassikerens mørke historie</itunes:title>
+      <itunes:summary>Den ikoniske sangen kjent fra «Hjemme Alene» var egentlig ikke en julelåt.</itunes:summary>
+      <itunes:duration>1015</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/pRQKcD9-45FOLAtMTy9zPAb8t-jPDA0F6bbOlsMhW_jg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Historien om Anne-dukken: Slik ble vi livreddere</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_578eea07-06a3-49ec-9f8d-e6d32a92de1f</link>
+      <description>Hjerte- og lungeredning (HLR) på en dukke er én ting. Silje opplevde det i virkeligheten.</description>
+      <guid isPermaLink="false">l_578eea07-06a3-49ec-9f8d-e6d32a92de1f</guid>
+      <pubDate>Tue, 22 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/578eea07-06a3-49ec-9f8d-e6d32a92de1f_97609d6b-27b3-4dee-b468-f74f0e302fed_ID192MP3.mp3" type="audio/mpeg" length="26517932"></enclosure>
+      <itunes:title>Historien om Anne-dukken: Slik ble vi livreddere</itunes:title>
+      <itunes:summary>Hjerte- og lungeredning (HLR) på en dukke er én ting. Silje opplevde det i virkeligheten.</itunes:summary>
+      <itunes:duration>1104</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/_cj8e7u48WMDL2Jrf03AcAsBwDn7tIEDTuyZDwykDYdg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Artist piska i Iran: Slik trossa ho styret</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_3d0931a7-6355-4d60-a156-d6919d42d3ee</link>

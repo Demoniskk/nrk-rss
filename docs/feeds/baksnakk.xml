@@ -6,7 +6,7 @@
     <description>Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Baksnakk</title>
       <link>https://radio.nrk.no/podkast/baksnakk</link>
     </image>
+    <item>
+      <title>Langtidsstekt grillpølse og romjul-starterpack</title>
+      <link>https://radio.nrk.no/podkast/baksnakk/l_5adaa389-b81f-451f-968a-314742604e0a</link>
+      <description>Milie har blitt Grinchen, Sade drømmer om en perfekt julaften og Sofie loser deg gjennom både badebomber og lange bilturer.&#xA;&#xA;Send oss spørsmål i appen NRK Radio, og ha en god jul! :)</description>
+      <guid isPermaLink="false">l_5adaa389-b81f-451f-968a-314742604e0a</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/5adaa389-b81f-451f-968a-314742604e0a_b7ca873a-ced0-4490-bc3b-e316bebc7fbf_ID192MP3.mp3" type="audio/mpeg" length="60509420"></enclosure>
+      <itunes:title>Langtidsstekt grillpølse og romjul-starterpack</itunes:title>
+      <itunes:summary>Milie har blitt Grinchen, Sade drømmer om en perfekt julaften og Sofie loser deg gjennom både badebomber og lange bilturer.&#xA;&#xA;Send oss spørsmål i appen NRK Radio, og ha en god jul! :)</itunes:summary>
+      <itunes:duration>2521</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Dodraugen, sprøyteskrekk og Sades egentlige navn</title>
       <link>https://radio.nrk.no/podkast/baksnakk/l_869958bf-2bd0-481b-8ebe-f9711f46d804</link>

@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Slik blir juleværet</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_2bfef8c5-c0e9-452c-af26-c26dccda9053</link>
+      <description>Og Donald Trump har møtt Israels nye statsminister. </description>
+      <guid isPermaLink="false">l_2bfef8c5-c0e9-452c-af26-c26dccda9053</guid>
+      <pubDate>Wed, 23 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/2bfef8c5-c0e9-452c-af26-c26dccda9053_573de775-c3ad-4c07-9539-b992502f8bf9_ID192MP3.mp3" type="audio/mpeg" length="9132524"></enclosure>
+      <itunes:title>Slik blir juleværet</itunes:title>
+      <itunes:summary>Og Donald Trump har møtt Israels nye statsminister. </itunes:summary>
+      <itunes:duration>380</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/XfZw8Bkp87t1ZCheGon3sQ_VzIlUFiHZtJHKyufHrVAA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Kvinner mer redde for invasjon enn menn</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_7c42674d-0b32-4e1f-a8f1-fb8323162ed5</link>
+      <description>Og flere unge gir penger til veldedige formål.</description>
+      <guid isPermaLink="false">l_7c42674d-0b32-4e1f-a8f1-fb8323162ed5</guid>
+      <pubDate>Tue, 22 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/7c42674d-0b32-4e1f-a8f1-fb8323162ed5_18f2081e-6235-4e60-a5af-ca5ee6f2f8df_ID192MP3.mp3" type="audio/mpeg" length="7937900"></enclosure>
+      <itunes:title>Kvinner mer redde for invasjon enn menn</itunes:title>
+      <itunes:summary>Og flere unge gir penger til veldedige formål.</itunes:summary>
+      <itunes:duration>330</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/sV6hV4S9cwl0CrILyQ1oGQEmLDgbQee4-3bND8g23g1g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Slår alarm om gaver fra Temu</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_c99427b4-3cb5-4bdf-9e9f-eebef1a15389</link>

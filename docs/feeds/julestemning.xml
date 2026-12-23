@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Grøt og kåte gummibjørner</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_9eefa001-15a1-4139-814b-fa1cab4b23e1</link>
+      <description>Det blir grøten før grøten, Ronny utsettes for årets nest siste badebombekalender-luke, og Lives britiske gamle dame dukker opp. </description>
+      <guid isPermaLink="false">l_9eefa001-15a1-4139-814b-fa1cab4b23e1</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/9eefa001-15a1-4139-814b-fa1cab4b23e1_92e4155c-4060-49b7-9ab1-caa08a4a6739_ID192MP3.mp3" type="audio/mpeg" length="45259244"></enclosure>
+      <itunes:title>Grøt og kåte gummibjørner</itunes:title>
+      <itunes:summary>Det blir grøten før grøten, Ronny utsettes for årets nest siste badebombekalender-luke, og Lives britiske gamle dame dukker opp. </itunes:summary>
+      <itunes:duration>1885</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/4X3YrIB0iC4bclvb2xhQoAwJ66-gAaM4yL3_SiWq2D5A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
+    <item>
+      <title>Lives orgelkonsert</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_db022798-0104-431d-8d25-d0598ba8900e</link>
+      <description>Live har debutert som organist i Oslo domkirke. Og i badebombekalenderen blir enda en sensuell klassiker krysset med Alf Prøysen.</description>
+      <guid isPermaLink="false">l_db022798-0104-431d-8d25-d0598ba8900e</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/db022798-0104-431d-8d25-d0598ba8900e_a92188a2-8101-4ab7-8e5c-cc53cb8dcc15_ID192MP3.mp3" type="audio/mpeg" length="45865196"></enclosure>
+      <itunes:title>Lives orgelkonsert</itunes:title>
+      <itunes:summary>Live har debutert som organist i Oslo domkirke. Og i badebombekalenderen blir enda en sensuell klassiker krysset med Alf Prøysen.</itunes:summary>
+      <itunes:duration>1910</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/nLbtMRznOysESZWiLKd62wXZVWxgjim0tRtnlfaP_fgw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Finalekakenes kamp</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_d468fbbd-b21b-4fa3-ade7-4c517acf369b</link>

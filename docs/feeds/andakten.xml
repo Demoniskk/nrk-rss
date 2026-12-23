@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Valget - Torbjørn Olsen</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_697d6b28-9572-4209-9c18-4944a55ef96c</link>
+      <description>Det er viktig for mange å finne det fineste juletreet. Denne jakten kan ha en interessant parallell.</description>
+      <guid isPermaLink="false">l_697d6b28-9572-4209-9c18-4944a55ef96c</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/697d6b28-9572-4209-9c18-4944a55ef96c_cbf8e07f-9f90-4014-afbc-6207c53a3ccc_ID192MP3.mp3" type="audio/mpeg" length="5807276"></enclosure>
+      <itunes:title>Valget - Torbjørn Olsen</itunes:title>
+      <itunes:summary>Det er viktig for mange å finne det fineste juletreet. Denne jakten kan ha en interessant parallell.</itunes:summary>
+      <itunes:duration>241</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ovvCwmShs5e5MKJutrIJHQ42FoPCxqcg95-V-esiVkLA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>For mye - Torbjørn Olsen</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_0fe91102-973f-4474-98c5-ed8176cdf710</link>
+      <description>Å ta for hardt i kan ødelegge det viktigste poenget du vil formidle. Men også lage nye, gode poeng.</description>
+      <guid isPermaLink="false">l_0fe91102-973f-4474-98c5-ed8176cdf710</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/0fe91102-973f-4474-98c5-ed8176cdf710_bf149077-d410-4361-ac13-4bd00cc334ac_ID192MP3.mp3" type="audio/mpeg" length="5809580"></enclosure>
+      <itunes:title>For mye - Torbjørn Olsen</itunes:title>
+      <itunes:summary>Å ta for hardt i kan ødelegge det viktigste poenget du vil formidle. Men også lage nye, gode poeng.</itunes:summary>
+      <itunes:duration>241</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ovvCwmShs5e5MKJutrIJHQ42FoPCxqcg95-V-esiVkLA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Kvalifikasjon - Torbjørn Olsen</title>
       <link>https://radio.nrk.no/podkast/andakten/l_69298ccc-4ed2-4749-aa62-f0efa72a9b16</link>

@@ -6,7 +6,7 @@
     <description>Galskap, korrupsjon og andre lættis temaer får du av MAR-gjengen. Abu, Anders, Galvan, Sandeep og Tara blikker verden og diskuterer helt usensurert.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/med_all_respekt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Med all respekt</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt</link>
     </image>
+    <item>
+      <title>Feirer jul med fotlenke og sopelime</title>
+      <link>https://radio.nrk.no/podkast/med_all_respekt/l_6daf5214-a89b-4eb3-8077-33b8f3c281a4</link>
+      <description>Abu drikker gløgg, og det blir julequiz. Sandeep beklager rotet med Sinterklaas og Zwarte Piet.&#xA;&#xA;</description>
+      <guid isPermaLink="false">l_6daf5214-a89b-4eb3-8077-33b8f3c281a4</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/6daf5214-a89b-4eb3-8077-33b8f3c281a4_6d15b5d9-b8be-437b-af14-7a1daa807b01_ID192MP3.mp3" type="audio/mpeg" length="33402860"></enclosure>
+      <itunes:title>Feirer jul med fotlenke og sopelime</itunes:title>
+      <itunes:summary>Abu drikker gløgg, og det blir julequiz. Sandeep beklager rotet med Sinterklaas og Zwarte Piet.&#xA;&#xA;</itunes:summary>
+      <itunes:duration>1391</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>På besøk inni bestefar</title>
+      <link>https://radio.nrk.no/podkast/med_all_respekt/l_05d862b7-e17d-4da2-aed5-00d639bd67a9</link>
+      <description>Er jakten på nyresteinen en julefilm? Han er jo tross alt på besøk INNI bestefaren sin, i jula! </description>
+      <guid isPermaLink="false">l_05d862b7-e17d-4da2-aed5-00d639bd67a9</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/05d862b7-e17d-4da2-aed5-00d639bd67a9_fe0919ab-0a41-44ca-a4df-cf60569d2114_ID192MP3.mp3" type="audio/mpeg" length="25895852"></enclosure>
+      <itunes:title>På besøk inni bestefar</itunes:title>
+      <itunes:summary>Er jakten på nyresteinen en julefilm? Han er jo tross alt på besøk INNI bestefaren sin, i jula! </itunes:summary>
+      <itunes:duration>1078</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Abu går full doomerism</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt/l_4b9736ad-5ca4-4c64-a084-0b674332fe78</link>

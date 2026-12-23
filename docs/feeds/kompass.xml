@@ -6,7 +6,7 @@
     <description>Pål Plassen utforskar trua, livssynet og verdiane vi navigerer etter i samfunnet.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:45:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kompass.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kompass</title>
       <link>https://radio.nrk.no/podkast/kompass</link>
     </image>
+    <item>
+      <title>Mitt spesielle 2026: Elpida Stojcevska</title>
+      <link>https://radio.nrk.no/podkast/kompass/l_1de7f374-16e4-438c-a89a-40b880bafcdb</link>
+      <description>2026 ble et stort år for LIS-skuespiller Elpida Stojcevska. Hun spiller den dyktige, men egenrådige Petra i den populære serien. Hvordan var det å gjøre sin første TV-rolle med så kjente skuespillere?</description>
+      <guid isPermaLink="false">l_1de7f374-16e4-438c-a89a-40b880bafcdb</guid>
+      <pubDate>Tue, 22 Dec 2026 12:45:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/1de7f374-16e4-438c-a89a-40b880bafcdb_1cb814f1-74ef-46db-82e9-003217640bdb_ID192MP3.mp3" type="audio/mpeg" length="37016684"></enclosure>
+      <itunes:title>Mitt spesielle 2026: Elpida Stojcevska</itunes:title>
+      <itunes:summary>2026 ble et stort år for LIS-skuespiller Elpida Stojcevska. Hun spiller den dyktige, men egenrådige Petra i den populære serien. Hvordan var det å gjøre sin første TV-rolle med så kjente skuespillere?</itunes:summary>
+      <itunes:duration>1542</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/_xXZDiYPwlxIEK0R8udW0QCxiUI38BolTDqWdPodOYtg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Mitt spesielle 2026: Sunniva Gylver</title>
       <link>https://radio.nrk.no/podkast/kompass/l_abe826a0-ee2e-4001-aea0-a88ec7bc9bf1</link>

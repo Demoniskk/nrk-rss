@@ -6,7 +6,7 @@
     <description>Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Dagsnytt 18</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten</link>
     </image>
+    <item>
+      <title>Trump møter Eisenkot</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_4e837cf7-43fa-43ff-b5e1-24a46eb41856</link>
+      <description>Israels nyvalgte statsminister møter USAs president for første gang.</description>
+      <guid isPermaLink="false">l_4e837cf7-43fa-43ff-b5e1-24a46eb41856</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/4e837cf7-43fa-43ff-b5e1-24a46eb41856_d7a66c9c-14ca-4a87-a878-628ec202ff05_ID192MP3.mp3" type="audio/mpeg" length="84938156"></enclosure>
+      <itunes:title>Trump møter Eisenkot</itunes:title>
+      <itunes:summary>Israels nyvalgte statsminister møter USAs president for første gang.</itunes:summary>
+      <itunes:duration>3539</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/zMTP6sz8bwjBOxUX-qSHmQPYUnDSSyDO230JJEly981Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Endringer i regjeringen</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_85a8bcc5-1686-4545-a748-9f59b2d18dfc</link>
+      <description>Rune Støstad (54) er landets nye landbruks- og matminister, Nils Kristen Sandtrøen (37) går tilbake til Stortinget</description>
+      <guid isPermaLink="false">l_85a8bcc5-1686-4545-a748-9f59b2d18dfc</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/85a8bcc5-1686-4545-a748-9f59b2d18dfc_2b522c28-6bee-48b2-9fc9-aa641fe4c9c3_ID192MP3.mp3" type="audio/mpeg" length="85034924"></enclosure>
+      <itunes:title>Endringer i regjeringen</itunes:title>
+      <itunes:summary>Rune Støstad (54) er landets nye landbruks- og matminister, Nils Kristen Sandtrøen (37) går tilbake til Stortinget</itunes:summary>
+      <itunes:duration>3543</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/0GMIT2Gb0KQfkG4gM8eIiAx88Ba9eW3j8boytsfYzTOQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Regjeringen ber kommunene vente med å behandle innsynskrav</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_a5b9a9fd-7ea6-4a89-b4e2-f43f112dd195</link>

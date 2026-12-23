@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>EU vil forby sleipe salgstriks</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_0a6a2d2b-ac8b-4a07-9066-06aba718f52c</link>
+      <description>«Skynd deg! Akkurat nå ser 14 andre på denne genseren.»  Nå vil EU stramme inn reglene for hvilke knep markedsførerne bruker mot oss.&#xA;</description>
+      <guid isPermaLink="false">l_0a6a2d2b-ac8b-4a07-9066-06aba718f52c</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/0a6a2d2b-ac8b-4a07-9066-06aba718f52c_552d8639-4744-4608-ae26-88bfa8505ada_ID192MP3.mp3" type="audio/mpeg" length="33768044"></enclosure>
+      <itunes:title>EU vil forby sleipe salgstriks</itunes:title>
+      <itunes:summary>«Skynd deg! Akkurat nå ser 14 andre på denne genseren.»  Nå vil EU stramme inn reglene for hvilke knep markedsførerne bruker mot oss.&#xA;</itunes:summary>
+      <itunes:duration>1406</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/U39__kWyWtgXhBjskFoe-AQiT33vogPR1rDrHfv6Zr2w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Korrespondentens år i Ukraina</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_390516aa-67fe-43f0-82e3-fdc7bdd227bc</link>
+      <description>Året 2026 har blitt omtalt som den verste siden krigen startet. Hvordan er det å være korrespondent og leve med krigen tett på?</description>
+      <guid isPermaLink="false">l_390516aa-67fe-43f0-82e3-fdc7bdd227bc</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/390516aa-67fe-43f0-82e3-fdc7bdd227bc_e974e197-dfef-4e38-966e-f6ce12341202_ID192MP3.mp3" type="audio/mpeg" length="41370092"></enclosure>
+      <itunes:title>Korrespondentens år i Ukraina</itunes:title>
+      <itunes:summary>Året 2026 har blitt omtalt som den verste siden krigen startet. Hvordan er det å være korrespondent og leve med krigen tett på?</itunes:summary>
+      <itunes:duration>1723</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/pfFXwS3XsvDERQE6IxUG9AoeibEL3w5SmZMJuxBeOOqw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Trumps USA: Mye på spill</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_a60ad3f1-2f05-427e-93e3-d2b37fa201da</link>

@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Sunniva Gylver: Å elske og å miste</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_5ea786e8-c280-4a1c-a564-ecbd40ddc3dc</link>
+      <description>Biskopen forteller om oppveksten, ekteskapet og sorgen etter tapet av ektemannen.</description>
+      <guid isPermaLink="false">l_5ea786e8-c280-4a1c-a564-ecbd40ddc3dc</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/5ea786e8-c280-4a1c-a564-ecbd40ddc3dc_03a8db03-e7a1-4756-b528-7c45f0d67a4e_ID192MP3.mp3" type="audio/mpeg" length="76828076"></enclosure>
+      <itunes:title>Sunniva Gylver: Å elske og å miste</itunes:title>
+      <itunes:summary>Biskopen forteller om oppveksten, ekteskapet og sorgen etter tapet av ektemannen.</itunes:summary>
+      <itunes:duration>3201</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/V7uFluF-6GqGa96afW-Vlw1QTbpoih4_Zc2KvEv_MGXA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Panelet: Tindertips og rumpemaske</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_84440bcf-d044-4b9a-98f0-7a47c02b9a7d</link>

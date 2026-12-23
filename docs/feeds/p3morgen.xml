@@ -6,7 +6,7 @@
     <description>Start dagen, formiddagen eller ettermiddagen med vår eksklusive podkast for B-mennesker. Høydepunkter fra radiosendingene hver lørdag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 08:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:05:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/p3morgen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,34 @@
       <title>P3morgen for B-mennesker</title>
       <link>https://radio.nrk.no/podkast/p3morgen</link>
     </image>
+    <item>
+      <title>Mia Hundvin sin motivasjonstale til det nye året</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_343cdc46-3ee2-4b0e-8aec-5bfda925f534</link>
+      <description>Jonas kjøper alt han vil ha rett før jul, Arin ser «Grevinnen og hovmesteren» for første gang, og Mia Hundvin er på besøk og gir oss en motivasjonstale til det nye året</description>
+      <guid isPermaLink="false">l_343cdc46-3ee2-4b0e-8aec-5bfda925f534</guid>
+      <pubDate>Wed, 23 Dec 2026 09:05:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/343cdc46-3ee2-4b0e-8aec-5bfda925f534_1a2359a3-194b-441c-b9de-72c715feadd4_ID192MP3.mp3" type="audio/mpeg" length="66953708"></enclosure>
+      <itunes:title>Mia Hundvin sin motivasjonstale til det nye året</itunes:title>
+      <itunes:summary>Jonas kjøper alt han vil ha rett før jul, Arin ser «Grevinnen og hovmesteren» for første gang, og Mia Hundvin er på besøk og gir oss en motivasjonstale til det nye året</itunes:summary>
+      <itunes:duration>2789</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/kZAyjnGrrEWtpVZlMi5-sQ3SvswWbxAcpjxeeUj4HGPQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
+    <item>
+      <title>Hennings russiske juletradisjon</title>
+      <link>https://radio.nrk.no/podkast/p3morgen/l_4632a93b-8fc0-4545-b299-fa0d7ca56cfa</link>
+      <description>Henning har en juletradisjon som han har lånt av en russisk musikkgruppe. Kan det være noe for Arin og Jonas?</description>
+      <guid isPermaLink="false">l_4632a93b-8fc0-4545-b299-fa0d7ca56cfa</guid>
+      <pubDate>Tue, 22 Dec 2026 09:05:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/4632a93b-8fc0-4545-b299-fa0d7ca56cfa_5201eedc-dd27-4cfa-bc29-08060690e4bc_ID192MP3.mp3" type="audio/mpeg" length="59724332"></enclosure>
+      <itunes:title>Hennings russiske juletradisjon</itunes:title>
+      <itunes:summary>Henning har en juletradisjon som han har lånt av en russisk musikkgruppe. Kan det være noe for Arin og Jonas?</itunes:summary>
+      <itunes:duration>2488</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/gcTo-vFakk-FCCzKXGAmagYyWE4Nmtp69xmttTkeGHTg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Arin skjønner ikke adventskalenderen sin</title>
       <link>https://radio.nrk.no/podkast/p3morgen/l_d7dff4af-cab2-4cb1-b5dc-c581f4c12d0f</link>

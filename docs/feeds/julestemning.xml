@@ -6,7 +6,7 @@
     <description>Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/julestemning.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Julestemning med Live og Ronny</title>
       <link>https://radio.nrk.no/podkast/julestemning</link>
     </image>
+    <item>
+      <title>Deilig er jorden-potpurri</title>
+      <link>https://radio.nrk.no/podkast/julestemning/l_50ead0af-ae37-48a2-9fe8-d9c1bb95c32d</link>
+      <description>Julekakevinneren avsløres, Live synger Askepott-sangen på norsk, og lytterne deler sin “deilig er jorden”-lyd. God jul!</description>
+      <guid isPermaLink="false">l_50ead0af-ae37-48a2-9fe8-d9c1bb95c32d</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/50ead0af-ae37-48a2-9fe8-d9c1bb95c32d_0d29bc9f-cb22-4028-935e-4eb877b45fdc_ID192MP3.mp3" type="audio/mpeg" length="48545900"></enclosure>
+      <itunes:title>Deilig er jorden-potpurri</itunes:title>
+      <itunes:summary>Julekakevinneren avsløres, Live synger Askepott-sangen på norsk, og lytterne deler sin “deilig er jorden”-lyd. God jul!</itunes:summary>
+      <itunes:duration>2022</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/wgHZ1cmM2-3k7uBXlGV6iwcHI8qEAO_BkzoW1QJlsy8g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 2026">2026</podcast:season>
+    </item>
     <item>
       <title>Grøt og kåte gummibjørner</title>
       <link>https://radio.nrk.no/podkast/julestemning/l_9eefa001-15a1-4139-814b-fa1cab4b23e1</link>

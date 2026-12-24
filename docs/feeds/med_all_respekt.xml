@@ -6,7 +6,7 @@
     <description>Galskap, korrupsjon og andre lættis temaer får du av MAR-gjengen. Abu, Anders, Galvan, Sandeep og Tara blikker verden og diskuterer helt usensurert.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/med_all_respekt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Med all respekt</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt</link>
     </image>
+    <item>
+      <title>Hva faen er myrra?</title>
+      <link>https://radio.nrk.no/podkast/med_all_respekt/l_5c08b0c8-4b34-44af-bc18-dc3ea4c859b5</link>
+      <description>Julefreden senker seg på helt feil måte når Kong Haakons juletale fra 1942 sporer helt av. &#xA;Petter Stordalen ringer inn for å ønske seg akebrett med ratt </description>
+      <guid isPermaLink="false">l_5c08b0c8-4b34-44af-bc18-dc3ea4c859b5</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/5c08b0c8-4b34-44af-bc18-dc3ea4c859b5_7556c87b-cdd8-4ce8-b515-84a9fc59391a_ID192MP3.mp3" type="audio/mpeg" length="24200108"></enclosure>
+      <itunes:title>Hva faen er myrra?</itunes:title>
+      <itunes:summary>Julefreden senker seg på helt feil måte når Kong Haakons juletale fra 1942 sporer helt av. &#xA;Petter Stordalen ringer inn for å ønske seg akebrett med ratt </itunes:summary>
+      <itunes:duration>1008</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Feirer jul med fotlenke og sopelime</title>
       <link>https://radio.nrk.no/podkast/med_all_respekt/l_6daf5214-a89b-4eb3-8077-33b8f3c281a4</link>

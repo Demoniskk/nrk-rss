@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Fullt - Torbjørn Olsen</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_8770bce4-5647-4298-a4a7-93b9fddf9fde</link>
+      <description>Mange MÅ i kirka på juleaften for å få den rette stemningen. Fulle kirker og mye folk kan gi den som er prest en stri tørn.</description>
+      <guid isPermaLink="false">l_8770bce4-5647-4298-a4a7-93b9fddf9fde</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/8770bce4-5647-4298-a4a7-93b9fddf9fde_89ebef11-9888-47ca-919b-b85fa0202ce0_ID192MP3.mp3" type="audio/mpeg" length="5915564"></enclosure>
+      <itunes:title>Fullt - Torbjørn Olsen</itunes:title>
+      <itunes:summary>Mange MÅ i kirka på juleaften for å få den rette stemningen. Fulle kirker og mye folk kan gi den som er prest en stri tørn.</itunes:summary>
+      <itunes:duration>246</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ovvCwmShs5e5MKJutrIJHQ42FoPCxqcg95-V-esiVkLA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Valget - Torbjørn Olsen</title>
       <link>https://radio.nrk.no/podkast/andakten/l_697d6b28-9572-4209-9c18-4944a55ef96c</link>

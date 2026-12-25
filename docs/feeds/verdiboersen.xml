@@ -6,7 +6,7 @@
     <description>For folk  som liker å vite litt mer</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/verdiboersen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,19 @@
       <title>Verdibørsen</title>
       <link>https://radio.nrk.no/podkast/verdiboersen</link>
     </image>
+    <item>
+      <title> Frans av Assisi - verdens mest berømte helgen</title>
+      <link>https://radio.nrk.no/podkast/verdiboersen/l_f05eedd8-9d5d-49fb-a00c-4a5220f0ead1</link>
+      <description>Frans var født rik, men valgte fattigdommen.</description>
+      <guid isPermaLink="false">l_f05eedd8-9d5d-49fb-a00c-4a5220f0ead1</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/f05eedd8-9d5d-49fb-a00c-4a5220f0ead1_fa0ff774-d666-4356-84d0-d677760e998b_ID192MP3.mp3" type="audio/mpeg" length="42924140"></enclosure>
+      <itunes:title> Frans av Assisi - verdens mest berømte helgen</itunes:title>
+      <itunes:summary>Frans var født rik, men valgte fattigdommen.</itunes:summary>
+      <itunes:duration>1788</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title> Vi blir kvalt av regler</title>
       <link>https://radio.nrk.no/podkast/verdiboersen/l_86df9398-a221-4125-a616-00c5ba1ba88e</link>

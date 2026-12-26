@@ -6,7 +6,7 @@
     <description>En ukentlig flukt fra hverdagen! Sketsjer, hyss og spik med Christian Mikkelsen, Olav Svarstad Haugland og Emil Berntsen.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/blaatur.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Blåtur</title>
       <link>https://radio.nrk.no/podkast/blaatur</link>
     </image>
+    <item>
+      <title>En gave fra oss</title>
+      <link>https://radio.nrk.no/podkast/blaatur/l_0f3a0f39-0e95-4da2-9e3d-8ca72794ed71</link>
+      <description>Julespesial! Under bonustreet ligger Nattønsket, Gjett prisen og mye, mye mer. Gledelig jul.</description>
+      <guid isPermaLink="false">l_0f3a0f39-0e95-4da2-9e3d-8ca72794ed71</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/blaatur/0f3a0f39-0e95-4da2-9e3d-8ca72794ed71_85977254-8798-48ab-8ada-94dce5d44d1c_ID192MP3.mp3" type="audio/mpeg" length="69167276"></enclosure>
+      <itunes:title>En gave fra oss</itunes:title>
+      <itunes:summary>Julespesial! Under bonustreet ligger Nattønsket, Gjett prisen og mye, mye mer. Gledelig jul.</itunes:summary>
+      <itunes:duration>2881</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Æsj</title>
       <link>https://radio.nrk.no/podkast/blaatur/l_ccb0b8e3-c404-4301-aad9-f7012679c427</link>

@@ -6,7 +6,7 @@
     <description>Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 10:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lørdagsrådet</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet</link>
     </image>
+    <item>
+      <title>Høydepunkter fra 2026 - nr. 1</title>
+      <link>https://radio.nrk.no/podkast/loerdagsraadet/l_3f021638-6f51-41ec-a553-64b22212becb</link>
+      <description>Rådgivere er: Steinar Sagen / Kristine Grændsen / Jonis Josef / Pernille Sørensen / Tore Sagen / Adelina Ibishi / Nora Svenningsen / Karsten Blomvik / Janne Rønningen</description>
+      <guid isPermaLink="false">l_3f021638-6f51-41ec-a553-64b22212becb</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/3f021638-6f51-41ec-a553-64b22212becb_e6e5c2c0-db66-411d-8561-9eebbd272420_ID192MP3.mp3" type="audio/mpeg" length="144472940"></enclosure>
+      <itunes:title>Høydepunkter fra 2026 - nr. 1</itunes:title>
+      <itunes:summary>Rådgivere er: Steinar Sagen / Kristine Grændsen / Jonis Josef / Pernille Sørensen / Tore Sagen / Adelina Ibishi / Nora Svenningsen / Karsten Blomvik / Janne Rønningen</itunes:summary>
+      <itunes:duration>6019</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/sMxLsuFaNFBBmKJXuT2L6g6EwwmgKMvBujBOVc4N01pw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Høydepunkter fra 2025 - nr. 13</title>
       <link>https://radio.nrk.no/podkast/loerdagsraadet/l_84ee798c-2eb2-496c-93de-8f42b300f9e1</link>

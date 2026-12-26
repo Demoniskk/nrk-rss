@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T10:41:03Z",
-  "latest_episode": "2026-12-25T05:00:00Z",
+  "generated_at": "2026-12-26T10:07:15Z",
+  "latest_episode": "2026-12-26T08:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 237,
-  "episode_count": 60814,
+  "episode_count": 60816,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -176,10 +176,10 @@
       "description": "En ukentlig flukt fra hverdagen! Sketsjer, hyss og spik med Christian Mikkelsen, Olav Svarstad Haugland og Emil Berntsen.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA",
-      "episode_count": 43,
+      "episode_count": 44,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/blaatur.xml",
       "nrk_url": "https://radio.nrk.no/podkast/blaatur",
-      "latest_episode": "2026-12-22T05:00:00Z"
+      "latest_episode": "2026-12-26T05:00:00Z"
     },
     {
       "id": "brannbamsen_bjoernis",
@@ -1298,10 +1298,10 @@
       "description": "Hver uke blar tre (mer eller mindre) kvalifiserte rådgivere i sitt livserfaringsarkiv for å hjelpe deg. Lurer du på om du skal gjøre det slutt, er naboen din en tyrann eller er du håpløst forelsket? Vi skal prøve å gi deg gode råd.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/sMxLsuFaNFBBmKJXuT2L6g6EwwmgKMvBujBOVc4N01pw",
-      "episode_count": 981,
+      "episode_count": 982,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/loerdagsraadet.xml",
       "nrk_url": "https://radio.nrk.no/podkast/loerdagsraadet",
-      "latest_episode": "2026-12-19T10:30:00Z"
+      "latest_episode": "2026-12-26T08:00:00Z"
     },
     {
       "id": "manin_ja_danin",

@@ -6,7 +6,7 @@
     <description>Ukeslutt er nyhetsavdelingens lørdagsmagasin. Her får du et skråblikk på nyhetsuka, med friske reportasjer og aktuelle gjester.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ukeslutt.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ukeslutt</title>
       <link>https://radio.nrk.no/podkast/ukeslutt</link>
     </image>
+    <item>
+      <title>Årskavalkade Ukeslutt 2026</title>
+      <link>https://radio.nrk.no/podkast/ukeslutt/l_73207466-3865-4f5d-b598-44fe75d7f42a</link>
+      <description>Ukeslutt oppsummerer året på en time</description>
+      <guid isPermaLink="false">l_73207466-3865-4f5d-b598-44fe75d7f42a</guid>
+      <pubDate>Sat, 26 Dec 2026 14:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ukeslutt/73207466-3865-4f5d-b598-44fe75d7f42a_195c84e5-6326-4770-96fb-a78c87c87cbc_ID192MP3.mp3" type="audio/mpeg" length="82173356"></enclosure>
+      <itunes:title>Årskavalkade Ukeslutt 2026</itunes:title>
+      <itunes:summary>Ukeslutt oppsummerer året på en time</itunes:summary>
+      <itunes:duration>3423</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/UaxXdtuJzs3hRXmYOCWt5gOVkzZ-jm5LzW6RyIcYlXJA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Støre vil skjerme barna</title>
       <link>https://radio.nrk.no/podkast/ukeslutt/l_53189e64-719a-46bc-a51d-502bbd9a6a4b</link>

@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Panelet: Ensomhet</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_aa85cd80-7365-4f0f-82ca-09a679b84cb4</link>
+      <description>Kan man være ensom i parforholdet? Panelet og psykolog Jan-Ole Hesselberg snakker om ensomhet, både i forhold og som singel.</description>
+      <guid isPermaLink="false">l_aa85cd80-7365-4f0f-82ca-09a679b84cb4</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/aa85cd80-7365-4f0f-82ca-09a679b84cb4_a638ff1c-57e5-485e-a561-fbc2654fdfdf_ID192MP3.mp3" type="audio/mpeg" length="89665964"></enclosure>
+      <itunes:title>Panelet: Ensomhet</itunes:title>
+      <itunes:summary>Kan man være ensom i parforholdet? Panelet og psykolog Jan-Ole Hesselberg snakker om ensomhet, både i forhold og som singel.</itunes:summary>
+      <itunes:duration>3736</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/xvITeIOWhvAGMurbf-p_EwtOMBlFZBirQb5YrALmomYg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Sunniva Gylver: Å elske og å miste</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_5ea786e8-c280-4a1c-a564-ecbd40ddc3dc</link>

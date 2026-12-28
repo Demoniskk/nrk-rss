@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Studentdrapene i Idaho: Saken som rystet USA</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_fad1318f-f279-4845-811f-f688697b31c2</link>
+      <description>Mens politiet jaktet på en gjerningsperson, utspilte det seg en helt annen jakt på sosiale medier.</description>
+      <guid isPermaLink="false">l_fad1318f-f279-4845-811f-f688697b31c2</guid>
+      <pubDate>Mon, 28 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/fad1318f-f279-4845-811f-f688697b31c2_3b9853d2-475b-4734-b038-4070d11a4f3c_ID192MP3.mp3" type="audio/mpeg" length="36715436"></enclosure>
+      <itunes:title>Studentdrapene i Idaho: Saken som rystet USA</itunes:title>
+      <itunes:summary>Mens politiet jaktet på en gjerningsperson, utspilte det seg en helt annen jakt på sosiale medier.</itunes:summary>
+      <itunes:duration>1529</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/nf1ZACHcXxEv3NoxbU12XwcZag8KFwwhJrW0qH9oF3BA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Drapsgåte: Juleklassikerens mørke historie</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_d71fe775-3f74-4d8e-a18e-263d69b9fe17</link>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Årets øyeblikk: Hva husker du best?</title>
+    <link>https://radio.nrk.no/podkast/rets_oeyeblikk_hva_husker_du_best</link>
+    <description>Sportsåret 2026 ble et av tidenes mest minnerike, men hvilket øyeblikk var størst? Therese Johaug, Mia Hundvin, Andrine Hegerberg og Jan Petter Saltvedt tar rangeringen – og litt til. </description>
+    <language>no</language>
+    <copyright>NRK</copyright>
+    <lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <generator>nrk-rss</generator>
+    <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/rets_oeyeblikk_hva_husker_du_best.xml" rel="self" type="application/rss+xml"></atom:link>
+    <itunes:author>NRK</itunes:author>
+    <itunes:summary>Sportsåret 2026 ble et av tidenes mest minnerike, men hvilket øyeblikk var størst? Therese Johaug, Mia Hundvin, Andrine Hegerberg og Jan Petter Saltvedt tar rangeringen – og litt til. </itunes:summary>
+    <itunes:owner>
+      <itunes:name>NRK</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://gfx.nrk.no/Af6kVnsMQIPKkzgTkMyFewmz76SZtpQ-FbAgwLA1rzlQ"></itunes:image>
+    <itunes:category text="Sports"></itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <image>
+      <url>https://gfx.nrk.no/Af6kVnsMQIPKkzgTkMyFewmz76SZtpQ-FbAgwLA1rzlQ</url>
+      <title>Årets øyeblikk: Hva husker du best?</title>
+      <link>https://radio.nrk.no/podkast/rets_oeyeblikk_hva_husker_du_best</link>
+    </image>
+    <item>
+      <title>Idrettsåret: Beste øyeblikk og største hakeslepp</title>
+      <link>https://radio.nrk.no/podkast/rets_oeyeblikk_hva_husker_du_best/l_55579a27-2386-4efb-8c99-b6930effcd2c</link>
+      <description>Det ble et av tidenes sportsår, men hvilket øyeblikk var størst? Therese Johaug, Mia Hundvin, Andrine Hegerberg og Jan Petter Saltvedt tar rangeringen og kårer også årets &#34;hva i all verden skjedde nå&#34;-øyeblikk.</description>
+      <guid isPermaLink="false">l_55579a27-2386-4efb-8c99-b6930effcd2c</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/rets_oeyeblikk_hva_husker_du_best/55579a27-2386-4efb-8c99-b6930effcd2c_b375ee8e-a7ef-4cf2-8035-884d28470880_ID192MP3.mp3" type="audio/mpeg" length="82081196"></enclosure>
+      <itunes:title>Idrettsåret: Beste øyeblikk og største hakeslepp</itunes:title>
+      <itunes:summary>Det ble et av tidenes sportsår, men hvilket øyeblikk var størst? Therese Johaug, Mia Hundvin, Andrine Hegerberg og Jan Petter Saltvedt tar rangeringen og kårer også årets &#34;hva i all verden skjedde nå&#34;-øyeblikk.</itunes:summary>
+      <itunes:duration>3419</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Af6kVnsMQIPKkzgTkMyFewmz76SZtpQ-FbAgwLA1rzlQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
+  </channel>
+</rss>

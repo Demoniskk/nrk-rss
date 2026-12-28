@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Lite parti, stor makt</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_0eeaa094-a4c0-4ce8-ae48-38fa6116fb08</link>
+      <description>MDGs budsjettgjennomslag førte til debatt om små partiers makt.&#xA;Er for eksempel en sperregrense på fire prosent for lav? Eller sørger den for at flere blir hørt?</description>
+      <guid isPermaLink="false">l_0eeaa094-a4c0-4ce8-ae48-38fa6116fb08</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/0eeaa094-a4c0-4ce8-ae48-38fa6116fb08_36bcf1ca-2291-4460-8349-be4c5c1cbfb9_ID192MP3.mp3" type="audio/mpeg" length="21693932"></enclosure>
+      <itunes:title>Lite parti, stor makt</itunes:title>
+      <itunes:summary>MDGs budsjettgjennomslag førte til debatt om små partiers makt.&#xA;Er for eksempel en sperregrense på fire prosent for lav? Eller sørger den for at flere blir hørt?</itunes:summary>
+      <itunes:duration>903</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/tuIA_hd1sSH0ENms6ancEAH9qEzPeZL3MorD_ZfRqCKg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Borgerfredens sammenbrudd</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_efb4719b-5427-4ad6-8e86-81c93baac576</link>

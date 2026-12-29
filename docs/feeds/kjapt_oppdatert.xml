@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Flere fordømmer USA etter angrep</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_c4b6a4b4-dde1-4302-aa46-65df768efcd2</link>
+      <description>Og har du huska å hente pakkene dine på posten?</description>
+      <guid isPermaLink="false">l_c4b6a4b4-dde1-4302-aa46-65df768efcd2</guid>
+      <pubDate>Tue, 29 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/c4b6a4b4-dde1-4302-aa46-65df768efcd2_60a289f9-2c1c-4d5b-ad1a-10a7a5d892f7_ID192MP3.mp3" type="audio/mpeg" length="6533036"></enclosure>
+      <itunes:title>Flere fordømmer USA etter angrep</itunes:title>
+      <itunes:summary>Og har du huska å hente pakkene dine på posten?</itunes:summary>
+      <itunes:duration>272</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/TX489biJRWnNNjs1E62XzA6YTUm7WvKzyWZbdQe0PMtw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Missil skutt ned i Finland: – Ser tegn på at Russland har rotet det til</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_ad1d1419-c5c5-465c-b563-4579437ea971</link>

@@ -6,7 +6,7 @@
     <description>Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. &#xA;&#xA;&#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Ekko</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram</link>
     </image>
+    <item>
+      <title>Krig og håp i Midtausten</title>
+      <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_8481b4c6-548b-442d-9ffb-c87475140b45</link>
+      <description>Krig i Iran, håp i Syria og eit eksklusivt intervju. NRKs yngste korrespondent, Aida Khorami, oppsummerer eit intenst år.</description>
+      <guid isPermaLink="false">l_8481b4c6-548b-442d-9ffb-c87475140b45</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/8481b4c6-548b-442d-9ffb-c87475140b45_1763c6db-dcf9-424b-879d-d70f094cfd37_ID192MP3.mp3" type="audio/mpeg" length="51817004"></enclosure>
+      <itunes:title>Krig og håp i Midtausten</itunes:title>
+      <itunes:summary>Krig i Iran, håp i Syria og eit eksklusivt intervju. NRKs yngste korrespondent, Aida Khorami, oppsummerer eit intenst år.</itunes:summary>
+      <itunes:duration>2158</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/qpodELb9xdY_IIq7xRYDmgp4mlVZdFhPco8pKRcbMYew"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Europa i endring – kva no?</title>
       <link>https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_ae3a6bf5-894a-44b2-ac22-aa185ded03c4</link>

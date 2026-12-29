@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Etiopia - med Svein Sæter</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_053c97f0-3dc1-4178-88fe-60928039948a</link>
+      <description>Etiopia er eit land med kvite prikkar, fortel forfattaren Svein Sæter. Han har møtt 12 år gamle Alem som lagar dei.</description>
+      <guid isPermaLink="false">l_053c97f0-3dc1-4178-88fe-60928039948a</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/053c97f0-3dc1-4178-88fe-60928039948a_5851bc8c-4f1d-47ef-b14a-6e2d7bb8d600_ID192MP3.mp3" type="audio/mpeg" length="4767020"></enclosure>
+      <itunes:title>Etiopia - med Svein Sæter</itunes:title>
+      <itunes:summary>Etiopia er eit land med kvite prikkar, fortel forfattaren Svein Sæter. Han har møtt 12 år gamle Alem som lagar dei.</itunes:summary>
+      <itunes:duration>198</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/5wWhHh0P4y7wm8X5dNHN4ANDF_rZAE1cpXHMxj7Dsy7A"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Eventyrfuglen - med Terje Torkildsen</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_d2b15708-77b9-4155-be6f-e55dc6c77937</link>

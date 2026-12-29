@@ -6,7 +6,7 @@
     <description>Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Utro, håp og kjærlighet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet</link>
     </image>
+    <item>
+      <title>Selene Lie: Fra sjalu til trygg</title>
+      <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_54f1b3c3-88f8-4f39-8df4-ed187145d9c2</link>
+      <description>Selene Lie slet med sjalusi. Med hjelp fra en psykolog fant hun tryggheten – og kjærligheten hun nå skal stifte familie med.</description>
+      <guid isPermaLink="false">l_54f1b3c3-88f8-4f39-8df4-ed187145d9c2</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/54f1b3c3-88f8-4f39-8df4-ed187145d9c2_eea58da7-0e09-4928-b02e-226e47cb7082_ID192MP3.mp3" type="audio/mpeg" length="70417772"></enclosure>
+      <itunes:title>Selene Lie: Fra sjalu til trygg</itunes:title>
+      <itunes:summary>Selene Lie slet med sjalusi. Med hjelp fra en psykolog fant hun tryggheten – og kjærligheten hun nå skal stifte familie med.</itunes:summary>
+      <itunes:duration>2934</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/h7HbU6qwHZPVf5RD5Fnl1gZEyHhAIhM5e27Fa4flJ59g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Panelet: Ensomhet</title>
       <link>https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet/l_aa85cd80-7365-4f0f-82ca-09a679b84cb4</link>

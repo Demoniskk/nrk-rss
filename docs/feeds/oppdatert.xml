@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Harila slo verdensrekord – så kom anklagene</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_da6d437d-d25f-4edd-b2f9-12eadadc6f7a</link>
+      <description>Fjellklatrer Kristin Harila forteller om rekorder, dødsfall og rykter.</description>
+      <guid isPermaLink="false">l_da6d437d-d25f-4edd-b2f9-12eadadc6f7a</guid>
+      <pubDate>Tue, 29 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/da6d437d-d25f-4edd-b2f9-12eadadc6f7a_c2d42db7-63e1-42aa-9562-c7e1b97310a4_ID192MP3.mp3" type="audio/mpeg" length="23716844"></enclosure>
+      <itunes:title>Harila slo verdensrekord – så kom anklagene</itunes:title>
+      <itunes:summary>Fjellklatrer Kristin Harila forteller om rekorder, dødsfall og rykter.</itunes:summary>
+      <itunes:duration>988</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/l9RkVqOoDJ5nXFA8HDZMdg2dvn5czR4isvPJpOw6aUSw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Studentdrapene i Idaho: Saken som rystet USA</title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_fad1318f-f279-4845-811f-f688697b31c2</link>

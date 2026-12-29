@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Romjulsdrøm - Lene Gåsvatn</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_d5f323ec-005b-49f6-8778-0833d4a15bb2</link>
+      <description>Prøysens &#34;Romjulsdrøm&#34; rommer så mange, viktige dimensjoner. Hvem er for eksempel dennne broren i 5. klasse?</description>
+      <guid isPermaLink="false">l_d5f323ec-005b-49f6-8778-0833d4a15bb2</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/d5f323ec-005b-49f6-8778-0833d4a15bb2_b2d53836-29d2-4ab8-b629-7a0210fe5d41_ID192MP3.mp3" type="audio/mpeg" length="6458156"></enclosure>
+      <itunes:title>Romjulsdrøm - Lene Gåsvatn</itunes:title>
+      <itunes:summary>Prøysens &#34;Romjulsdrøm&#34; rommer så mange, viktige dimensjoner. Hvem er for eksempel dennne broren i 5. klasse?</itunes:summary>
+      <itunes:duration>269</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/EypWyGffGvIjnnP0XW8S5AVrDSgGijRTooUSLiBMan6w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Mors gaver - Lene Gåsvatn</title>
       <link>https://radio.nrk.no/podkast/andakten/l_19a92c83-d602-46db-b263-7c5004403a54</link>

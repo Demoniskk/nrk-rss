@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T11:38:56Z",
-  "latest_episode": "2026-12-28T07:00:00Z",
+  "generated_at": "2026-12-29T11:06:04Z",
+  "latest_episode": "2026-12-29T07:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 238,
-  "episode_count": 60827,
+  "episode_count": 60836,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -44,10 +44,10 @@
       "description": "Hverdagsfunderinger over tro og liv.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/rHwdwEoG4hfzW5QbFJfF2wcsJpClG_9DUQtACoJhhapw",
-      "episode_count": 3155,
+      "episode_count": 3156,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml",
       "nrk_url": "https://radio.nrk.no/podkast/andakten",
-      "latest_episode": "2026-12-28T05:00:00Z"
+      "latest_episode": "2026-12-29T05:00:00Z"
     },
     {
       "id": "andregenerasjonen",
@@ -99,10 +99,10 @@
       "description": "Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg",
-      "episode_count": 383,
+      "episode_count": 384,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml",
       "nrk_url": "https://radio.nrk.no/podkast/baksnakk",
-      "latest_episode": "2026-12-22T05:00:00Z"
+      "latest_episode": "2026-12-29T05:00:00Z"
     },
     {
       "id": "berrum_beyer_snakker_om_greier",
@@ -176,10 +176,10 @@
       "description": "En ukentlig flukt fra hverdagen! Sketsjer, hyss og spik med Christian Mikkelsen, Olav Svarstad Haugland og Emil Berntsen.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA",
-      "episode_count": 44,
+      "episode_count": 45,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/blaatur.xml",
       "nrk_url": "https://radio.nrk.no/podkast/blaatur",
-      "latest_episode": "2026-12-26T05:00:00Z"
+      "latest_episode": "2026-12-29T05:00:00Z"
     },
     {
       "id": "brannbamsen_bjoernis",
@@ -429,10 +429,10 @@
       "description": "Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. \n\n\n",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q",
-      "episode_count": 7721,
+      "episode_count": 7722,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml",
       "nrk_url": "https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram",
-      "latest_episode": "2026-12-28T05:00:00Z"
+      "latest_episode": "2026-12-29T05:00:00Z"
     },
     {
       "id": "eventyrerne",
@@ -968,10 +968,10 @@
       "description": "Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA",
-      "episode_count": 457,
+      "episode_count": 458,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml",
       "nrk_url": "https://radio.nrk.no/podkast/kjapt_oppdatert",
-      "latest_episode": "2026-12-28T04:59:00Z"
+      "latest_episode": "2026-12-29T04:59:00Z"
     },
     {
       "id": "kjente_boeker_paa_4_minutter",
@@ -1177,10 +1177,10 @@
       "description": "Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA",
-      "episode_count": 326,
+      "episode_count": 327,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml",
       "nrk_url": "https://radio.nrk.no/podkast/kveldstanker",
-      "latest_episode": "2026-12-28T05:00:00Z"
+      "latest_episode": "2026-12-29T05:00:00Z"
     },
     {
       "id": "labyrint_om_natten",
@@ -1683,10 +1683,10 @@
       "description": "Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw",
-      "episode_count": 1409,
+      "episode_count": 1410,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml",
       "nrk_url": "https://radio.nrk.no/podkast/oppdatert",
-      "latest_episode": "2026-12-28T04:59:00Z"
+      "latest_episode": "2026-12-29T04:59:00Z"
     },
     {
       "id": "odaspodda",
@@ -1727,10 +1727,10 @@
       "description": "Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. \n",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg",
-      "episode_count": 3586,
+      "episode_count": 3587,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml",
       "nrk_url": "https://radio.nrk.no/podkast/politisk_kvarter",
-      "latest_episode": "2026-12-28T07:00:00Z"
+      "latest_episode": "2026-12-29T07:00:00Z"
     },
     {
       "id": "popaganda",
@@ -2475,10 +2475,10 @@
       "description": "Kjærligheten er kanskje størst, men også vond og nervepirrende. Heldigvis hjelper det å snakke om det.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/i6WpRMdSUR8U5mKLWBcDAAGgUEsgdUJWSTNFpFaD-XUg",
-      "episode_count": 133,
+      "episode_count": 134,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/utro_haap_og_kjaerlighet.xml",
       "nrk_url": "https://radio.nrk.no/podkast/utro_haap_og_kjaerlighet",
-      "latest_episode": "2026-12-27T05:00:00Z"
+      "latest_episode": "2026-12-29T05:00:00Z"
     },
     {
       "id": "valg",

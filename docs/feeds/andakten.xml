@@ -6,7 +6,7 @@
     <description>Hverdagsfunderinger over tro og liv.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Andakten</title>
       <link>https://radio.nrk.no/podkast/andakten</link>
     </image>
+    <item>
+      <title>Reise imellom - Lene Gåsvatn</title>
+      <link>https://radio.nrk.no/podkast/andakten/l_9cbed631-dc3e-4744-8777-c9a8eb838c3a</link>
+      <description>Nå i romjula er det mange som reiser imellom familier, imellom mor og far. Det er mange hensyn å ta.</description>
+      <guid isPermaLink="false">l_9cbed631-dc3e-4744-8777-c9a8eb838c3a</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/andakten/9cbed631-dc3e-4744-8777-c9a8eb838c3a_9fb28737-2e0f-4372-a988-7063427a9b3f_ID192MP3.mp3" type="audio/mpeg" length="6634988"></enclosure>
+      <itunes:title>Reise imellom - Lene Gåsvatn</itunes:title>
+      <itunes:summary>Nå i romjula er det mange som reiser imellom familier, imellom mor og far. Det er mange hensyn å ta.</itunes:summary>
+      <itunes:duration>276</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/EypWyGffGvIjnnP0XW8S5AVrDSgGijRTooUSLiBMan6w"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Romjulsdrøm - Lene Gåsvatn</title>
       <link>https://radio.nrk.no/podkast/andakten/l_d5f323ec-005b-49f6-8778-0833d4a15bb2</link>

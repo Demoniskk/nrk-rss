@@ -6,7 +6,7 @@
     <description>Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kveldstanker</title>
       <link>https://radio.nrk.no/podkast/kveldstanker</link>
     </image>
+    <item>
+      <title>Lys - med Ingelin Røssland</title>
+      <link>https://radio.nrk.no/podkast/kveldstanker/l_8bf2ae64-7dbd-4e03-b5fb-2cba0adbc112</link>
+      <description>-Folk kan pynte med julelys når dei vil for meg, fortel forfattaren  Ingelin Røssland, som gler seg til naturen tek over.</description>
+      <guid isPermaLink="false">l_8bf2ae64-7dbd-4e03-b5fb-2cba0adbc112</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/8bf2ae64-7dbd-4e03-b5fb-2cba0adbc112_169df15f-dc0d-4deb-b4d9-569a20e20ca5_ID192MP3.mp3" type="audio/mpeg" length="4146092"></enclosure>
+      <itunes:title>Lys - med Ingelin Røssland</itunes:title>
+      <itunes:summary>-Folk kan pynte med julelys når dei vil for meg, fortel forfattaren  Ingelin Røssland, som gler seg til naturen tek over.</itunes:summary>
+      <itunes:duration>172</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/ZKOUbqyomccDRNvQqWQj5gTlUTR5Jefxd3eKJ6pwHmDg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>Etiopia - med Svein Sæter</title>
       <link>https://radio.nrk.no/podkast/kveldstanker/l_053c97f0-3dc1-4178-88fe-60928039948a</link>

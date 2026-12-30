@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>Bør honnørbilletten fjernes?</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_7c4768b9-64d3-4d17-8032-8becd2138f34</link>
+      <description>Eller bør vi kanskje alle få den?</description>
+      <guid isPermaLink="false">l_7c4768b9-64d3-4d17-8032-8becd2138f34</guid>
+      <pubDate>Wed, 30 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/7c4768b9-64d3-4d17-8032-8becd2138f34_56efdb37-a543-4e8f-822c-31eca3aeefde_ID192MP3.mp3" type="audio/mpeg" length="8599148"></enclosure>
+      <itunes:title>Bør honnørbilletten fjernes?</itunes:title>
+      <itunes:summary>Eller bør vi kanskje alle få den?</itunes:summary>
+      <itunes:duration>358</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/7arwCwQOHkFkv0tWlU78uAVO036PmE88sZlW5kF2WUrw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Flere fordømmer USA etter angrep</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_c4b6a4b4-dde1-4302-aa46-65df768efcd2</link>

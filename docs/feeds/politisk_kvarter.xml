@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Folk flest - hva mener vi?</title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_5b097a3f-af3f-4aa0-ba67-3d008abfcb4e</link>
+      <description>Hele Norge går mot høyre. Oslo skiller seg mer fra resten av landet, unge mer fra voksne. Det politiske Norge er i forandring, her er trendene fra 2026. </description>
+      <guid isPermaLink="false">l_5b097a3f-af3f-4aa0-ba67-3d008abfcb4e</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/5b097a3f-af3f-4aa0-ba67-3d008abfcb4e_0bc94c66-9f3a-4a01-afe1-c1770745b9dc_ID192MP3.mp3" type="audio/mpeg" length="21794156"></enclosure>
+      <itunes:title>Folk flest - hva mener vi?</itunes:title>
+      <itunes:summary>Hele Norge går mot høyre. Oslo skiller seg mer fra resten av landet, unge mer fra voksne. Det politiske Norge er i forandring, her er trendene fra 2026. </itunes:summary>
+      <itunes:duration>908</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Ktjz7HmkvVcMUaqODe5QggmpbxGSF6FXbqns6t_VH5Hg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Hva er skoleplanen?</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_431103dd-3a99-46cd-bb21-0b05078bbb16</link>

@@ -6,7 +6,7 @@
     <description>Martha, Karsten og Annika freser gjennom voksenlivets banale oppturer og festlige nedturer. Heldigvis har de hverandre.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/venner_som_moetes_ukentlig.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Venner som møtes ukentlig</title>
       <link>https://radio.nrk.no/podkast/venner_som_moetes_ukentlig</link>
     </image>
+    <item>
+      <title>– Takk for det gamla! </title>
+      <link>https://radio.nrk.no/podkast/venner_som_moetes_ukentlig/l_fb7f7a74-542c-4916-ad0b-1ecb0143733b</link>
+      <description>Karsten husker en nyttårsaften med Jägermeister, Martha en med rakett og Annika en med rabdomyolyse. </description>
+      <guid isPermaLink="false">l_fb7f7a74-542c-4916-ad0b-1ecb0143733b</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/venner_som_moetes_ukentlig/fb7f7a74-542c-4916-ad0b-1ecb0143733b_57bf3ff9-f176-4819-9e19-064acf18ab4a_ID192MP3.mp3" type="audio/mpeg" length="62808236"></enclosure>
+      <itunes:title>– Takk for det gamla! </itunes:title>
+      <itunes:summary>Karsten husker en nyttårsaften med Jägermeister, Martha en med rakett og Annika en med rabdomyolyse. </itunes:summary>
+      <itunes:duration>2616</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/bWkIt0jcqHmn1nU4VHMgPwcCMKj8GBRqjU-HbAL4Uvtw"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Sesong 1">1</podcast:season>
+    </item>
     <item>
       <title>– Slutt å chatteknulle, Martha!</title>
       <link>https://radio.nrk.no/podkast/venner_som_moetes_ukentlig/l_bad38f90-828e-40da-bb33-7aaef5285e81</link>

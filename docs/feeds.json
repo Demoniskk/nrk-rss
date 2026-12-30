@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T11:06:04Z",
-  "latest_episode": "2026-12-29T07:00:00Z",
+  "generated_at": "2026-12-30T10:51:02Z",
+  "latest_episode": "2026-12-30T08:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 238,
-  "episode_count": 60836,
+  "episode_count": 60845,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -44,10 +44,10 @@
       "description": "Hverdagsfunderinger over tro og liv.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/rHwdwEoG4hfzW5QbFJfF2wcsJpClG_9DUQtACoJhhapw",
-      "episode_count": 3156,
+      "episode_count": 3157,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/andakten.xml",
       "nrk_url": "https://radio.nrk.no/podkast/andakten",
-      "latest_episode": "2026-12-29T05:00:00Z"
+      "latest_episode": "2026-12-30T05:00:00Z"
     },
     {
       "id": "andregenerasjonen",
@@ -264,10 +264,10 @@
       "description": "Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw",
-      "episode_count": 3719,
+      "episode_count": 3720,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml",
       "nrk_url": "https://radio.nrk.no/podkast/dagsnytt_atten",
-      "latest_episode": "2026-12-22T18:00:00Z"
+      "latest_episode": "2026-12-30T08:00:00Z"
     },
     {
       "id": "p060ms2h",
@@ -429,10 +429,10 @@
       "description": "Vi fordyper oss i aktuelle saker slik at du forstår mer av det som skjer rundt deg. \n\n\n",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q",
-      "episode_count": 7722,
+      "episode_count": 7723,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/ekko_-_et_aktuelt_samfunnsprogram.xml",
       "nrk_url": "https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram",
-      "latest_episode": "2026-12-29T05:00:00Z"
+      "latest_episode": "2026-12-30T05:00:00Z"
     },
     {
       "id": "eventyrerne",
@@ -968,10 +968,10 @@
       "description": "Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA",
-      "episode_count": 458,
+      "episode_count": 459,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml",
       "nrk_url": "https://radio.nrk.no/podkast/kjapt_oppdatert",
-      "latest_episode": "2026-12-29T04:59:00Z"
+      "latest_episode": "2026-12-30T04:59:00Z"
     },
     {
       "id": "kjente_boeker_paa_4_minutter",
@@ -1177,10 +1177,10 @@
       "description": "Kjente og ukjente stemmer om opplevelser som har hatt ringvirkninger.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA",
-      "episode_count": 327,
+      "episode_count": 328,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/kveldstanker.xml",
       "nrk_url": "https://radio.nrk.no/podkast/kveldstanker",
-      "latest_episode": "2026-12-29T05:00:00Z"
+      "latest_episode": "2026-12-30T05:00:00Z"
     },
     {
       "id": "labyrint_om_natten",
@@ -1221,10 +1221,10 @@
       "description": "Hva kan du gjøre for å leve litt smartere? Linnéa Myhre guider deg gjennom jungelen av helse- og livsstilsråd, med kunnskapsrike gjester.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q",
-      "episode_count": 127,
+      "episode_count": 128,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/lev_vel.xml",
       "nrk_url": "https://radio.nrk.no/podkast/lev_vel",
-      "latest_episode": "2026-12-23T04:00:00Z"
+      "latest_episode": "2026-12-30T04:00:00Z"
     },
     {
       "id": "lindmo_og_co",
@@ -1683,10 +1683,10 @@
       "description": "Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw",
-      "episode_count": 1410,
+      "episode_count": 1411,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml",
       "nrk_url": "https://radio.nrk.no/podkast/oppdatert",
-      "latest_episode": "2026-12-29T04:59:00Z"
+      "latest_episode": "2026-12-30T04:59:00Z"
     },
     {
       "id": "odaspodda",
@@ -1727,10 +1727,10 @@
       "description": "Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. \n",
       "category": "Nyheter",
       "image_url": "https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg",
-      "episode_count": 3587,
+      "episode_count": 3588,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml",
       "nrk_url": "https://radio.nrk.no/podkast/politisk_kvarter",
-      "latest_episode": "2026-12-29T07:00:00Z"
+      "latest_episode": "2026-12-30T07:00:00Z"
     },
     {
       "id": "popaganda",
@@ -2497,10 +2497,10 @@
       "description": "Martha, Karsten og Annika freser gjennom voksenlivets banale oppturer og festlige nedturer. Heldigvis har de hverandre.",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/bWkIt0jcqHmn1nU4VHMgPwcCMKj8GBRqjU-HbAL4Uvtw",
-      "episode_count": 10,
+      "episode_count": 11,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/venner_som_moetes_ukentlig.xml",
       "nrk_url": "https://radio.nrk.no/podkast/venner_som_moetes_ukentlig",
-      "latest_episode": "2026-12-23T05:00:00Z"
+      "latest_episode": "2026-12-30T05:00:00Z"
     },
     {
       "id": "verdens_ekleste_podkast",

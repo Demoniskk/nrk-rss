@@ -6,7 +6,7 @@
     <description>Daglig aktualitets- og debattprogram med det viktigste fra nyhetsbildet. Programledere er Espen Aas og Anne Katrine Førli.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/dagsnytt_atten.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Dagsnytt 18</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten</link>
     </image>
+    <item>
+      <title>Årskavalkade 2026</title>
+      <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_166947f9-47f8-4a43-bd88-5af5356cc693</link>
+      <description>Anne Katrine Førli og Espen Aas ser på året som har gått.</description>
+      <guid isPermaLink="false">l_166947f9-47f8-4a43-bd88-5af5356cc693</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/166947f9-47f8-4a43-bd88-5af5356cc693_a059c219-1b74-4ecd-a818-c8165dfd375a_ID192MP3.mp3" type="audio/mpeg" length="82146860"></enclosure>
+      <itunes:title>Årskavalkade 2026</itunes:title>
+      <itunes:summary>Anne Katrine Førli og Espen Aas ser på året som har gått.</itunes:summary>
+      <itunes:duration>3422</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/1D45GzR8RCFQJAP81yH3VgyCdpo25Kr4_39tiQ54Y3dQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Trump møter Eisenkot</title>
       <link>https://radio.nrk.no/podkast/dagsnytt_atten/l_4e837cf7-43fa-43ff-b5e1-24a46eb41856</link>

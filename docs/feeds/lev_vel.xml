@@ -6,7 +6,7 @@
     <description>Hva kan du gjøre for å leve litt smartere? Linnéa Myhre guider deg gjennom jungelen av helse- og livsstilsråd, med kunnskapsrike gjester.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/lev_vel.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Lev vel</title>
       <link>https://radio.nrk.no/podkast/lev_vel</link>
     </image>
+    <item>
+      <title>På hjertet: Nyttårsforsett</title>
+      <link>https://radio.nrk.no/podkast/lev_vel/l_576c62fe-8b77-4f6a-85cc-879a2a80c775</link>
+      <description>Klarte Linnéa alle målene hun satt for 2026, og hva er det vi tar med oss inn i 2027? Årets siste «På hjertet»-episode!</description>
+      <guid isPermaLink="false">l_576c62fe-8b77-4f6a-85cc-879a2a80c775</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/576c62fe-8b77-4f6a-85cc-879a2a80c775_434de482-f72c-48e2-b118-aff6450d2150_ID192MP3.mp3" type="audio/mpeg" length="39397868"></enclosure>
+      <itunes:title>På hjertet: Nyttårsforsett</itunes:title>
+      <itunes:summary>Klarte Linnéa alle målene hun satt for 2026, og hva er det vi tar med oss inn i 2027? Årets siste «På hjertet»-episode!</itunes:summary>
+      <itunes:duration>1641</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/RPyy1A2Jk0-GzpcdlrScEgd0MiLbJJHJXlmglZ5KjM1g"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Kunsten å skilles</title>
       <link>https://radio.nrk.no/podkast/lev_vel/l_0b137a93-9d93-4a78-9705-ce7a1b9f61b9</link>

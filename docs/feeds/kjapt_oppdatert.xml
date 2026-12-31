@@ -6,7 +6,7 @@
     <description>Få full oversikt – kjapt. Kva har skjedd i natt? Og kva skjer vidare i dag? Vi oppdaterer deg kvar måndag til fredag klokka 06.00.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:59:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/kjapt_oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Kjapt oppdatert</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert</link>
     </image>
+    <item>
+      <title>En kjapp tur gjennom 2026</title>
+      <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_0702d957-00f2-42f3-be20-8c48328b14f5</link>
+      <description>Vi gir deg (noen av) de største sakene fra året som gikk.</description>
+      <guid isPermaLink="false">l_0702d957-00f2-42f3-be20-8c48328b14f5</guid>
+      <pubDate>Thu, 31 Dec 2026 05:59:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/0702d957-00f2-42f3-be20-8c48328b14f5_259b282a-5d20-4a60-99b8-e9689d648d66_ID192MP3.mp3" type="audio/mpeg" length="18232172"></enclosure>
+      <itunes:title>En kjapp tur gjennom 2026</itunes:title>
+      <itunes:summary>Vi gir deg (noen av) de største sakene fra året som gikk.</itunes:summary>
+      <itunes:duration>759</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/Hc_UyX6VkVGdS_8ca5EIEgAkjyUyHB4LkJH_0vls4xtg"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Bør honnørbilletten fjernes?</title>
       <link>https://radio.nrk.no/podkast/kjapt_oppdatert/l_7c4768b9-64d3-4d17-8032-8becd2138f34</link>

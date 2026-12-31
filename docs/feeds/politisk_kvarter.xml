@@ -6,7 +6,7 @@
     <description>Bli politisk oppdatert på ett kvarter. Her må politikerne svare for seg i de store sakene der mest står på spill. &#xA;</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/politisk_kvarter.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Politisk kvarter</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter</link>
     </image>
+    <item>
+      <title>Et robust amerikansk demokrati? </title>
+      <link>https://radio.nrk.no/podkast/politisk_kvarter/l_0d16e2ec-47f5-4b95-b561-86e04a2acc80</link>
+      <description>Viste årets mellomvalg at USAs politiske institusjoner fungerer som de skal? </description>
+      <guid isPermaLink="false">l_0d16e2ec-47f5-4b95-b561-86e04a2acc80</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/0d16e2ec-47f5-4b95-b561-86e04a2acc80_98a94b5a-ccb4-4fb6-b7f0-3100b5ac8cf0_ID192MP3.mp3" type="audio/mpeg" length="21698540"></enclosure>
+      <itunes:title>Et robust amerikansk demokrati? </itunes:title>
+      <itunes:summary>Viste årets mellomvalg at USAs politiske institusjoner fungerer som de skal? </itunes:summary>
+      <itunes:duration>904</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/5ZwsSHk8IOn4kkCJDve1OwKzJ39VknLwYTn2STNu6jZA"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>Folk flest - hva mener vi?</title>
       <link>https://radio.nrk.no/podkast/politisk_kvarter/l_5b097a3f-af3f-4aa0-ba67-3d008abfcb4e</link>

@@ -6,7 +6,7 @@
     <description>Det lille du trenger for å henge med på sakene alle snakker om. Kåret til Årets podkast i 2026. Ny episode hver dag, mandag til fredag.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 04:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:30:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/oppdatert.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Oppdatert</title>
       <link>https://radio.nrk.no/podkast/oppdatert</link>
     </image>
+    <item>
+      <title>Trumps angrep mot Cuba: Dette er bakteppet</title>
+      <link>https://radio.nrk.no/podkast/oppdatert/l_58ba6d70-9a98-4bad-a0cb-71d807549238</link>
+      <description>I lang tid fryktet Cubas president at USA ville angripe landet. Hvorfor skjer det nå?</description>
+      <guid isPermaLink="false">l_58ba6d70-9a98-4bad-a0cb-71d807549238</guid>
+      <pubDate>Wed, 30 Dec 2026 13:30:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/58ba6d70-9a98-4bad-a0cb-71d807549238_de21720a-0135-42de-b0cd-a7574f3c185b_ID192MP3.mp3" type="audio/mpeg" length="21282092"></enclosure>
+      <itunes:title>Trumps angrep mot Cuba: Dette er bakteppet</itunes:title>
+      <itunes:summary>I lang tid fryktet Cubas president at USA ville angripe landet. Hvorfor skjer det nå?</itunes:summary>
+      <itunes:duration>886</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/oiGOENXw7wtejF7Z2tKbwgu6rQygzQdCCbHi6MAx8TlQ"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Desember 2026">202612</podcast:season>
+    </item>
     <item>
       <title>DNA-gåten: Politiet trodde barna var bortført  </title>
       <link>https://radio.nrk.no/podkast/oppdatert/l_9ef02071-5f27-4d92-8d38-fa85ee52c230</link>

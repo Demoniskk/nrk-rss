@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T11:03:01Z",
-  "latest_episode": "2026-12-31T07:00:00Z",
+  "generated_at": "2027-01-01T11:12:09Z",
+  "latest_episode": "2027-01-01T11:00:00Z",
   "source": "https://radio.nrk.no/",
   "podcast_count": 238,
-  "episode_count": 60849,
+  "episode_count": 60851,
   "podcasts": [
     {
       "id": "22_juli_-_hvordan_kunne_det_skje",
@@ -99,10 +99,10 @@
       "description": "Sofie, Milie og Sade ler og gråter sammen med deg hver uke. Bli med i gjengen!",
       "category": "Humor og prateprogram",
       "image_url": "https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg",
-      "episode_count": 384,
+      "episode_count": 385,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/baksnakk.xml",
       "nrk_url": "https://radio.nrk.no/podkast/baksnakk",
-      "latest_episode": "2026-12-29T05:00:00Z"
+      "latest_episode": "2027-01-01T11:00:00Z"
     },
     {
       "id": "berrum_beyer_snakker_om_greier",
@@ -2112,10 +2112,10 @@
       "description": "Absolutt alt du kan undre deg over om språk! Jesper Nondal spør, ekspertene svarer. Send dine spørsmål og tilbakemeldinger i appen eller til snakk@nrk.no.",
       "category": "Kultur og samfunn",
       "image_url": "https://gfx.nrk.no/NQ4-0nzQwU3eDOBQjkKs7AUjzL5cIoZddjdh9czabkeg",
-      "episode_count": 673,
+      "episode_count": 674,
       "feed_url": "https://Demoniskk.github.io/nrk-rss/feeds/spraakteigen.xml",
       "nrk_url": "https://radio.nrk.no/podkast/spraakteigen",
-      "latest_episode": "2026-12-25T05:00:00Z"
+      "latest_episode": "2027-01-01T05:00:00Z"
     },
     {
       "id": "spoer_for_en_venn",

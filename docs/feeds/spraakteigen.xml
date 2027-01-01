@@ -6,7 +6,7 @@
     <description>Absolutt alt du kan undre deg over om språk! Jesper Nondal spør, ekspertene svarer. Send dine spørsmål og tilbakemeldinger i appen eller til snakk@nrk.no.</description>
     <language>no</language>
     <copyright>NRK</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:00:00 +0000</lastBuildDate>
     <generator>nrk-rss</generator>
     <atom:link href="https://Demoniskk.github.io/nrk-rss/feeds/spraakteigen.xml" rel="self" type="application/rss+xml"></atom:link>
     <itunes:author>NRK</itunes:author>
@@ -23,6 +23,20 @@
       <title>Språksnakk</title>
       <link>https://radio.nrk.no/podkast/spraakteigen</link>
     </image>
+    <item>
+      <title>Flere språklige snakkiser</title>
+      <link>https://radio.nrk.no/podkast/spraakteigen/l_58692ec0-373b-43f1-8ff5-3bd4bd3a4ab1</link>
+      <description>Er gullforgylt smør på flesk, og hvorfor sier vi hellas, men kaller folket grekere? Og stedsnavn og skrivemåte engasjerer alltid.</description>
+      <guid isPermaLink="false">l_58692ec0-373b-43f1-8ff5-3bd4bd3a4ab1</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0100</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/spraakteigen/58692ec0-373b-43f1-8ff5-3bd4bd3a4ab1_4d500ffe-c09f-4941-80bc-05d022823a6d_ID192MP3.mp3" type="audio/mpeg" length="82081772"></enclosure>
+      <itunes:title>Flere språklige snakkiser</itunes:title>
+      <itunes:summary>Er gullforgylt smør på flesk, og hvorfor sier vi hellas, men kaller folket grekere? Og stedsnavn og skrivemåte engasjerer alltid.</itunes:summary>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://gfx.nrk.no/2TvOfsrDcr5auT3M1LgFigvBNIkGwBHcYHL4J_JYW50Q"></itunes:image>
+      <itunes:explicit>no</itunes:explicit>
+      <podcast:season name="Januar 2027">202701</podcast:season>
+    </item>
     <item>
       <title>Språklige snakkiser </title>
       <link>https://radio.nrk.no/podkast/spraakteigen/l_7fedb22e-9ed9-4540-b89e-e2e889424779</link>
